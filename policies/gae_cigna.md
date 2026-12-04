@@ -1,0 +1,115 @@
+# Prior-Authorization Policy Checklist: Genicular Artery Embolization (GAE) — Cigna
+
+- **Procedure**: Genicular Artery Embolization (GAE) / Geniculate Artery Embolization
+- **Primary CPT Code (Symptomatic Knee Osteoarthritis)**: `37242` — *Vascular embolization or occlusion, inclusive of all radiological supervision and interpretation, intraprocedural roadmapping, and imaging guidance necessary to complete the intervention; arterial, other than hemorrhage or tumor* (SIR/AMA CPT standard; selective arterial catheterizations `36245`–`36248` billed separately per vascular family)
+- **Related / Alternate CPT Codes**:
+  - `37244` — *Vascular embolization or occlusion... for arterial or venous hemorrhage or lymphatic extravasation* (standard CPT code for **acute/recurrent post-TKA hemarthrosis / hemorrhage**)
+  - `37243` — *Vascular embolization or occlusion... for tumors, organ ischemia, or infarction* (**Important Cigna/eviCore Coding Note**: eviCore's *Peripheral Vascular Intervention* guidelines explicitly reference `37243` alongside `37244` when reviewing GAE/musculoskeletal embolization requests — verify exact eviCore portal CPT mapping prior to prior-authorization submission)
+- **Common ICD-10-CM Codes**:
+  - *Knee OA*: `M17.11` / `M17.12` (Unilateral primary osteoarthritis, right/left knee), `M17.0` (Bilateral primary osteoarthritis of knee), `M25.561` / `M25.562` (Pain in right/left knee)
+  - *Post-TKA Hemarthrosis*: `M25.061` / `M25.062` (Hemarthrosis, right/left knee), `T84.83XA` (Hemorrhage due to internal orthopedic prosthetic devices, implants and grafts, initial encounter), `Z96.651` / `Z96.652` (Presence of right/left artificial knee joint)
+- **Payer**: Cigna Healthcare (Commercial, ASO/Self-Funded, Individual Exchange, and Cigna Medicare Advantage)
+- **Official Policy Reference**: **Cigna Medical Coverage Policies — *Peripheral Vascular Intervention (PVI) Guidelines*** administered via **eviCore healthcare** (e.g., V1.0.2026 / V2.0.2026); no standalone numbered GAE policy is indexed on `static.cigna.com`.
+- **Verification Note**: Always confirm member-specific benefit plan and current Cigna/eviCore Peripheral Vascular Intervention criteria through the eviCore provider portal prior to scheduling. Never include patient PHI in template files.
+
+---
+
+## (a) Coverage Status
+
+- **Symptomatic Knee Osteoarthritis (`37242` / `37243`)**: **Experimental, Investigational, or Unproven / Not Medically Necessary (Non-Covered)** for routine primary knee osteoarthritis under Cigna/eviCore guidelines.
+  - **Policy Rationale**: Cigna and eviCore consider primary GAE for routine knee osteoarthritis lacking sufficient long-term comparative evidence and mainstream orthopedic guideline consensus versus standard care (physical therapy, injections, and TKA).
+- **Recurrent Hemarthrosis Following Total Knee Arthroplasty (`37244` / `37243` per eviCore PVI criteria)**: **Covered / Medically Necessary**.
+  - **Policy Rationale**: eviCore's *Peripheral Vascular Intervention* clinical guidelines explicitly recognize **genicular artery embolization as medically necessary** for individuals with a **history of total knee arthroplasty (TKA) complicated by recurrent hemarthrosis** that is refractory to conservative management (RICE, immobilization, aspiration, anticoagulation review).
+- **Plan-Line Nuances & Appeal Pathways**:
+  - **Commercial Fully Insured (NY)**: Knee OA denials may be challenged via Cigna/eviCore **peer-to-peer review**, internal medical-necessity appeal, and **New York State External Appeal** (experimental/investigational pathway).
+  - **Cigna ASO / Self-Funded Employer Plans**: Governed by the employer Summary Plan Description (SPD) and federal ERISA external review; verify whether the plan uses eviCore PVI prior authorization.
+  - **Cigna Medicare Advantage**: Must match Original Medicare coverage (**CMS NCD `20.28`** and CMS-approved Category B IDE trials); clearly cite NCD 20.28 and clinical necessity on eviCore submissions.
+
+---
+
+## (b) Required Symptom Duration and Severity Scales
+
+*Document explicit, objective symptom severity metrics to satisfy eviCore post-TKA hemarthrosis authorization criteria and support medical-necessity exceptions/appeals for symptomatic knee OA:*
+
+- [ ] **Symptom Duration (Knee OA)**: Persistent moderate-to-severe osteoarthritic knee pain for **≥ 3–6 months** (target **≥ 6 months** for commercial appeals).
+- [ ] **Visual Analog Scale (VAS) / Numeric Rating Scale (NRS)**:
+  - Document baseline pain **≥ 50/100 mm** on VAS (or **≥ 5/10** on NRS; **≥ 6/10** for non-surgical/appeal cases) localized to the symptomatic joint compartment.
+- [ ] **WOMAC (Western Ontario and McMaster Universities Osteoarthritis Index)**:
+  - Document baseline **WOMAC Pain subscore** and **WOMAC Total score** (e.g., total WOMAC **≥ 30–40/96** or normalized **≥ 40–50/100**) with functional impairment details.
+- [ ] **KOOS (Knee Injury and Osteoarthritis Outcome Score) (Recommended Adjunct)**:
+  - Document **KOOS Pain** and **KOOS QoL** scores (0–100 scale; typical GAE candidate baseline **≤ 50–60**).
+- [ ] **Post-TKA Recurrent Hemarthrosis Documentation (Required for eviCore Approval)**:
+  - Explicitly document **history of TKA** (date, laterality), **≥ 2 recurrent episodes** of spontaneous painful hemarthrosis, bloody **arthrocentesis dates and volumes (mL)**, restricted range of motion, and impact on ambulation/ADLs.
+
+---
+
+## (c) Required Failed Conservative Therapies and Duration
+
+Document failure, inadequate relief, intolerance, or contraindication across conservative therapies (**≥ 3–6 months** for knee OA):
+
+- [ ] **Pharmacologic Therapy (Knee OA)**:
+  - Oral/topical **NSAIDs** and **acetaminophen** for **≥ 4–12 weeks**, or documented medical contraindication/intolerance (CKD, GI bleed risk, cardiovascular disease, anticoagulation).
+- [ ] **Physical Therapy & Biomechanical Interventions (Knee OA)**:
+  - Supervised **physical therapy (PT)** for **≥ 6–12 weeks** (document dates and session count).
+  - Document **weight management / BMI**, **unloader bracing**, orthotics, and activity modification.
+- [ ] **Intra-Articular Injections (Knee OA)**:
+  - **Intra-articular corticosteroid injection(s)**: Document dates, count, and lack of durable relief (< 4–12 weeks) or contraindication.
+  - **Hyaluronic acid (viscosupplementation)** and/or **genicular nerve block/RFA** (if trialed): Document dates and inadequate response.
+- [ ] **Surgical Unsuitability or Refusal of TKA (Knee OA Appeals)**:
+  - Document why TKA is contraindicated, high-risk, or premature: mild-to-moderate **KL grade 1–3** OA ("treatment gap"), high perioperative risk (ASA III/IV, cardiopulmonary disease, BMI > 40, chronic anticoagulation), persistent post-TKA pain with stable prosthesis, or informed patient refusal of TKA.
+- [ ] **Post-TKA Recurrent Hemarthrosis Conservative Failure (Required for eviCore Approval)**:
+  - Explicitly document failure of **RICE** (rest, ice, compression, elevation), knee **immobilization**, **serial arthrocentesis**, and temporary **anticoagulation/antiplatelet adjustment** (if clinically permissible).
+
+---
+
+## (d) Required Imaging Modalities and Exact Numeric Measurements
+
+- [ ] **Weight-Bearing (Standing) Knee Radiographs (X-Ray)** *(within 6–12 months: AP, lateral, sunrise/Merchant, Rosenberg views)*:
+  - **Exact Kellgren-Lawrence (KL) Grade**: **KL grade 1–3** (mild-to-moderate OA) or **KL grade 4** (in documented non-surgical / high-risk candidates).
+  - **Compartment Findings**: Specify medial/lateral/patellofemoral joint space narrowing (mm), osteophytes, subchondral sclerosis, and varus/valgus alignment.
+  - *For Post-TKA Hemarthrosis*: Standing knee X-rays confirming **well-fixed prosthetic components** without loosening, malalignment, polyethylene wear, or periprosthetic fracture.
+- [ ] **Knee MR (MRI Without and/or With IV Contrast — Strongly Recommended for OA GAE)**:
+  - Confirm **synovitis / synovial hypertrophy and effusion** (and contrast-enhanced synovial hyperemia / WORMS synovitis score where obtained) plus **bone marrow lesions (BMLs)**.
+  - Explicitly exclude surgical internal derangement (displaced meniscal tear, acute ligament tear, insufficiency fracture, osteonecrosis, septic arthritis, mass/tumor).
+- [ ] **Vascular & Angiographic Documentation**:
+  - Pedal pulses / **ABI** (or **CTA/MRA** if PAD is suspected).
+  - Intraprocedural **selective genicular angiography** demonstrating focal **synovial hyperemic blush** (or abnormal hypertrophied synovial vasculature / pseudoaneurysm / AVF in post-TKA hemarthrosis).
+
+---
+
+## (e) Required Specialist Consults and Exclusions
+
+### Required Consults & Pre-Procedure Workup
+- [ ] **Orthopedic Surgery, Sports Medicine, or Rheumatology Consultation**:
+  - Specialist evaluation verifying knee OA as the primary pain generator (or confirming post-TKA recurrent hemarthrosis with stable hardware and no mechanical cause), documenting failed conservative care, and establishing surgical candidacy/unsuitability.
+- [ ] **Laboratory Workup**:
+  - **Creatinine / eGFR**, **CBC**, **PT/INR & aPTT**.
+  - **Infection / Inflammatory Exclusion**: **ESR, CRP**, and **synovial fluid analysis** (cell count with differential, Gram stain, aerobic/anaerobic cultures, crystal analysis — **mandatory for post-TKA hemarthrosis** to rule out prosthetic joint infection [PJI] prior to eviCore approval).
+
+### Exclusions (Must Explicitly Document as Absent)
+- [ ] **Active joint infection / septic arthritis / prosthetic joint infection (PJI)** or overlying skin infection/cellulitis
+- [ ] **Primary systemic inflammatory arthropathy** (active rheumatoid arthritis, psoriatic arthritis, crystalline arthropathy)
+- [ ] **Mechanical/structural surgical pathology**: Acute periarticular or periprosthetic fracture, prosthetic loosening/instability requiring revision TKA, displaced locked meniscal tear, or local malignancy
+- [ ] **Vascular / procedural contraindications**: Severe lower-extremity **PAD** / critical limb ischemia, uncorrectable coagulopathy, refractory iodinated contrast allergy, or severe renal impairment precluding contrast angiography
+
+---
+
+## (f) Landmark RCT and Guideline Citations (Required for Assessment / Appeals)
+
+1. **SIR 2026 Position Statement on GAE for Symptomatic Knee Osteoarthritis**
+   - Ahmed O, Taslakian B, Okuno Y, et al. *Society of Interventional Radiology Position Statement on Genicular Artery Embolization for Symptomatic Knee Osteoarthritis*. *J Vasc Interv Radiol*. 2026;37(7):108803. doi:10.1016/j.jvir.2026.108803.
+   - **Key Takeaway**: Official SIR position statement recognizing GAE as a safe, joint-preserving minimally invasive option targeting synovial hypervascularity for appropriately selected patients with symptomatic knee OA refractory to conservative management who are poor TKA candidates or seek to delay surgery.
+
+2. **Bagla Multicenter Sham-Controlled RCT (and Sham-Trial Nuance)**
+   - Bagla S, et al. *Multicenter Randomized Sham Controlled Study of Genicular Artery Embolization for Knee Pain Secondary to Osteoarthritis*. *J Vasc Interv Radiol*. 2022;33(1):2–10.e2. doi:10.1016/j.jvir.2021.09.019.
+   - **Key Takeaway**: Demonstrated statistically significant superiority of GAE over sham at 1 month for VAS pain (**50.1 mm** greater reduction, *P* < 0.01) and WOMAC total (**24.7-point** greater improvement, *P* = 0.02), with all sham patients crossing over to active GAE. *(Peer-to-peer note: Landers et al., Bone Jt Open 2023;4(3):158–167, doi:10.1302/2633-1462.43.BJO-2022-0161.R2, showed no overall 12-month separation in early KL-2 OA but highlighted clinically meaningful improvement when complete embolization of all hypervascular genicular arteries was performed.)*
+
+3. **GENESIS Long-Term 2-Year Study & Padia Prospective Trial**
+   - Little MW, O'Grady A, Briggs J, et al. *Genicular Artery Embolisation in Patients with Osteoarthritis of the Knee (GENESIS) Using Permanent Microspheres: Long-Term Results*. *Cardiovasc Intervent Radiol*. 2024;47(12):1750–1762. doi:10.1007/s00270-024-03752-7 (interim analysis *Cardiovasc Intervent Radiol*. 2021;44(6):931–940. doi:10.1007/s00270-020-02764-3); alongside Padia SA, et al. *JBJS Open Access*. 2021;e21.00085. doi:10.2106/JBJS.OA.21.00085.
+   - **Key Takeaway**: GENESIS demonstrated sustained 2-year VAS improvement (**58.6 to 37.7**), durable KOOS gains, statistically significant MR **WORMS synovitis reduction** (*P* < 0.05), and **zero osteonecrosis**; Padia et al. achieved **61% median 12-month WOMAC reduction** (median **52 to 19**).
+
+4. **Post-TKA Recurrent Hemarthrosis Evidence (Supporting eviCore PVI Coverage)**
+   - Cornman-Homonoff J, Kishore SA, Waddell BS, et al. *Genicular Artery Embolization for Refractory Hemarthrosis following Total Knee Arthroplasty: Technique, Safety, Efficacy, and Patient-Reported Outcomes*. *J Vasc Interv Radiol*. 2021. doi:10.1016/j.jvir.2021.04.020 (supported by systematic review in *J Endovasc Ther*, doi:10.1177/15266028231157642).
+   - **Key Takeaway**: 117-procedure cohort and 214-patient systematic review (**~94.8% technical success**; **72.6%–86% sustained clinical resolution**) confirming GAE as a safe, repeatable, first-line therapy for recurrent post-TKA hemarthrosis.
+
+> **Primary-Source Verification Note**: Cornman-Homonoff et al. (*JVIR* 2021;32:1128–1135, PMID 33961990) reported **100% technical success** and **56% / 79% / 85%** clinical bleeding resolution after 1st / 2nd / 3rd embolization sessions (~86% pooled resolution derives from Sundaram et al., *J Knee Surg* 2021, PMID 31891962). Landers et al. (*Bone Jt Open* 2023, PMID 37051829) showed no overall ITT superiority vs. sham (significant KOOS gains limited to the complete-embolization subgroup).

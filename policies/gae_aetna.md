@@ -1,0 +1,115 @@
+# Prior-Authorization Policy Checklist: Genicular Artery Embolization (GAE) — Aetna
+
+- **Procedure**: Genicular Artery Embolization (GAE) / Geniculate Artery Embolization
+- **Primary CPT Code (Symptomatic Knee Osteoarthritis)**: `37242` — *Vascular embolization or occlusion, inclusive of all radiological supervision and interpretation, intraprocedural roadmapping, and imaging guidance necessary to complete the intervention; arterial, other than hemorrhage or tumor* (SIR/AMA CPT standard; selective arterial catheterizations `36245`–`36248` billed separately per vascular family)
+- **Related / Alternate CPT Codes**:
+  - `37244` — *Vascular embolization or occlusion... for arterial or venous hemorrhage or lymphatic extravasation* (primary code for **recurrent/refractory hemarthrosis following total knee arthroplasty [TKA]**)
+  - `37243` — *Vascular embolization or occlusion... for tumors, organ ischemia, or infarction* (SIR advises against `37243` for routine OA GAE; verify Aetna precertification code list via Availity before submission)
+- **Common ICD-10-CM Codes**:
+  - *Knee OA*: `M17.11` / `M17.12` (Unilateral primary osteoarthritis, right/left knee), `M17.0` (Bilateral primary osteoarthritis of knee), `M25.561` / `M25.562` (Pain in right/left knee)
+  - *Post-TKA Hemarthrosis*: `M25.061` / `M25.062` (Hemarthrosis, right/left knee), `T84.83XA` (Hemorrhage due to internal orthopedic prosthetic devices, implants and grafts, initial encounter), `Z96.651` / `Z96.652` (Presence of right/left artificial knee joint)
+- **Payer**: Aetna (Commercial, Self-Funded/ASA, Individual Exchange, and Aetna Medicare Advantage)
+- **Official Policy Reference**: **Aetna Clinical Policy Bulletin (CPB) `0856` (*Embolization: Selected Procedures*)** and **Aetna CPB `0673` (*Knee Arthroscopy / Osteoarthritis of the Knee*)** (related knee OA viscosupplementation policy: CPB `0179`).
+- **Verification Note**: Always confirm current Aetna Clinical Policy Bulletin text and member-specific precertification requirements at `aetna.com` / Availity prior to scheduling. Never include patient PHI in template files.
+
+---
+
+## (a) Coverage Status
+
+- **Symptomatic Knee Osteoarthritis (`37242` / `37243`)**: **Experimental, Investigational, or Unproven (Non-Covered)** under Aetna CPB `0856` and CPB `0673`.
+  - **Policy Rationale**: Aetna explicitly lists **genicular artery embolization for the treatment of osteoarthritis-related knee pain** (and degenerative joint disease of the knee) as experimental, investigational, or unproven because its long-term clinical effectiveness has not been sufficiently established in large comparative RCTs.
+- **Recurrent Hemarthrosis Following Total Knee Arthroplasty (`37244`)**: **Covered / Medically Necessary**.
+  - **Policy Rationale**: Aetna recognizes geniculate/genicular artery embolization as **medically necessary** for treating **recurrent/refractory knee hemarthrosis following total knee arthroplasty** when conservative therapies have failed and synovial hypervascularity is demonstrated on angiography.
+- **Plan-Line Nuances & Appeal Pathways**:
+  - **Aetna Commercial (NY Fully Insured)**: Knee OA denials under CPB `0856` / `0673` can be challenged via **peer-to-peer review**, internal medical-necessity appeal, and **New York State External Appeal** (experimental/investigational pathway under NY Insurance Law Article 49).
+  - **Aetna Self-Funded / ASA Plans**: Governed by the employer Summary Plan Description (SPD) and federal ERISA external review.
+  - **Aetna Medicare Advantage**: Must provide coverage at least equivalent to Original Medicare (**CMS NCD `20.28`**, *Therapeutic Embolization*, and CMS-approved Category B IDE trials); cite NCD `20.28` explicitly on Medicare Advantage requests and reconsiderations.
+
+---
+
+## (b) Required Symptom Duration and Severity Scales
+
+*Document explicit, objective clinical severity scores to satisfy Aetna medical-necessity criteria for post-TKA hemarthrosis and support OA GAE appeals/Medicare Advantage reviews:*
+
+- [ ] **Symptom Duration (Knee OA)**: Persistent moderate-to-severe osteoarthritic knee pain for **≥ 3–6 months** (strongly target **≥ 6 months** for commercial appeals).
+- [ ] **Visual Analog Scale (VAS) or Numeric Rating Scale (NRS)**:
+  - Document baseline pain **≥ 50/100 mm** on VAS (or **≥ 5/10** on NRS; **≥ 6/10** strengthens appeal rationale) localized to the affected knee compartment.
+- [ ] **WOMAC (Western Ontario and McMaster Universities Osteoarthritis Index)**:
+  - Document baseline **WOMAC Pain** and **WOMAC Total** scores (e.g., total WOMAC **≥ 30–40/96** or normalized **≥ 40–50/100**), detailing functional disability in ambulation, stairs, and daily activities.
+- [ ] **KOOS (Knee Injury and Osteoarthritis Outcome Score) (Recommended Adjunct)**:
+  - Document **KOOS Pain** and **KOOS Quality of Life (QoL)** subscores (0–100 scale; typical GAE candidate baseline **≤ 50–60**).
+- [ ] **Post-TKA Recurrent Hemarthrosis Burden (Required for Aetna Coverage)**:
+  - Document **history of TKA** (date, laterality), **≥ 2 recurrent episodes** of spontaneous painful bloody knee effusions, dates and volumes (mL) of bloody **arthrocentesis**, restricted range of motion, and ED/orthopedic visits.
+
+---
+
+## (c) Required Failed Conservative Therapies and Duration
+
+Document failure, inadequate relief, intolerance, or contraindication across **≥ 3–6 months** of conservative therapy (for knee OA) or conservative hemorrhage measures (for post-TKA hemarthrosis):
+
+- [ ] **Pharmacologic Therapy (Knee OA)**:
+  - Oral/topical **NSAIDs** and **acetaminophen** for **≥ 4–12 weeks**, or documented medical contraindication/intolerance (CKD, GI bleed risk, cardiovascular comorbidity, chronic anticoagulation).
+- [ ] **Physical Therapy & Biomechanical Support (Knee OA)**:
+  - Supervised **physical therapy (PT)** for **≥ 6–12 weeks** (document dates and session count).
+  - Document **weight management / BMI**, **unloader knee bracing**, orthotics, and activity modification.
+- [ ] **Intra-Articular Injections (Knee OA)**:
+  - **Intra-articular corticosteroid injection(s)**: Document dates, count, and lack of durable relief (< 4–12 weeks), or contraindication.
+  - **Intra-articular hyaluronic acid (viscosupplementation)** (per Aetna CPB `0179` context) and/or **genicular nerve block/RFA** (if attempted): Document dates and inadequate relief.
+- [ ] **Surgical Unsuitability, High Risk, or Informed Refusal of TKA (Knee OA Appeals)**:
+  - Document why TKA is contraindicated, high-risk, premature, or declined: mild-to-moderate **KL grade 1–3** OA ("treatment gap"), high perioperative risk (ASA III/IV, cardiopulmonary comorbidity, BMI > 40, chronic anticoagulation), refractory pain after prior TKA with stable hardware, or informed patient refusal of TKA.
+- [ ] **Post-TKA Recurrent Hemarthrosis Conservative Failure (Required for Aetna Approval)**:
+  - Explicitly document failure of **RICE** (rest, ice, compression, elevation), knee immobilization, **serial arthrocentesis**, and temporary **anticoagulation/antiplatelet adjustment or reversal** where medically permissible.
+
+---
+
+## (d) Required Imaging Modalities and Exact Numeric Measurements
+
+- [ ] **Standing (Weight-Bearing) Knee Radiographs (X-Ray)** *(within 6–12 months: AP, lateral, sunrise/Merchant, Rosenberg views)*:
+  - **Exact Kellgren-Lawrence (KL) Grade**: **KL grade 1–3** (mild-to-moderate OA) or **KL grade 4** (in documented non-surgical / medically inoperable candidates).
+  - **Compartment Localization**: Specify medial/lateral/patellofemoral joint space narrowing (mm), osteophytes, subchondral sclerosis, and alignment.
+  - *For Post-TKA Hemarthrosis*: Radiographs confirming **well-fixed prosthetic components** without radiographic loosening, periprosthetic fracture, malalignment, or polyethylene wear.
+- [ ] **Knee MR (MRI Without and/or With IV Contrast — Strongly Recommended for OA GAE)**:
+  - Document **synovitis / synovial thickening and effusion** (and contrast-enhanced synovial hyperemia / WORMS synovitis grade when performed) plus **bone marrow lesions (BMLs)**.
+  - Explicitly exclude alternative surgical pathology (displaced meniscal tear, acute ligament tear, insufficiency fracture, osteonecrosis, septic arthritis, neoplasm).
+- [ ] **Vascular & Angiographic Confirmation (Required by Aetna for Post-TKA Hemarthrosis)**:
+  - Document distal pulse exam (and **ABI** or **CTA/MRA** if PAD is suspected).
+  - Intraprocedural **selective genicular angiography** demonstrating **synovial hypervascularity / hyperemic blush** (or pseudoaneurysm / AVF in post-TKA hemarthrosis) corresponding to the symptomatic joint compartment.
+
+---
+
+## (e) Required Specialist Consults and Exclusions
+
+### Required Consults & Pre-Procedure Workup
+- [ ] **Orthopedic Surgery, Sports Medicine, or Rheumatology Consultation**:
+  - Specialist evaluation verifying OA-mediated pain (or confirming recurrent post-TKA hemarthrosis with intact prosthesis and no mechanical etiology), verifying failed conservative therapies, and clarifying surgical candidacy/contraindications.
+- [ ] **Pre-Procedural Labs**:
+  - **Creatinine / eGFR**, **CBC**, **PT/INR & aPTT**.
+  - **Infection / Inflammatory Exclusion**: **ESR, CRP**, and **synovial fluid analysis** (cell count with differential, Gram stain, aerobic/anaerobic cultures, crystal analysis — **mandatory in post-TKA hemarthrosis** to rule out prosthetic joint infection [PJI]).
+
+### Exclusions (Must Explicitly Document as Absent)
+- [ ] **Active joint or soft-tissue infection** (septic arthritis, prosthetic joint infection [PJI], or overlying cellulitis)
+- [ ] **Primary systemic inflammatory arthropathy** (active rheumatoid arthritis, psoriatic arthritis, crystalline arthropathy)
+- [ ] **Structural surgical pathology**: Periarticular/periprosthetic fracture, prosthetic loosening/instability requiring revision TKA, displaced locked meniscal tear, or local malignancy
+- [ ] **Vascular / procedural contraindications**: Severe lower-extremity **PAD** / critical limb ischemia, uncorrectable coagulopathy, refractory iodinated contrast allergy, or severe renal impairment precluding contrast angiography
+
+---
+
+## (f) Landmark RCT and Guideline Citations (Required for Assessment / Appeals)
+
+1. **SIR 2026 Position Statement on GAE for Symptomatic Knee Osteoarthritis**
+   - Ahmed O, Taslakian B, Okuno Y, et al. *Society of Interventional Radiology Position Statement on Genicular Artery Embolization for Symptomatic Knee Osteoarthritis*. *J Vasc Interv Radiol*. 2026;37(7):108803. doi:10.1016/j.jvir.2026.108803.
+   - **Key Takeaway**: Official SIR consensus recognizing GAE as a safe, minimally invasive, joint-preserving therapy targeting synovial hypervascularity for appropriately selected patients with symptomatic knee OA refractory to conservative care who are poor TKA candidates or seek to delay surgery.
+
+2. **Bagla Multicenter Sham-Controlled RCT (with Sham-Trial Nuance)**
+   - Bagla S, et al. *Multicenter Randomized Sham Controlled Study of Genicular Artery Embolization for Knee Pain Secondary to Osteoarthritis*. *J Vasc Interv Radiol*. 2022;33(1):2–10.e2. doi:10.1016/j.jvir.2021.09.019.
+   - **Key Takeaway**: Demonstrated statistically significant superiority of GAE over sham at 1 month for pain (VAS difference **50.1 mm**, *P* < 0.01) and function (WOMAC total difference **24.7 points**, *P* = 0.02), with all sham patients crossing over to active GAE. *(Peer-to-peer note: Landers et al., Bone Jt Open 2023;4(3):158–167, doi:10.1302/2633-1462.43.BJO-2022-0161.R2, found no overall 12-month difference vs. sham in early KL-2 OA but highlighted clinically meaningful benefit when complete embolization of all hypervascular genicular arteries was performed.)*
+
+3. **GENESIS Long-Term 2-Year Study & Padia Prospective Trial**
+   - Little MW, O'Grady A, Briggs J, et al. *Genicular Artery Embolisation in Patients with Osteoarthritis of the Knee (GENESIS) Using Permanent Microspheres: Long-Term Results*. *Cardiovasc Intervent Radiol*. 2024;47(12):1750–1762. doi:10.1007/s00270-024-03752-7 (interim analysis *Cardiovasc Intervent Radiol*. 2021;44(6):931–940. doi:10.1007/s00270-020-02764-3); alongside Padia SA, et al. *JBJS Open Access*. 2021;e21.00085. doi:10.2106/JBJS.OA.21.00085.
+   - **Key Takeaway**: GENESIS demonstrated sustained 2-year VAS improvement (**58.6 to 37.7**), durable KOOS gains, statistically significant MR **WORMS synovitis reduction** (*P* < 0.05), and **zero osteonecrosis**; Padia et al. reported **61% median 12-month WOMAC reduction** (median **52 to 19**).
+
+4. **Post-TKA Recurrent Hemarthrosis Evidence (Supporting Aetna Coverage)**
+   - Cornman-Homonoff J, Kishore SA, Waddell BS, et al. *Genicular Artery Embolization for Refractory Hemarthrosis following Total Knee Arthroplasty: Technique, Safety, Efficacy, and Patient-Reported Outcomes*. *J Vasc Interv Radiol*. 2021. doi:10.1016/j.jvir.2021.04.020 (corroborated by systematic review in *J Endovasc Ther*, doi:10.1177/15266028231157642).
+   - **Key Takeaway**: 117-procedure cohort and 214-patient systematic review (**~94.8% technical success**; **72.6%–86% symptom resolution**) validating GAE as a safe, repeatable, first-line therapy for refractory post-TKA hemarthrosis.
+
+> **Primary-Source Verification Note**: Cornman-Homonoff et al. (*JVIR* 2021;32:1128–1135, PMID 33961990) reported **100% technical success** and **56% / 79% / 85%** clinical bleeding resolution after 1st / 2nd / 3rd embolization sessions (~86% pooled resolution derives from Sundaram et al., *J Knee Surg* 2021, PMID 31891962). Landers et al. (*Bone Jt Open* 2023, PMID 37051829) showed no overall ITT superiority vs. sham (significant KOOS gains limited to the complete-embolization subgroup).

@@ -1,0 +1,9 @@
+This is a telemedicine consult for a 36-year-old G2P2 woman with a 14-month history of chronic non-cyclic dull aching pelvic pain, worse on the left, that reliably worsens after standing all day and improves when she lies down. She also has deep dyspareunia and a lingering postcoital pelvic ache lasting several hours, rating her baseline pain at 7 out of 10, SVP class S2 V2.
+
+On video she appears comfortable and alert, and she reports visible left upper thigh varices that swell by late afternoon. She has no anticoagulants, no contrast or metal allergies, and is ASA Class II.
+
+Reviewing her chart: she failed 6 months of scheduled naproxen and 4 months of medroxyprogesterone without relief, and tried compression shorts for 3 months. Her referring gynecologist, Dr. Smith, performed a pelvic exam last month showing a normal uterus with no masses or infection, and confirmed she has no endometriosis, adenomyosis, fibroids, PID, or interstitial cystitis.
+
+Her pelvic Doppler ultrasound last month showed an 8.2 millimeter left ovarian vein with retrograde reflux for 1.2 seconds and slow flow under 3 centimeters per second. Her CT venogram 2 weeks ago confirmed an 8.9 millimeter left ovarian vein and 5 left para-uterine varices up to 6 millimeters, with no May-Thurner iliac vein compression and no Nutcracker renal vein compression. Her CBC, creatinine, and INR are all normal.
+
+Assessment and plan: Symptomatic pelvic venous insufficiency, cleared by gynecology. We'll schedule outpatient pelvic venography with left ovarian and internal iliac vein embolization, CPT 37241, via right internal jugular access. Discussed risks of pelvic cramping, hematoma, contrast exposure, and rare coil migration or non-target embolization, as well as alternatives. She agrees to proceed, and we'll see her back by telemedicine in 1 and 3 months.
