@@ -6,7 +6,7 @@
   - Thoracic/brachiocephalic selective arterial catheterization codes `36215` (first-order), `36216` (initial second-order), `36217` (initial third-order or more selective), and `+36218` (each additional second- or third-order vessel) are reported per vascular family navigated (do NOT use `36245`–`36248`).
   - Pre-procedural mapping, intraprocedural roadmapping, and completion angiography are bundled into `37242`; separate diagnostic upper-extremity angiography (`75710`) is only reportable if a distinct, medically necessary formal diagnostic study is performed prior to the decision to treat without adequate prior imaging.
 - **Common ICD-10-CM Codes**: `M75.01` (Adhesive capsulitis of right shoulder), `M75.02` (Adhesive capsulitis of left shoulder), `M75.00` (Adhesive capsulitis of unspecified shoulder — avoid defaulting to unspecified when laterality is known)
-- **Payer**: National Government Services (NGS) Medicare — Medicare Administrative Contractor (MAC) Jurisdiction K (includes New York) and Jurisdiction 6
+- **Payer**: National Government Services (NGS / Wellpoint Federal, eff. April 1, 2026) — Medicare Administrative Contractor (MAC) Jurisdiction K (includes New York) and Jurisdiction 6
 - **Official Policy Reference**: **CMS National Coverage Determination (NCD) `20.28` (*Therapeutic Embolization*)**; **no dedicated NGS Local Coverage Determination (LCD) or Local Coverage Article (LCA)** exists for adhesive capsulitis TAE (`37242`).
 - **Verification Note**: Verify current CMS Medicare Coverage Database (MCD) listings for NGS Jurisdiction K prior to service in case a new LCD/LCA is issued. Never include patient PHI in template files.
 

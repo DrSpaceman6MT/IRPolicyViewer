@@ -11,15 +11,16 @@
   - `37765` / `37766` — *Stab phlebectomy of varicose veins, 1 extremity; 10–20 incisions / > 20 incisions*
 - **Common ICD-10-CM Codes**: `I87.2` (Venous insufficiency, chronic, peripheral), `I83.009`–`I83.029` (Varicose veins with ulcer), `I83.10`–`I83.12` (Varicose veins with inflammation), `I83.209`–`I83.229` (Varicose veins with both ulcer and inflammation), `I83.811`–`I83.899` (Varicose veins with pain, swelling, or other complications)
 - **Payer**: Fidelis Care / Wellcare By Fidelis Care (New York Medicaid Managed Care, Essential Plan, Child Health Plus, Qualified Health Plans, and Medicare Advantage / Dual-Eligible Special Needs Plans [D-SNP]; Centene Clinical Policies)
-- **Official Policy Reference**: **Fidelis Care / Wellcare (Centene) Clinical Policy — *Varicose Vein Treatments*** (confirm NY Medicaid Managed Care vs. Wellcare Medicare Advantage LCD alignment via Fidelis Care Provider Portal)
-- **Verification Note**: Always confirm current Fidelis Care / Wellcare clinical policy criteria via the Fidelis Care Provider Portal prior to scheduling. Never include patient PHI in template files.
+- **Official Policy Reference**: **Centene Clinical Policy `CP.MP.146`** (*Sclerotherapy and Chemical Endovenous Ablation for Varicose Veins and Other Symptomatic Venous Disorders*) and Fidelis Care / Centene InterQual® medical necessity guidelines for **NY Medicaid Managed Care / Essential Plan / Ambetter QHP**; **Wellcare Medicare Advantage** aligns with **CMS / NGS (Wellpoint Federal) LCD `L33575`** & Billing Article `A52870`
+- **Verification Note**: Always confirm current Centene `CP.MP.146`, NY Medicaid eMedNY rules, or Wellcare Medicare Advantage LCD `L33575` alignment via the Fidelis Care Provider Portal prior to scheduling. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Endovenous Ablation, Sclerotherapy, and Phlebectomy (`36473`–`36483`, `36465`–`36471`, `37765`–`37766`)**: **Covered with Medical Necessity Criteria under Fidelis Care / Wellcare Clinical Policy**.
-  - Fidelis Care / Wellcare covers superficial venous interventions when **CEAP C2s–C6** (and/or elevated r-VCSS, e.g., **≥ 6**) symptoms interfere with daily activities, conservative compression therapy has failed, and duplex ultrasound confirms **≥ 500 ms** reflux with **≥ 3 mm** truncal vein diameter (**≥ 3.5 mm** for perforating veins).
+- **Endovenous Ablation, Sclerotherapy, and Phlebectomy (`36473`–`36483`, `36465`–`36471`, `37765`–`37766`)**: **Covered with Medical Necessity Criteria (Line-of-Business Split Below)**:
+  - **Fidelis Care (NY Medicaid Managed Care, Essential Plan, Child Health Plus, Ambetter QHP)**: Governed by **Centene Clinical Policy `CP.MP.146`** (*Sclerotherapy and Chemical Endovenous Ablation for Varicose Veins and Other Symptomatic Venous Disorders*) and applicable InterQual® / NY Medicaid criteria when **CEAP C2s–C6** (and/or elevated r-VCSS, e.g., **≥ 6**) symptoms interfere with daily activities, conservative compression therapy has failed, and duplex ultrasound confirms **≥ 500 ms** reflux with **≥ 3 mm** truncal vein diameter (**≥ 3.5 mm** for perforating veins).
+  - **Wellcare By Fidelis Care (Medicare Advantage / D-SNP)**: Must cover Original Medicare benefits aligned with **NGS / Wellpoint Federal LCD `L33575`** and **Article `A52870`** (≥ 6-week conservative trial unless C5–C6/hemorrhage/thrombophlebitis, ≥ 500 ms reflux).
   - **Cosmetic Exclusion**: Treatment of simple telangiectasias (`36468`) or small spider veins is **not covered**.
 
 ---

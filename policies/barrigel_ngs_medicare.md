@@ -5,15 +5,15 @@
 - **Related / Concurrent CPT Code**: `55876` — *Placement of interstitial device(s) for radiation therapy guidance (e.g., fiducial markers, dosimeter), prostate, any approach, single or multiple* (reported when gold fiducial seed markers are placed concurrently; apply modifier `-51` / NCCI edits per Medicare rules)
 - **Facility / Supply HCPCS Codes**: `C1889` (*Implantable/insertable device, not otherwise specified*) or `A4649` (*Surgical supply; miscellaneous*) — note that under Medicare OPPS/ASC device-intensive rules, the spacer supply cost is packaged into `55874`, though tracking codes may still be reported per billing guidance
 - **Common ICD-10-CM Codes**: `C61` (Malignant neoplasm of prostate)
-- **Payer**: National Government Services (NGS) — Medicare Administrative Contractor (MAC) for Jurisdiction K (New York, Connecticut, Massachusetts, Maine, New Hampshire, Rhode Island, Vermont) and Jurisdiction 6
-- **Official Policy Reference**: **NGS Medicare Local Coverage Determination (LCD) `L37485`** (*Prostate Rectal Spacers*) and **Billing and Coding Article `A58100`**
-- **Verification Note**: Always confirm current LCD `L37485` and Article `A58100` active revision status, covered ICD-10-CM diagnosis codes, and documentation rules on the **CMS Medicare Coverage Database (MCD)** prior to service. Never include patient PHI in template files.
+- **Payer**: National Government Services (NGS / Wellpoint Federal, eff. April 1, 2026) — Medicare Administrative Contractor (MAC) for Jurisdiction K (New York, Connecticut, Massachusetts, Maine, New Hampshire, Rhode Island, Vermont) and Jurisdiction 6
+- **Official Policy Reference**: **NGS / Wellpoint Federal Medicare Local Coverage Determination (LCD) `L37485`** (*Prostate Rectal Spacers*) and **Response to Comments Article `A58100`** (*Response to Comments: Prostate Rectal Spacers* — note: `A58100` is a stakeholder Response-to-Comments article rather than a Billing & Coding Article; check the active companion Billing & Coding Article under `L37485` on the CMS MCD for payable CPT/ICD-10 code tables)
+- **Verification Note**: Always confirm current LCD `L37485`, its active companion Billing & Coding Article, covered ICD-10-CM diagnosis codes, and documentation rules on the **CMS Medicare Coverage Database (MCD)** prior to service. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Perirectal Biodegradable Spacer (`55874`)**: **Covered** under **NGS LCD `L37485`** and **Article `A58100`** for FDA-cleared biodegradable perirectal spacer systems (including hyaluronic acid gel / Barrigel® and PEG hydrogel) placed in patients with clinically localized prostate cancer (`C61`) undergoing course-appropriate external-beam radiation therapy (EBRT, hypofractionated regimens, or SBRT) to reduce rectal radiation dosage.
+- **Perirectal Biodegradable Spacer (`55874`)**: **Covered** under **NGS / Wellpoint Federal LCD `L37485`** (with policy updates documented in **Response to Comments Article `A58100`**, including moderate hypofractionated radiotherapy) for FDA-cleared biodegradable perirectal spacer systems (including hyaluronic acid gel / Barrigel® and PEG hydrogel) placed in patients with clinically localized prostate cancer (`C61`) undergoing course-appropriate external-beam radiation therapy (EBRT, hypofractionated regimens, or SBRT) to reduce rectal radiation dosage.
 - **Concurrent Fiducial Markers (`55876`)**: Covered when medically necessary for image-guided radiotherapy targeting.
 - **Explicit NGS LCD `L37485` Non-Covered / Restricted Scenarios**:
   - Direct tumor invasion into the rectum or posterior T3/T4 extraprostatic extension into the perirectal space.
@@ -24,7 +24,7 @@
 
 ## (b) Prostate Cancer Staging & Radiation Treatment Plan
 
-- [ ] **Confirmed Prostate Malignancy**: Histologically confirmed adenocarcinoma of the prostate (`C61`) matching **Article `A58100`** covered ICD-10-CM codes.
+- [ ] **Confirmed Prostate Malignancy**: Histologically confirmed adenocarcinoma of the prostate (`C61`) matching **LCD `L37485`** and its active companion Billing & Coding Article on the CMS MCD.
 - [ ] **Localized Clinical Stage**: Clinically localized prostate cancer without posterior rectal invasion.
 - [ ] **Risk Stratification**: Document baseline PSA, Gleason score / Grade Group, and clinical T-stage.
 - [ ] **Definitive Radiation Plan & Dosimetric Rationale**: Document scheduled EBRT / moderate hypofractionation / SBRT plan and explicit rationale demonstrating dosimetric advantage (reduction of rectal radiation dose).

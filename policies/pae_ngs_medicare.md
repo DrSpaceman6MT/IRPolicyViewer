@@ -4,7 +4,7 @@
 - **Primary CPT Code**: `37243` — *Vascular embolization or occlusion, inclusive of all radiological supervision and interpretation, intraprocedural roadmapping, and imaging guidance necessary to complete the intervention; for tumors, organ ischemia, or infarction*
 - **Related / Alternate CPT Code**: `37244` — *Vascular embolization or occlusion... for arterial or venous hemorrhage or lymphatic extravasation* (applicable when performed specifically for acute/intractable gross hematuria of prostatic origin rather than elective BPH/LUTS)
 - **Common ICD-10-CM Codes**: `N40.1` (Benign prostatic hyperplasia with lower urinary tract symptoms), `R33.8` / `R33.9` (Urinary retention), `R31.0` (Gross hematuria, when applicable)
-- **Payer**: National Government Services (NGS) Medicare — Medicare Administrative Contractor (MAC) Jurisdiction K (includes New York) and Jurisdiction 6
+- **Payer**: National Government Services (NGS / Wellpoint Federal, eff. April 1, 2026) — Medicare Administrative Contractor (MAC) Jurisdiction K (includes New York) and Jurisdiction 6
 - **Official Policy Reference**: **CMS National Coverage Determination (NCD) 20.28 (*Therapeutic Embolization*)**; **no dedicated NGS Local Coverage Determination (LCD) or Local Coverage Article (LCA)** exists for PAE / CPT `37243`.
 - **Verification Note**: Verify current CMS Medicare Coverage Database (MCD) listings for NGS Jurisdiction K prior to submission in case a new LCD/LCA is published. Never include patient PHI in template files.
 

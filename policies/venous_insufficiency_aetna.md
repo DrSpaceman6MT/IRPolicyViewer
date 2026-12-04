@@ -18,8 +18,9 @@
 
 ## (a) Coverage Status
 
-- **Endovenous Ablation, Sclerotherapy, and Phlebectomy (`36473`–`36483`, `36465`–`36471`, `37765`–`37766`)**: **Covered with Strict Medical Necessity Criteria under Aetna CPB `0050`**.
-  - Aetna considers **endovenous RFA (`36475`), EVLA (`36478`), MOCA (`36473`), cyanoacrylate adhesive (`36482`), and foam sclerotherapy (`36465`)** medically necessary for incompetent great or small saphenous veins when junctional reflux, minimum vein diameter (**≥ 4.5 mm**), symptomatic impairment or complications, and failed **3-month** conservative therapy criteria are all satisfied.
+- **Endovenous Thermal & Adhesive Ablation, Sclerotherapy, and Phlebectomy (`36475`–`36479`, `36482`–`36483`, `36465`–`36471`, `37765`–`37766`)**: **Covered with Strict Medical Necessity Criteria under Aetna CPB `0050`**.
+  - Aetna considers **endovenous RFA (`36475`), EVLA (`36478`), cyanoacrylate adhesive (`36482`), and foam sclerotherapy (`36465`)** medically necessary for incompetent great or small saphenous veins when junctional reflux, minimum vein diameter (**≥ 4.5 mm**), symptomatic impairment or complications, and failed **3-month** conservative therapy criteria are all satisfied.
+  - **Mechanochemical Ablation Exclusion (MOCA — `36473` / `+36474`)**: **Experimental, Investigational, or Unproven (Non-Covered)** under Aetna CPB `0050`. Aetna explicitly classifies endomechanical / mechanochemical ablation (e.g., ClariVein, CPT `36473`/`+36474`) as experimental, investigational, or unproven and lists these codes as non-covered.
   - **Cosmetic Exclusion**: Treatment of telangiectasias (`36468`), spider veins, or asymptomatic varicose veins is **not covered** as cosmetic.
 
 ---
@@ -67,6 +68,7 @@
 - [ ] **Arterial Screening**: Confirm palpable pedal pulses or adequate ABI (≥ 0.8) before prescribing 20–30 mmHg compression.
 
 ### Exclusions (Must Explicitly Document as Absent)
+- [ ] **Mechanochemical Ablation (MOCA — `36473` / `+36474`)**: Explicitly excluded as experimental, investigational, or unproven under Aetna CPB `0050` (use covered thermal RFA `36475` / EVLA `36478` or covered non-thermal alternatives).
 - [ ] **Vein Diameter < 4.5 mm (Truncal)** or **≤ 4 mm (Tributary)** under CPB `0050` thresholds.
 - [ ] **Acute DVT** or deep venous obstruction where superficial veins act as primary collaterals.
 - [ ] **Cosmetic / Asymptomatic Veins**: Telangiectasias (`36468`) or reticular veins.

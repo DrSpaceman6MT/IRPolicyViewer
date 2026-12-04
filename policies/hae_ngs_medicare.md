@@ -7,7 +7,7 @@
   - `37243` — *Vascular embolization or occlusion... for tumors, organ ischemia, or infarction* (**generally NOT appropriate** for HAE per SIR/AMA coding guidance because hemorrhoids are benign vascular structures and therapeutic rectal ischemia/infarction is avoided, though some industry reimbursement guides mention `37243` — confirm site coding compliance)
   - Selective visceral catheterization (e.g., IMA / superior rectal artery `36245`–`36247`) and medically necessary diagnostic angiography (`75726`) may be separately reportable when NCCI edits permit.
 - **Common ICD-10-CM Codes**: `K64.0` (First degree hemorrhoids), `K64.1` (Second degree hemorrhoids), `K64.2` (Third degree hemorrhoids), `K62.5` (Hemorrhage of anus and rectum), `D50.0` (Iron deficiency anemia secondary to chronic blood loss), `D62` (Acute posthemorrhagic anemia), `Z79.01` (Long-term current use of anticoagulants)
-- **Payer**: National Government Services (NGS) Medicare — Medicare Administrative Contractor (MAC) Jurisdiction K (includes New York) and Jurisdiction 6
+- **Payer**: National Government Services (NGS / Wellpoint Federal, eff. April 1, 2026) — Medicare Administrative Contractor (MAC) Jurisdiction K (includes New York) and Jurisdiction 6
 - **Official Policy Reference**: **CMS National Coverage Determination (NCD) `20.28` (*Therapeutic Embolization*)**; **no dedicated NGS Local Coverage Determination (LCD) or Local Coverage Article (LCA)** exists for HAE / superior rectal artery embolization in NGS Jurisdiction K or Jurisdiction 6.
 - **Verification Note**: Always verify current CMS Medicare Coverage Database (MCD) listings for NGS Jurisdiction K prior to service in case a new LCD/LCA is issued. Never include patient PHI in template files.
 

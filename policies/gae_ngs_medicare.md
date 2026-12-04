@@ -8,7 +8,7 @@
 - **Common ICD-10-CM Codes**:
   - *Knee OA*: `M17.11` / `M17.12` (Unilateral primary osteoarthritis, right/left knee), `M17.0` (Bilateral primary osteoarthritis of knee), `M25.561` / `M25.562` (Pain in right/left knee)
   - *Post-TKA Hemarthrosis*: `M25.061` / `M25.062` (Hemarthrosis, right/left knee), `T84.83XA` (Hemorrhage due to internal orthopedic prosthetic devices, implants and grafts, initial encounter), `Z96.651` / `Z96.652` (Presence of right/left artificial knee joint)
-- **Payer**: National Government Services (NGS) Medicare — Medicare Administrative Contractor (MAC) Jurisdiction K (includes New York) and Jurisdiction 6
+- **Payer**: National Government Services (NGS / Wellpoint Federal, eff. April 1, 2026) — Medicare Administrative Contractor (MAC) Jurisdiction K (includes New York) and Jurisdiction 6
 - **Official Policy Reference**: **CMS National Coverage Determination (NCD) `20.28` (*Therapeutic Embolization*)**; **no dedicated NGS Local Coverage Determination (LCD) or Local Coverage Article (LCA)** exists for GAE (`37242` / `37243` / `37244`). CMS has also approved multiple Category B **Investigational Device Exemption (IDE)** clinical trials for GAE (e.g., G200111, G210321, G230245).
 - **Verification Note**: Verify current CMS Medicare Coverage Database (MCD) listings for NGS Jurisdiction K prior to service in case a new LCD/LCA is issued. Never include patient PHI in template files.
 

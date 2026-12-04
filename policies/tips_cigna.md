@@ -5,24 +5,25 @@
 - **Related / Alternate CPT Codes**: `37183` — *Revision of transvenous intrahepatic portosystemic shunt(s) (TIPS) (includes venous access, hepatic and portal vein catheterization, portography with hemodynamic evaluation, intrahepatic tract recanalization/dilatation, stent placement and all associated imaging guidance and documentation)*. *Coding Note*: Diagnostic portography (`75885` / `75887`) is bundled into `37182`/`37183` and must NOT be billed separately.
 - **Common ICD-10-CM Codes**: `K76.6` (Portal hypertension), `I85.01` (Esophageal varices with bleeding), `I85.11` (Secondary esophageal varices with bleeding), `I86.4` (Gastric varices), `R18.8` (Other ascites), `K70.31` (Alcoholic cirrhosis of liver with ascites), `K74.60` (Unspecified cirrhosis of liver), `I82.0` (Budd-Chiari syndrome), `J91.8` (Pleural effusion in other conditions classified elsewhere — hepatic hydrothorax), `K31.89` (Other specified diseases of stomach and duodenum — portal hypertensive gastropathy)
 - **Payer**: Cigna Healthcare (Commercial, Self-Funded ASO, and Medicare Advantage; selected vascular/IR utilization management via **eviCore by Evernorth**)
-- **Official Policy Reference**: **Cigna Medical Coverage Policy / eviCore Clinical Guidelines** (evaluated under Cigna standard vascular/shunt medical necessity criteria aligned with **AASLD / ALTA** and **SIR** guidelines; no standalone public Cigna TIPS-specific policy number is indexed)
-- **Verification Note**: Always confirm whether the member's plan routes `37182`/`37183` through Cigna directly or **eviCore by Evernorth**, and verify site-of-service authorization via the Cigna for Health Care Professionals / eviCore portal prior to scheduling. Never include patient PHI in template files.
+- **Official Policy Reference**: **Cigna Medical Coverage Policy `0256` (`Medical 256`)** — *Transjugular Intrahepatic Portosystemic Shunt (TIPSS)* (consistent with `dips_cigna.md`; selected vascular/IR utilization management may also route via **eviCore by Evernorth** depending on plan line)
+- **Verification Note**: Always confirm whether the member's plan routes `37182`/`37183` through Cigna directly or **eviCore by Evernorth**, verify the active revision of Policy `0256`, and confirm site-of-service authorization via `cignaforhcp.com` / eviCore portal prior to scheduling. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **TIPS Creation (`37182`) & TIPS Revision (`37183`)**: **Covered with Medical Necessity Criteria (Prior Authorization Mandatory for Elective/Outpatient Cases)**.
-  - Cigna evaluates TIPS under standard medical-necessity criteria aligned with AASLD/SIR guidelines for complicated portal hypertension refractory to conservative, pharmacologic, or endoscopic therapy:
+- **TIPS Creation (`37182`) & TIPS Revision (`37183`)**: **Covered with Medical Necessity Criteria under Cigna Medical Coverage Policy `0256` (Prior Authorization Mandatory for Elective/Outpatient Cases)**.
+  - Cigna Policy `0256` considers TIPS medically necessary (aligned with AASLD/SIR guidelines) for complicated portal hypertension refractory to conservative, pharmacologic, or endoscopic therapy:
     1. **Refractory / Acute Variceal Bleeding**: Acute esophageal, gastric, or ectopic variceal hemorrhage failing emergent endoscopic therapy, or recurrent variceal bleeding despite endoscopic band ligation (EBL) + non-selective beta-blocker (NSBB) therapy.
     2. **Refractory Ascites**: Cirrhotic ascites refractory to dietary sodium restriction, maximal tolerated diuretic therapy, and repeated large-volume paracentesis (LVP).
     3. **Refractory Hepatic Hydrothorax**: Symptomatic pleural effusion secondary to portal hypertension uncontrolled by sodium restriction and diuretics.
     4. **Budd-Chiari Syndrome**: Hepatic venous outflow obstruction unresponsive to anticoagulation.
     5. **Portal Hypertensive Gastropathy**: Recurrent bleeding despite beta-blocker therapy.
-  - **Common Cigna Non-Covered / Experimental Exclusions**:
-    - First-line primary prophylaxis of variceal bleeding
+  - **Explicit Cigna Policy `0256` Non-Covered / Experimental Exclusions**:
+    - First-line initial therapy for acute variceal hemorrhage or primary prophylaxis of first variceal bleeding
     - Isolated hepatorenal syndrome (HRS) or hepatopulmonary syndrome (HPS)
-    - Gastric antral vascular ectasia (GAVE)
+    - Gastric antral vascular ectasia (GAVE) bleeding in cirrhosis
+    - Sinusoidal obstruction syndrome (veno-occlusive disease) or isolated portal-mesenteric venous thrombosis
     - Pre-transplant portal decompression solely to reduce surgical bleeding risk
 
 ---

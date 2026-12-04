@@ -1,0 +1,36 @@
+name: Monthly Payer Policy Update Monitor
+
+on:
+  schedule:
+    - cron: '0 12 1 * *' # 1st of every month at 12:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Check tracked public policies for changes
+        id: check
+        run: python3 viewer/check_policy_updates.py --fetch --ci
+
+      - name: Open GitHub Issue if any policy changed
+        if: steps.check.outputs.has_changes == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BODY=$(tail -n 40 sources/CHANGE_LOG.md)
+          gh issue create \
+            --title "Payer Policy Update Detected ($(date -u +%Y-%m-%d))" \
+            --body "Automated monthly check detected **${{ steps.check.outputs.change_count }}** changed primary payer policy source(s). Review the affected \`policies/*.md\` checklists and re-run \`3-viewer-publish\`.\n\n\`\`\`markdown\n${BODY}\n\`\`\`"

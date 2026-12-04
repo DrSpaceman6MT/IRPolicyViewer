@@ -10,7 +10,7 @@
   - `36470` / `36471` — *Injection of sclerosing solution; single vein / multiple veins, same extremity*
   - `37765` / `37766` — *Stab phlebectomy of varicose veins, 1 extremity; 10–20 incisions / > 20 incisions*
 - **Common ICD-10-CM Codes**: `I87.2` (Venous insufficiency, chronic, peripheral), `I83.009`–`I83.029` (Varicose veins of lower extremities with ulcer), `I83.10`–`I83.12` (Varicose veins with inflammation), `I83.209`–`I83.229` (Varicose veins with both ulcer and inflammation), `I83.811`–`I83.899` (Varicose veins with pain, swelling, or other complications)
-- **Payer**: Medicare Part B — National Government Services (NGS) Jurisdiction K (NY) / Jurisdiction 6
+- **Payer**: Medicare Part B — National Government Services (NGS / Wellpoint Federal, eff. April 1, 2026) Jurisdiction K (NY) / Jurisdiction 6
 - **Official Policy Reference**: **NGS Medicare LCD `L33575`** (*Varicose Veins of the Lower Extremity, Treatment of*) and associated Billing and Coding Article **LCA `A52870`**
 - **Verification Note**: Always confirm current NGS LCD `L33575` and LCA `A52870` text via the CMS Medicare Coverage Database prior to scheduling. Never include patient PHI in template files.
 

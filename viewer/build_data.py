@@ -7,6 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 POLICIES_DIR = ROOT / "policies"
+MANIFEST_PATH = ROOT / "sources" / "manifest.json"
 OUT_FILE = Path(__file__).resolve().parent / "data.js"
 
 PROCEDURE_LABELS = {
@@ -53,12 +54,36 @@ def parse_filename(stem: str):
 
 
 def extract_meta(text: str):
-    meta = {}
-    for line in text.splitlines()[:20]:
-        m = re.match(r"^- \*\*(.+?)\*\*:\s*(.+)$", line.strip())
-        if m:
-            meta[m.group(1)] = m.group(2)
-    return meta
+    """Parse multi-line header metadata before first '---' or '## ' and normalize canonical keys."""
+    raw_blocks = {}
+    current_key = None
+    for line in text.splitlines():
+        stripped = line.strip()
+        if stripped == "---" or stripped.startswith("## "):
+            break
+        if not stripped or stripped.startswith("# "):
+            continue
+        m = re.match(r"^- \*\*(.+?)\*\*:\s*(.*)$", stripped)
+        if m and not line.startswith("  "):
+            current_key = m.group(1).strip()
+            val = m.group(2).strip()
+            raw_blocks[current_key] = [val] if val else []
+        elif current_key and line.startswith("  "):
+            sub = re.sub(r"^\s*[-*]\s+", "", line).strip()
+            if sub:
+                raw_blocks[current_key].append(sub)
+
+    joined = {k: "; ".join(v) for k, v in raw_blocks.items() if v}
+    norm = dict(joined)
+    for k, v in joined.items():
+        kl = k.lower()
+        if kl.startswith("primary cpt code"):
+            norm["Primary CPT Code"] = v
+        elif kl.startswith("common icd-10-cm code"):
+            norm["Common ICD-10-CM Codes"] = v
+        elif kl == "official policy reference":
+            norm["Official Policy Reference"] = v
+    return norm
 
 
 def extract_coverage_info(text: str):
@@ -69,7 +94,6 @@ def extract_coverage_info(text: str):
     block = m.group(1).strip()
     first_lines = [ln.strip() for ln in block.splitlines() if ln.strip().startswith("- ")][:2]
     summary = " ".join(first_lines)
-    # Flag as investigational/unproven only if primary status is NOT "covered" / "proven and medically necessary"
     first_bullet = first_lines[0].lower() if first_lines else ""
     primary_part = first_bullet.split(";")[0]
     is_covered_primary = any(
@@ -77,11 +101,17 @@ def extract_coverage_info(text: str):
         for ok in [
             "covered (medically necessary)",
             "covered with medical necessity",
+            "covered with strict medical necessity",
             "proven and medically necessary",
+            "proven / medically necessary",
+            "medically necessary / covered",
+            "broadly covered",
         ]
     )
+    # Check full first_bullet (not truncated at ';') unless primary_part already established covered status
+    check_text = primary_part if is_covered_primary else first_bullet
     is_inv = (not is_covered_primary) and any(
-        kw in primary_part
+        kw in check_text
         for kw in [
             "experimental",
             "investigational",
@@ -93,7 +123,52 @@ def extract_coverage_info(text: str):
     return is_inv, summary
 
 
+def load_manifest_index():
+    if not MANIFEST_PATH.exists():
+        return []
+    try:
+        return json.loads(MANIFEST_PATH.read_text(encoding="utf-8")).get("sources", [])
+    except Exception:
+        return []
+
+
+def resolve_source_info(proc: str, payer: str, meta: dict, manifest_sources: list):
+    matches = [
+        s for s in manifest_sources
+        if s.get("payer") == payer and proc in s.get("procedures", [])
+    ]
+    ref_lower = meta.get("Official Policy Reference", "").lower()
+    no_standalone = any(
+        ph in ref_lower
+        for ph in ["no standalone", "no dedicated", "no restrictive", "no specific", "no cms national"]
+    )
+    if payer in ("independent_health", "mvp"):
+        tier = "TIER_2_PORTAL_OR_DELEGATED_UM"
+    elif payer == "magnacare_ny_ipa":
+        tier = "TIER_3_NO_STANDALONE_POLICY"
+    elif no_standalone:
+        tier = "TIER_3_NO_STANDALONE_POLICY"
+    elif matches:
+        tier = matches[0].get("source_tier", "TIER_1_PUBLIC_POLICY")
+    else:
+        tier = "TIER_1_PUBLIC_POLICY"
+
+    refs = [
+        {
+            "policy_id": s.get("policy_id"),
+            "url": s.get("url"),
+            "access": s.get("access"),
+            "review_cadence": s.get("review_cadence"),
+            "last_checked": s.get("last_checked"),
+            "effective_date": s.get("effective_date"),
+        }
+        for s in matches
+    ]
+    return tier, refs
+
+
 def main():
+    manifest_sources = load_manifest_index()
     records = []
     for path in sorted(POLICIES_DIR.glob("*.md")):
         proc, payer = parse_filename(path.stem)
@@ -102,6 +177,7 @@ def main():
         content = path.read_text(encoding="utf-8")
         meta = extract_meta(content)
         is_inv, cov_summary = extract_coverage_info(content)
+        source_tier, source_refs = resolve_source_info(proc, payer, meta, manifest_sources)
         records.append({
             "id": path.stem,
             "procedure": proc,
@@ -112,6 +188,8 @@ def main():
             "meta": meta,
             "isInvestigational": is_inv,
             "coverageSummary": cov_summary,
+            "sourceTier": source_tier,
+            "sourceRefs": source_refs,
             "markdown": content,
         })
 

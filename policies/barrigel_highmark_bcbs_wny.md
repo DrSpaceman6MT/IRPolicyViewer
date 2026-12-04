@@ -6,7 +6,7 @@
 - **Facility / Supply HCPCS Codes**: `C1889` (*Implantable/insertable device, not otherwise specified*) or `A4649` (*Surgical supply; miscellaneous*) for hospital outpatient/ASC product tracking when required
 - **Common ICD-10-CM Codes**: `C61` (Malignant neoplasm of prostate), `D07.5` (Carcinoma in situ of prostate, when applicable)
 - **Payer**: Highmark BlueCross BlueShield of Western New York (Commercial, Self-Funded, NY Medicaid / Child Health Plus, and Highmark Medicare Advantage)
-- **Official Policy Reference**: **Highmark Medical Policy `S-275`** (Prostate Disease Treatment / Perirectal Spacer components, e.g., `S-275-002` / `S-275-005`) and **Highmark Health Options Policy `HHO-DE-MP-1093`** (*Hydrogel Spacer Use During Radiotherapy for Prostate Cancer*, Medicaid reference)
+- **Official Policy Reference**: **Highmark Medical Policy `S-275`** (Prostate Disease Treatment / Perirectal Spacer components, e.g., `S-275-002` / `S-275-005`) governing Highmark BlueCross BlueShield of Western New York Commercial, NY Medicaid / Child Health Plus, and Medicare Advantage plans.
 - **Verification Note**: Always confirm the current Highmark WNY commercial/Medicare Advantage policy text and CPT `55874` prior authorization status via **NaviNet / Highmark Provider Portal** prior to scheduling. Note that some Highmark policy language specifically references PEG hydrogel spacers (e.g., SpaceOAR®); verify Barrigel® hyaluronic acid acceptance if needed. Never include patient PHI in template files.
 
 ---

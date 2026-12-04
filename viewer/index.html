@@ -232,6 +232,38 @@
       font-size: 0.88rem;
       color: var(--muted);
     }
+    .policy-body blockquote {
+      margin: 10px 0;
+      padding: 10px 14px;
+      border-left: 4px solid var(--accent);
+      background: #f1f5f9;
+      color: var(--text);
+      border-radius: 0 6px 6px 0;
+      font-size: 0.9rem;
+    }
+    .tier-badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+    .tier-1 { background: #dcfce7; color: #166534; }
+    .tier-2 { background: #fef3c7; color: #92400e; }
+    .tier-3 { background: #e2e8f0; color: #334155; }
+    .source-link {
+      font-size: 0.8rem;
+      color: var(--accent);
+      margin-left: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .source-link:hover { text-decoration: underline; }
+    .policy-body li.task-item.sub-task {
+      margin-left: 10px;
+    }
     .policy-body li.task-item {
       list-style: none;
       margin-left: -18px;
@@ -454,6 +486,14 @@
         return str.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\*([^*]+)\*/g, "$1").replace(/`([^`]+)`/g, "$1").trim();
       }
 
+      function shortLabel(label) {
+        const colonIdx = label.indexOf(":");
+        if (colonIdx > 0 && colonIdx <= 75) {
+          return label.slice(0, colonIdx).trim();
+        }
+        return label.length > 85 ? label.slice(0, 82).trim() + "…" : label;
+      }
+
       function formatInline(text, query) {
         let html = escapeHtml(text)
           .replace(/`([^`]+)`/g, "<code>$1</code>")
@@ -489,6 +529,7 @@
           if (trimmed.startsWith("## ")) { closeList(); html += `<h2>${formatInline(trimmed.slice(3), query)}</h2>`; continue; }
           if (trimmed.startsWith("# ")) { closeList(); html += `<h1>${formatInline(trimmed.slice(2), query)}</h1>`; continue; }
 
+          const indent = lines[i].search(/\S/);
           const taskMatch = trimmed.match(/^-\s+\[([ xX])\]\s+(.*)$/);
           if (taskMatch) {
             if (!inList) { html += "<ul>"; inList = true; }
@@ -497,8 +538,9 @@
             const cleanLabel = stripMarkdown(rawText);
             const idx = taskIdx++;
             taskStates.push({ label: cleanLabel, checked, detail: "" });
+            const subCls = indent >= 2 ? " sub-task" : "";
 
-            html += `<li class="task-item ${checked ? "checked" : ""}" data-task-idx="${idx}">
+            html += `<li class="task-item${subCls} ${checked ? "checked" : ""}" data-task-idx="${idx}">
               <div class="task-row">
                 <input type="checkbox" data-task-idx="${idx}" ${checked ? "checked" : ""} />
                 <span>${formatInline(rawText, query)}</span>
@@ -507,7 +549,13 @@
             continue;
           }
 
-          const indent = lines[i].search(/\S/);
+          if (trimmed.startsWith("> ") || trimmed === ">") {
+            closeList();
+            const qText = trimmed === ">" ? "" : trimmed.slice(2);
+            html += `<blockquote>${formatInline(qText, query)}</blockquote>`;
+            continue;
+          }
+
           const bulletMatch = trimmed.match(/^[-*]\s+(.*)$/);
           if (bulletMatch) {
             if (!inList) { html += "<ul>"; inList = true; }
@@ -557,7 +605,7 @@
           lines.push("- (No criteria checked yet)");
         } else {
           met.forEach((t) => {
-            const shortTitle = t.label.split(":")[0];
+            const shortTitle = shortLabel(t.label);
             lines.push(t.detail ? `- ${shortTitle}: ${t.detail}` : `- ${t.label}`);
           });
         }
@@ -566,8 +614,7 @@
           lines.push("");
           lines.push("PENDING / TO VERIFY:");
           pending.forEach((t) => {
-            const shortTitle = t.label.split(":")[0];
-            lines.push(`- ${shortTitle}`);
+            lines.push(`- ${shortLabel(t.label)}`);
           });
         }
 
@@ -580,7 +627,7 @@
           return;
         }
         scriptBox.style.display = "block";
-        // Pull up to 2 key items from each ## section so all approval pillars are covered
+        // Pull up to 2 key items from each ## section AND split out ### Exclusions / Contraindications
         const sections = [];
         let currentSec = "Key Criteria";
         const lines = currentPolicy.markdown.split(/\r?\n/);
@@ -589,6 +636,8 @@
           const t = line.trim();
           if (t.startsWith("## ")) {
             currentSec = t.slice(3).replace(/^\([a-z]\)\s*/i, "");
+          } else if (t.startsWith("### ") && /(exclusion|contraindication)/i.test(t)) {
+            currentSec = "Mandatory Exclusions";
           } else if (/^-\s+\[([ xX])\]\s+/.test(t)) {
             if (idx < taskStates.length) {
               let secObj = sections.find((s) => s.title === currentSec);
@@ -597,7 +646,7 @@
                 sections.push(secObj);
               }
               if (secObj.items.length < 2) {
-                secObj.items.push(taskStates[idx].label.split(":")[0]);
+                secObj.items.push(shortLabel(taskStates[idx].label));
               }
             }
             idx++;
@@ -647,7 +696,17 @@
           .map((k) => `<div class="meta-item"><span class="meta-label">${escapeHtml(k)}</span>${formatInline(currentPolicy.meta[k], query)}</div>`)
           .join("");
 
-        fileRef.textContent = `Source: ${currentPolicy.filename}`;
+        const tierMap = {
+          TIER_1_PUBLIC_POLICY: ["tier-1", "Verified Public Policy"],
+          TIER_2_PORTAL_OR_DELEGATED_UM: ["tier-2", "Portal / Delegated UM — Verify in Portal"],
+          TIER_3_NO_STANDALONE_POLICY: ["tier-3", "No Standalone Policy (NCD / InterQual / SPD)"],
+        };
+        const [tierCls, tierLabel] = tierMap[currentPolicy.sourceTier] || ["tier-3", "Reference"];
+        const firstRef = (currentPolicy.sourceRefs || []).find((r) => r.url);
+        const linkHtml = firstRef
+          ? `<a class="source-link" href="${escapeHtml(firstRef.url)}" target="_blank" rel="noopener noreferrer">Official Source ↗</a>`
+          : "";
+        fileRef.innerHTML = `Source: <code>${escapeHtml(currentPolicy.filename)}</code><span class="tier-badge ${tierCls}">${escapeHtml(tierLabel)}</span>${linkHtml}`;
         policyBody.innerHTML = renderMarkdown(currentPolicy.markdown, query);
 
         policyBody.querySelectorAll('input[type="checkbox"]').forEach((cb) => {

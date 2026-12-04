@@ -18,8 +18,9 @@
 
 ## (a) Coverage Status
 
-- **Endovenous Ablation, Sclerotherapy, and Phlebectomy (`36473`–`36483`, `36465`–`36471`, `37765`–`37766`)**: **Covered with Medical Necessity Criteria under UHC *Surgical and Ablative Procedures for Venous Insufficiency and Varicose Veins* Policy**.
-  - UHC covers endovenous ablation, foam sclerotherapy, and phlebectomy when functional/physical impairments, upright duplex ultrasound demonstrating **≥ 500 ms** reflux and **≥ 3.0 mm** truncal diameter, and a failed compression therapy trial are documented.
+- **Endovenous Thermal & Adhesive Ablation, Sclerotherapy, and Phlebectomy (`36475`–`36479`, `36482`–`36483`, `36465`–`36471`, `37765`–`37766`)**: **Covered with Medical Necessity Criteria under UHC *Surgical and Ablative Procedures for Venous Insufficiency and Varicose Veins* Policy**.
+  - UHC covers endovenous thermal ablation (RFA/EVLA), cyanoacrylate adhesive (`36482`, plan-dependent), foam sclerotherapy, and phlebectomy when functional/physical impairments, upright duplex ultrasound demonstrating **≥ 500 ms** reflux and **≥ 3.0 mm** truncal diameter, and a failed compression therapy trial are documented.
+  - **Mechanochemical Ablation Exclusion (MOCA — `36473` / `+36474`)**: **Unproven and Not Medically Necessary (Non-Covered)** under UHC Commercial Medical Policy. UHC explicitly considers endovenous mechanochemical ablation (e.g., ClariVein, CPT `36473`/`+36474`) unproven and not medically necessary due to insufficient evidence of long-term efficacy.
   - **Cosmetic Exclusion**: Treatment of asymptomatic varicose veins, telangiectasias (`36468`), or spider veins for cosmetic improvement is **not covered**.
 
 ---
@@ -69,6 +70,7 @@
 - [ ] **Arterial Screening**: Confirm palpable pedal pulses or adequate ABI (≥ 0.8) prior to prescribing 20–30 mmHg compression.
 
 ### Exclusions (Must Explicitly Document as Absent)
+- [ ] **Mechanochemical Ablation (MOCA — `36473` / `+36474`)**: Explicitly excluded as unproven and not medically necessary under UHC policy.
 - [ ] **Vein Diameter < 3.0 mm** (truncal veins) or purely cosmetic telangiectasias (`36468`) / spider veins.
 - [ ] **Acute DVT** or deep venous outflow obstruction.
 - [ ] **Active Infection / Cellulitis** over the target vein, **severe PAD**, or **active pregnancy**.

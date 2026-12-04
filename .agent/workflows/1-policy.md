@@ -23,12 +23,27 @@ Unless specific payers are requested, automatically research ALL 10 payers below
 
 ## Workflow Steps
 
-1. **Search Official Payer Policies**: Search official payer medical policies (CMS NCDs, NGS LCDs/LCAs, Clinical Policy Bulletins, Medical Policies, Centene Clinical Policies, InterQual/MCG utilization guidelines) for the requested Interventional Radiology (IR) procedure, CPT code(s), and each payer in the roster.
-2. **Extract Structured Criteria**: Compile a comprehensive checklist for each payer covering all of the following:
-   - **(a) Coverage Status**: Covered with criteria vs. Investigational / Experimental / Not Medically Necessary (plus exact official policy number/title when publicly published, or note if the payer uses MCG/InterQual/plan-specific guidelines or lacks a standalone policy).
-   - **(b) Symptom Duration and Severity Scales**: Required duration of symptoms and any mandatory validated scoring/severity scales and thresholds.
-   - **(c) Failed Conservative Therapies**: Required prior conservative treatments, medications, or interventions and their minimum required durations.
-   - **(d) Imaging Modalities and Measurements**: Required pre-procedural imaging modalities (e.g., `CT`, `MR`, `US`) and exact numeric measurement thresholds or anatomical criteria.
-   - **(e) Specialist Consults and Exclusions**: Required specialist evaluations/consultations and absolute or relative exclusion criteria/contraindications.
-   - **(f) Evidence and Guidelines**: 2–4 landmark randomized controlled trials (RCTs) or SIR/AUA/ACR/ACOG/society guideline citations supporting the procedure.
-3. **Save Checklists**: Save each structured policy checklist to `policies/<procedure>_<payer>.md` using lowercase `snake_case`. Never accept, ask for, or store any patient PHI.
+1. **Search Official Payer Policies & Classify Source Tier**: Search official payer medical policies (CMS NCDs, NGS/Wellpoint Federal LCDs/LCAs, Clinical Policy Bulletins, Medical Policies, Centene Clinical Policies, InterQual/MCG utilization guidelines) for the requested Interventional Radiology (IR) procedure, CPT code(s), and each payer in the roster.
+   - Classify each payer policy into one of three Source Tiers:
+     - `TIER_1_PUBLIC_POLICY`: Verbatim public LCD/LCA, Aetna CPB, UHC Medical Policy, or indexed public Centene/Excellus/Highmark policy. Include the canonical URL in `sources/manifest.json`.
+     - `TIER_2_PORTAL_OR_DELEGATED_UM`: Portal-gated or delegated UM criteria (`myIH.com` / Evolent, MVP Availity, Highmark WNY NaviNet, Cigna/eviCore). Explicitly note portal verification is required; do not present guideline approximations as verbatim payer rules without flagging them.
+     - `TIER_3_NO_STANDALONE_POLICY`: No standalone policy exists (adjudicated via CMS NCD `20.28` / §1862(a)(1)(A), InterQual/MCG, or self-funded ERISA SPD).
+2. **Payer-Specific Guardrails (Mandatory)**:
+   - **NGS / Wellpoint Federal Medicare (`ngs_medicare`)**: Always identify as `National Government Services (NGS / Wellpoint Federal, eff. April 1, 2026) — MAC Jurisdiction K (NY) / Jurisdiction 6`. Distinguish **Billing & Coding Articles** from **Response-to-Comments Articles** (e.g., `A58100` is Response to Comments, not a Billing & Coding Article).
+   - **Highmark BCBS WNY (`highmark_bcbs_wny`)**: Cite ONLY Highmark Western NY Commercial / NY Medicaid / MA policies (`S-xxx`, `R-xx`, `07.01.xxx`). Never cite out-of-state Highmark affiliates (`HHO-DE` Delaware, `HHO-WV` West Virginia).
+   - **Univera / Excellus BCBS (`univera`)**: Use Excellus/Univera `X.01.XX` / `11.01.XX` policy numbering; never attribute non-Excellus numbering (e.g., `Medical 256`) to Univera.
+   - **Fidelis Care / Wellcare (`fidelis_wellcare`)**: Separate **Fidelis Care (NY Medicaid / Essential Plan / Ambetter QHP)** (`Centene CP.MP.*` + `eMedNY`) from **Wellcare (Medicare Advantage)** (bound by CMS NCDs and NGS/Wellpoint Federal LCDs). Check the Centene `CP.MP` index (e.g., `CP.MP.146`, `CP.MP.253`) before stating no standalone policy exists.
+   - **Cigna (`cigna`)**: Check both Cigna Medical Coverage Policies (e.g., `0256`, `0558`) and delegated **eviCore** clinical guidelines (*PVI*, *CMM*, *RadOnc*).
+   - **MagnaCare (`magnacare_ny_ipa`)**: Scope strictly to self-funded ERISA/Taft-Hartley TPA & PPO groups; **NYSHIP Empire Plan** belongs under **UnitedHealthcare (`uhc`)**, not MagnaCare.
+   - **Multi-Code Procedures**: Never lump covered and non-covered CPT codes under a single "Covered" headline (e.g., separate MOCA `36473` E/I exclusions from thermal RFA `36475` / EVLA `36478` under Aetna CPB `0050` and UHC).
+3. **Use Canonical Header & Section Schema**:
+   - Include single-line or clean sub-bulleted header keys: `- **Procedure**:`, `- **Primary CPT Code**:` (or `- **Primary CPT Codes**:`), `- **Common ICD-10-CM Codes**:`, `- **Payer**:`, `- **Official Policy Reference**:`, and `- **Verification Note**:`.
+   - Compile structured sections:
+     - **(a) Coverage Status**: Covered with criteria vs. Investigational / Experimental / Not Medically Necessary (with line-of-business and per-CPT carve-outs).
+     - **(b) Symptom Duration and Severity Scales**
+     - **(c) Failed Conservative Therapies and Duration**
+     - **(d) Imaging Modalities and Exact Numeric Measurements**
+     - **(e) Required Specialist Consults and Exclusions** (keep `### Exclusions` clearly separated from consults)
+     - **(f) Landmark RCT and Guideline Citations**
+   - Every checklist line must start with `- [ ] **Short Label**: ...` (avoid nested `- [ ]` checkboxes).
+4. **Save & Validate Checklists**: Save each structured policy checklist to `policies/<procedure>_<payer>.md` using lowercase `snake_case`, log any new public URLs in `sources/manifest.json`, and run `python3 viewer/validate_policies.py` to confirm zero schema or anti-regression errors. Never accept, ask for, or store any patient PHI.

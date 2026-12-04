@@ -9,7 +9,7 @@
   - `36012` — *Selective catheter placement, venous system; second order, or more selective, branch (e.g., left adrenal / gastrorenal shunt)* (subject to NCCI edits)
   - *Coding & Bundling Note*: Both `37241` and `37244` **include** all intraprocedural radiological supervision and interpretation (S&I), roadmapping, and imaging guidance necessary to complete the intervention. Do not unbundle routine intraprocedural venography performed to map the gastrorenal shunt during the treatment session.
 - **Common ICD-10-CM Codes**: `I86.4` (Gastric varices), `K76.6` (Portal hypertension), `K74.60` / `K74.69` (Cirrhosis of liver), `K70.30` / `K70.31` (Alcoholic cirrhosis without/with ascites), `G93.40` / `K72.90` (Hepatic encephalopathy / hepatic failure), `K92.0` (Hematemesis), `K92.1` (Melena), `D62` (Acute posthemorrhagic anemia), `I85.01` / `I85.11` (Esophageal varices with bleeding, if coexisting)
-- **Payer**: National Government Services (NGS) Medicare — Medicare Administrative Contractor (MAC) Jurisdiction K (includes New York) and Jurisdiction 6
+- **Payer**: National Government Services (NGS / Wellpoint Federal, eff. April 1, 2026) — Medicare Administrative Contractor (MAC) Jurisdiction K (includes New York) and Jurisdiction 6
 - **Official Policy Reference**: **CMS National Coverage Determination (NCD) `20.28` (*Therapeutic Embolization*)**; **no dedicated NGS Local Coverage Determination (LCD) or Local Coverage Article (LCA)** exists for BRTO / PARTO / CARTO in NGS Jurisdiction K or Jurisdiction 6.
 - **Verification Note**: Always verify current CMS Medicare Coverage Database (MCD) listings for NGS Jurisdiction K prior to service in case a new LCD/LCA is issued. Never include patient PHI in template files.
 

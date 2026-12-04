@@ -5,21 +5,21 @@
 - **Related / Alternate CPT Codes**: `37183` — *Revision of transvenous intrahepatic portosystemic shunt(s) (TIPS) (includes venous access, hepatic and portal vein catheterization, portography with hemodynamic evaluation, intrahepatic tract recanalization/dilatation, stent placement and all associated imaging guidance and documentation)*. *Coding Note*: Diagnostic portography (`75885` / `75887`) is bundled into `37182`/`37183` and must NOT be billed separately.
 - **Common ICD-10-CM Codes**: `K76.6` (Portal hypertension), `I85.01` (Esophageal varices with bleeding), `I85.11` (Secondary esophageal varices with bleeding), `I86.4` (Gastric varices), `R18.8` (Other ascites), `K70.31` (Alcoholic cirrhosis of liver with ascites), `K74.60` (Unspecified cirrhosis of liver), `I82.0` (Budd-Chiari syndrome), `J91.8` (Pleural effusion in other conditions classified elsewhere — hepatic hydrothorax), `K31.89` (Other specified diseases of stomach and duodenum — portal hypertensive gastropathy)
 - **Payer**: Univera Healthcare (Western New York) / Excellus BlueCross BlueShield (Upstate New York)
-- **Official Policy Reference**: **Excellus BCBS / Univera Healthcare Corporate Medical Policy `Medical 256`** — *Transjugular Intrahepatic Portosystemic Shunt (TIPSS)* (note: selected vascular/interventional procedures may also route via **eviCore by Evernorth** depending on plan line)
-- **Verification Note**: Always confirm member-specific benefit plan, eviCore delegation status, and the current Excellus/Univera Medical Policy `Medical 256` revision via the provider portal prior to scheduling. Never include patient PHI in template files.
+- **Official Policy Reference**: **No standalone public Univera / Excellus BCBS `7.01` Corporate Medical Policy ID is indexed for TIPS (`37182`/`37183`)**; Univera Healthcare / Excellus BCBS evaluates TIPS via **InterQual® / MCG utilization management criteria** aligned with **AASLD / ALTA** and **SIR** guidelines (and **eviCore by Evernorth** where delegated).
+- **Verification Note**: Always confirm member-specific benefit plan, eviCore delegation status, and current Excellus/Univera Corporate Medical Policy Index (`7.01` series) via the Univera provider portal prior to scheduling. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **TIPS Creation (`37182`) & TIPS Revision (`37183`)**: **Covered with Medical Necessity Criteria under Excellus / Univera Medical Policy `Medical 256`**.
-  - Excellus / Univera considers TIPS medically necessary for complicated portal hypertension refractory to standard medical, pharmacologic, or endoscopic therapy:
+- **TIPS Creation (`37182`) & TIPS Revision (`37183`)**: **Covered with Medical Necessity Criteria (Prior Authorization / InterQual® & AASLD-Aligned Review)**.
+  - Consistent with `dips_univera.md` and AASLD/SIR standards, Univera / Excellus evaluates TIPS as medically necessary for complicated portal hypertension refractory to standard medical, pharmacologic, or endoscopic therapy:
     1. **Refractory / Acute Variceal Bleeding**: Bleeding gastric, esophageal, or ectopic varices that persist or recur despite emergent endoscopic treatment (band ligation or sclerotherapy), or secondary prophylaxis of recurrent variceal bleeding.
     2. **Refractory Ascites**: Peritoneal fluid accumulation unresponsive to dietary sodium restriction and maximal diuretic therapy.
     3. **Refractory Hepatic Hydrothorax**: Pleural effusions related to cirrhosis uncontrolled by sodium restriction and diuretics.
     4. **Budd-Chiari Syndrome**: Thrombotic obstruction of major hepatic veins unresponsive to anticoagulation or direct hepatic vein interventions.
     5. **Portal Hypertensive Gastropathy**: Recurrent bleeding despite beta-blocker therapy.
-  - **Explicit `Medical 256` Non-Covered / Investigational Exclusions (Do NOT Request for These Alone)**:
+  - **Standard Clinical / Utilization Management Non-Covered Indications (Do NOT Request for These Alone)**:
     - Initial (first-line) therapy for acute variceal hemorrhage or primary prophylaxis of first variceal bleed
     - Hepatorenal syndrome (HRS) or hepatopulmonary syndrome (HPS) as isolated indications
     - Gastric antral vascular ectasia (GAVE) bleeding in cirrhosis
@@ -30,7 +30,7 @@
 
 ## (b) Required Clinical Indications, Disease Severity & Scoring
 
-*Document objective clinical indication and hepatic reserve scores for Univera / Excellus `Medical 256` review:*
+*Document objective clinical indication and hepatic reserve scores for Univera / Excellus InterQual® / eviCore review:*
 
 - [ ] **Qualifying Indication (Select and Detail Primary Indication)**:
   - **Refractory / Recurrent Variceal Bleeding**: EGD findings, variceal location, prior EBL/sclerotherapy count, and transfusion/hospitalization history.
@@ -46,7 +46,7 @@
 
 ## (c) Required Failed Conservative & Endoscopic Therapies
 
-*Excellus / Univera `Medical 256` requires documented failure of standard medical/endoscopic management:*
+*AASLD/SIR guidelines and InterQual® criteria require documented failure of standard medical/endoscopic management:*
 
 - [ ] **For Variceal Bleeding**:
   - Prior **EGD with band ligation (EBL)** or sclerotherapy/cyanoacrylate with persistent or recurrent bleeding.
@@ -88,11 +88,11 @@
 - [ ] **Uncontrolled Sepsis / Active Infection**: Active bacteremia, cholangitis, or untreated SBP.
 - [ ] **Severe Liver Failure**: MELD > 20–24 or bilirubin > 3.0 mg/dL (outside emergent salvage bleeding).
 - [ ] **Biliary Obstruction or HCC in Shunt Path**: Unrelieved biliary obstruction or hepatic malignancy along the planned tract.
-- [ ] **`Medical 256` Non-Covered Indications**: Primary variceal prophylaxis, isolated HRS/HPS, GAVE, or pre-transplant decompression solely to facilitate surgery.
+- [ ] **Unsupported / Non-Covered Clinical Indications**: Primary variceal prophylaxis, isolated HRS/HPS, GAVE, or pre-transplant decompression solely to facilitate surgery.
 
 ---
 
-## (f) Landmark RCT and Guideline Citations (Supporting Univera / Excellus `Medical 256` Submissions)
+## (f) Landmark RCT and Guideline Citations (Supporting Univera / Excellus Submissions)
 
 1. **Kaplan DE, et al. — AASLD Portal Hypertension & Varices Practice Guidance (2024)**
    - Kaplan DE, Ripoll C, Thiele M, Fortune BE, Simonetto DA, Garcia-Tsao G, Bosch J. *AASLD Practice Guidance on risk stratification and management of portal hypertension and varices in cirrhosis*. *Hepatology*. 2024;79(5):1180–1211. doi:10.1097/HEP.0000000000000647. PMID: 37870298.
