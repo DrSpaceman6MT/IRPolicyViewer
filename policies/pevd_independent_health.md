@@ -5,17 +5,19 @@
 - **Related / Coexisting CPT Codes**: `37238` — *Transcatheter placement of an intravascular stent(s), open or percutaneous, including radiological supervision and interpretation and including angioplasty within the same vessel, when performed; initial vein* (and `+37239` for each additional vein) for coexisting May-Thurner / NIVL; `37252` / `+37253` (Intravascular Ultrasound [IVUS]). *Coding Note*: Per AMA CPT rules, `37241` must NOT be reported for superficial lower extremity varicose vein ablation/sclerotherapy (`36465`–`36483`).
 - **Common ICD-10-CM Codes**: `N94.89` (Other specified conditions associated with female genital organs and menstrual cycle — PCS mapping), `I86.2` (Pelvic varices), `R10.2` (Pelvic and perineal pain), `I87.1` (Compression of vein — May-Thurner / NIVL), `I87.2` (Venous insufficiency, chronic, peripheral)
 - **Payer**: Independent Health (Western New York — Commercial, Self-Funded/Nova, MediSource Medicaid Managed Care, Essential Plan, and Medicare Advantage)
-- **Official Policy Reference**: **No standalone publicly hosted Independent Health medical policy is indexed for Pelvic Congestion Syndrome / CPT `37241`**; Independent Health restricts detailed clinical coverage criteria behind the **Independent Health Provider Portal** (Medical Policy & Pre-Authorization Lookup) and evaluates `37241` / `37238` via internal medical policies and **InterQual / MCG evidence-based criteria**
-- **Verification Note**: Always verify member-specific plan type (Commercial vs. Self-Funded vs. MediSource Medicaid vs. Medicare Advantage) and active pre-authorization requirements in the Independent Health Provider Portal prior to scheduling. Never include patient PHI in template files.
+- **Official Policy Reference**: **Independent Health Medical Policy `M20180518036`** (*Embolization of the Ovarian and Iliac Veins for Pelvic Congestion Syndrome*; **Effective Date: July 1, 2018**; **Last Revision Date: January 1, 2024**; applies to Commercial, Self-Funded, Medicare Advantage, MediSource, MediSource Connect, and Essential Plan); coexisting iliac vein stenting (`37238`) is evaluated separately under deep venous outflow obstruction criteria.
+- **Verification Note**: Always verify member-specific plan type (Commercial vs. Self-Funded SPD vs. MediSource Medicaid vs. Medicare Advantage) and active pre-authorization status (required for office or ambulatory surgery settings under `M20180518036`) in the Independent Health Provider Portal prior to scheduling. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Ovarian / Internal Iliac Vein Embolization (`37241`)**: **Prior Authorization / Case-by-Case Medical Necessity Review (Portal-Restricted Policy / InterQual or MCG Criteria)**.
-  - **Commercial & Self-Funded Plans**: Independent Health requires pre-authorization review for `37241` in the setting of PCS. Because regional WNY commercial insurers vary between conditional coverage and investigational exclusions for PCS embolization, initial documentation must be built to satisfy both **InterQual/MCG medical-necessity thresholds** and — if denied as Experimental/Investigational — **peer-to-peer review and New York State External Appeal**.
-  - **MediSource (NY Medicaid Managed Care) / Essential Plan**: Governed by NY State Department of Health Medicaid medical-necessity criteria and InterQual/MCG review; prior authorization required.
-  - **Independent Health Medicare Advantage**: Legally required to provide Original Medicare benefits under **CMS NCD `20.28`** (*Therapeutic Embolization* — reasonable and necessary standard).
+- **Ovarian / Internal Iliac Vein Embolization (`37241`)**: **Covered (Medically Necessary)** across Commercial, Self-Funded, Medicare Advantage, MediSource, MediSource Connect, and Essential Plan under **Independent Health Medical Policy `M20180518036`** when **ALL three** mandatory criteria are met:
+  1. Documentation of a **pelvic exam completed in the last year**; **AND**
+  2. **Definitive diagnostic venography, CT, or MRI**; **AND**
+  3. **Failed a trial of appropriate pharmacotherapy** (e.g., analgesics, hormonal therapy).
+  - **Pre-Authorization Requirement (`M20180518036`)**: Pre-authorization is **required** for services performed in an **office or ambulatory surgery setting**; embolization is **not covered** when the three criteria above are not met.
+  - **Independent Health Medicare Advantage**: Covered under `M20180518036` (and must also satisfy Original Medicare benefits under **CMS NCD `20.28`**).
 - **Coexisting Iliac Vein Stenting (`37238`) for May-Thurner / NIVL**: **Covered with Medical Necessity Criteria (Prior Authorization Required)**.
   - Evaluated independently from PCS embolization under deep venous outflow obstruction criteria; medically necessary when CTV/MRV/venography/IVUS confirms **> 50% iliac vein stenosis** with symptomatic venous outflow obstruction (CEAP C3–C6 chronic venous insufficiency, refractory pelvic/limb venous hypertension, or acute/recurrent iliofemoral DVT).
 
@@ -23,7 +25,7 @@
 
 ## (b) Required Symptom Duration and Severity Scales
 
-*Document complete chronicity, characteristic orthostatic venous symptoms, and validated scores to satisfy Independent Health utilization management:*
+*Document complete chronicity, characteristic orthostatic venous symptoms, and validated scores alongside the 3 mandatory `M20180518036` criteria:*
 
 - [ ] **Symptom Duration**: Persistent, non-cyclic **chronic pelvic pain for ≥ 6 months** impairing daily activities, employment, or quality of life.
 - [ ] **Positional / Orthostatic Worsening**: Deep pelvic ache or heaviness that **worsens with prolonged standing, walking, sitting upright, or late in the day**, and improves with recumbency or leg elevation.
@@ -40,7 +42,7 @@
 
 ## (c) Required Failed Conservative Therapies and Duration
 
-*Document adequate trial, inadequate relief, intolerance, or contraindication to conservative therapies:*
+*Independent Health Policy `M20180518036` explicitly requires documented failure of a trial of appropriate pharmacotherapy (e.g., analgesics, hormonal therapy):*
 
 - [ ] **NSAIDs / Analgesics**: Scheduled trial of oral NSAIDs (e.g., ibuprofen, naproxen, celecoxib) and/or non-opioid pelvic pain analgesics for **≥ 3–6 months** with inadequate relief or documented GI/renal contraindication.
 - [ ] **Hormonal Suppression Therapy**: Documented trial of ovarian suppression for **≥ 3–6 months** — **progestins** (medroxyprogesterone acetate, etonogestrel implant, levonorgestrel IUD), **combined oral contraceptives**, or **GnRH agonists** — OR explicit documentation of contraindication (VTE risk, migraine with aura), intolerable adverse effects, or fertility preservation preference.
@@ -51,18 +53,18 @@
 
 ## (d) Required Imaging Modalities and Exact Numeric Measurements
 
-*Submit full imaging reports with exact millimeter measurements and hemodynamic parameters:*
+*Independent Health Policy `M20180518036` explicitly requires **definitive diagnostic venography, CT, or MRI** (pair pelvic Doppler US with CTV/MRV or diagnostic venography):*
 
-- [ ] **Transvaginal & Transabdominal Pelvic Doppler Ultrasound (US)**:
-  - **Ovarian Vein Diameter**: Exact caliber in **mm** (abnormal **≥ 6 mm**; high-specificity **≥ 6–8 mm**).
-  - **Pelvic / Para-Uterine Varices**: Tortuous pelvic varices **≥ 4–5 mm** (ideally **> 5–6 mm**), dilated myometrial arcuate veins crossing midline, and polycystic ovarian morphology if present.
-  - **Venous Reflux**: Documented **retrograde/caudal flow** (> 0.5–1.0 sec) on Valsalva/upright provocation or **slow flow (< 3 cm/sec)**.
-- [ ] **Pelvic CT Venography (CTV) or MR Venography (MRV)**:
+- [ ] **Definitive Diagnostic Pelvic CT/CTV, MRI/MRV, or Venography (Mandatory per `M20180518036`)**:
   - **Ovarian Vein Diameter**: Exact right and left ovarian vein diameters (**≥ 6–8 mm**; high-specificity **> 8 mm**).
   - **Para-Uterine Varices**: **≥ 4 ipsilateral tortuous para-uterine veins > 4 mm** with pelvic venous plexus congestion.
   - **Proximal Venous Outflow Evaluation (Mandatory Safety & `37238` Check)**:
     - **May-Thurner / Left Common Iliac Vein (NIVL)**: Document exact percent diameter/area stenosis (**> 50% threshold**) and cross-pelvic/ascending lumbar collaterals.
     - **Nutcracker / Left Renal Vein**: Document presence/absence of **> 50% aortomesenteric compression** to avoid occluding a vital renal collateral pathway.
+- [ ] **Transvaginal & Transabdominal Pelvic Doppler Ultrasound (US) (Adjunctive Hemodynamic Screening)**:
+  - **Ovarian Vein Diameter**: Exact caliber in **mm** (abnormal **≥ 6 mm**; high-specificity **≥ 6–8 mm**).
+  - **Pelvic / Para-Uterine Varices**: Tortuous pelvic varices **≥ 4–5 mm** (ideally **> 5–6 mm**), dilated myometrial arcuate veins crossing midline, and polycystic ovarian morphology if present.
+  - **Venous Reflux**: Documented **retrograde/caudal flow** (> 0.5–1.0 sec) on Valsalva/upright provocation or **slow flow (< 3 cm/sec)**.
 - [ ] **Catheter Venography (± IVUS)**:
   - Confirms gonadal/internal iliac reflux, delayed contrast washout (**stasis > 20 seconds**), cross-pelvic collaterals, and **IVUS > 50% iliac vein area stenosis** if `37238` stenting is performed.
 
@@ -71,7 +73,7 @@
 ## (e) Required Specialist Consults and Exclusions
 
 ### Required Consults & Pre-Procedure Workup
-- [ ] **Gynecology Consultation (Mandatory)**: Formal gynecologic evaluation (pelvic exam, Pap/STI testing as appropriate, pelvic US/MRI ± laparoscopy if clinically indicated) ruling out primary gynecologic causes of chronic pelvic pain and supporting multidisciplinary IR referral.
+- [ ] **Pelvic Exam Completed Within the Last 12 Months (Mandatory per `M20180518036` — Critical for Telemedicine!)**: Documented hands-on **pelvic exam completed within the past 1 year** by Gynecology/referring specialist (date and findings recorded in the telemedicine note), ruling out primary gynecologic causes of chronic pelvic pain and supporting multidisciplinary IR referral.
 - [ ] **Additional Specialty Clearance (As Indicated)**: Urology (excluding interstitial cystitis), GI (excluding IBS/IBD), or physical medicine/pelvic floor evaluation (excluding MSK/neuropathic pain).
 - [ ] **Negative Pregnancy Test**: Documented negative urine or serum **β-hCG** in all patients of childbearing potential.
 - [ ] **Baseline Labs**: CBC, serum creatinine / eGFR, and coagulation profile (INR/platelets).

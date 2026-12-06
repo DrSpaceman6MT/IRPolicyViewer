@@ -406,7 +406,7 @@
     {
       "id": "cigna_evicore_policies",
       "payer": "cigna",
-      "policy_id": "Cigna Medical Policies (0256 / 0558) & eviCore Guidelines (PVI / CMM-607 / RadOnc)",
+      "policy_id": "Cigna Medical Policies (0256 / 0558) & eviCore Guidelines (PVI V2.0.2025 / CMM-607 / RadOnc)",
       "title": "Cigna Coverage Policies & eviCore Delegated Clinical Guidelines",
       "procedures": [
         "aliya_pef",
@@ -428,16 +428,16 @@
       "access": "portal_required",
       "url": "https://static.cigna.com/assets/chcp/resourceLibrary/coveragePolicies/index.html",
       "review_cadence": "annual_jan",
-      "local_file": null,
+      "local_file": "sources/portal_uploads/Cigna_Peripheral_Vascular_Interventions.pdf",
       "sha256": null,
-      "last_checked": null,
+      "last_checked": "2026-12-06T00:00:00Z",
       "last_modified_header": null,
-      "effective_date": null
+      "effective_date": "October 1, 2025"
     },
     {
       "id": "highmark_wny_portal",
       "payer": "highmark_bcbs_wny",
-      "policy_id": "Highmark WNY Medical Policies (S-147 / S-158 / S-172 / S-179 / S-275 / S-327 / R-15 / 07.01.055)",
+      "policy_id": "Highmark WNY Medical Policies (S-137-006 / S-147 / S-172-002 / S-179 / S-275-014 / S-327 / R-15 / MCG A-0226 (29th Ed) / N-24-005)",
       "title": "Highmark BCBS of Western New York Provider Portal (NaviNet)",
       "procedures": [
         "barrigel",
@@ -455,9 +455,9 @@
       "review_cadence": "quarterly",
       "local_file": null,
       "sha256": null,
-      "last_checked": null,
+      "last_checked": "2026-12-06T00:00:00Z",
       "last_modified_header": null,
-      "effective_date": null
+      "effective_date": "July 1, 2026"
     },
     {
       "id": "univera_excellus_policies",
@@ -480,19 +480,20 @@
       "review_cadence": "quarterly",
       "local_file": null,
       "sha256": null,
-      "last_checked": null,
+      "last_checked": "2026-12-06T00:00:00Z",
       "last_modified_header": null,
-      "effective_date": null
+      "effective_date": "October 15, 2026"
     },
     {
       "id": "fidelis_centene_policies",
       "payer": "fidelis_wellcare",
-      "policy_id": "Centene CP.MP.36 / CP.MP.146 / CP.MP.253 + Fidelis eMedNY / Wellcare MA",
+      "policy_id": "Centene CP.MP.36 / CP.MP.146 (Rev 09/23) / CP.MP.253 + MCG A-0567 + Fidelis eMedNY / Wellcare MA",
       "title": "Fidelis Care / Wellcare (Centene) Clinical Policy Library & Provider Portal",
       "procedures": [
         "frozen_shoulder_embolization",
         "gae",
         "hae",
+        "pevd",
         "venous_insufficiency"
       ],
       "source_tier": "TIER_2_PORTAL_OR_DELEGATED_UM",
@@ -501,14 +502,14 @@
       "review_cadence": "quarterly",
       "local_file": null,
       "sha256": null,
-      "last_checked": null,
+      "last_checked": "2026-12-06T00:00:00Z",
       "last_modified_header": null,
-      "effective_date": null
+      "effective_date": "September 2023"
     },
     {
       "id": "independent_health_portal",
       "payer": "independent_health",
-      "policy_id": "Independent Health Portal / Evolent (RadMD) / InterQual",
+      "policy_id": "Independent Health Policies (M20180518036 PCS / M050801572 Varicose Veins / M20150623055 Experimental) / Evolent (RadMD) / InterQual",
       "title": "Independent Health Provider Portal (myIH.com \u2014 Login Required)",
       "procedures": [
         "aliya_pef",
@@ -535,9 +536,9 @@
       "review_cadence": "quarterly",
       "local_file": null,
       "sha256": null,
-      "last_checked": null,
+      "last_checked": "2026-12-06T00:00:00Z",
       "last_modified_header": null,
-      "effective_date": null
+      "effective_date": "November 1, 2025"
     },
     {
       "id": "mvp_portal",
@@ -608,5 +609,106 @@
       "effective_date": null
     }
   ],
-  "portal_uploads": {}
+  "portal_uploads": {
+    "Cigna_Peripheral_Vascular_Interventions.pdf": {
+      "sha256": "989cb8546fef2291b47b85d71257f0eea0a79ee8239473f98c1aa29bc167e2b8",
+      "size_bytes": 1382112,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "Excellus_BPH_PAE_Policy.pdf": {
+      "sha256": "10f2337a922158049584516081554c24bb47cca2760cb27b5b5c01c6aeb25b62",
+      "size_bytes": 270267,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "Excellus_Varicose_Veins_Policy.pdf": {
+      "sha256": "1eb8f2092494b8bf561a278fc08eee53ad4b199e77d0847b7dd04cfde51320de",
+      "size_bytes": 396569,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "Fidelis_PCS_Embo_Policy.pdf": {
+      "sha256": "28591ae56dff7df362026f70ad32bf97210b28a361c5a41183af0720a7e14412",
+      "size_bytes": 387502,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "Fidelis_Pain_Inj_Policy.pdf": {
+      "sha256": "cff7481e50833fd3ade17a17b22906c2d4d809b8bd40732f051898be153df849",
+      "size_bytes": 479604,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "Fidelis_RF_Uterine_Ablation_Policy.pdf": {
+      "sha256": "199e7f92de1ccdb758c17870105b115aa1898734958b481c91c1bf7512af8245",
+      "size_bytes": 308635,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "Fidelis_Venaseal_and_Vein_Disorders_Policy.pdf": {
+      "sha256": "ef60b8d44edabf71ebcfe5ff8fa6bced82b1e7500e5c64cda50d7b00d0b7b1a1",
+      "size_bytes": 202932,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "Highmark_Ablation_of_Solid_Tumors_Policy.pdf": {
+      "sha256": "360b1a50d8ed9ad02e631bc1b10170b5fbd5282119ab51a68f020641bf6cc81e",
+      "size_bytes": 4845356,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "Highmark_Commercial_Prostate_Policy.pdf": {
+      "sha256": "7dd92a5ec98bc2eb85bdbecd7e2f347a9c130b573ee15c0eac55ca2b76a4cc71",
+      "size_bytes": 1580254,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "Highmark_Embolization_for_PCS_Policy.pdf": {
+      "sha256": "e0893f0bf4d61b1ee865c552bf9a36f41360c0e7a6b991cda82dba279b40713b",
+      "size_bytes": 669999,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "Highmark_Kypho_Policy.pdf": {
+      "sha256": "ad2242499e69c74ddb02dce7aa1c12c7b9518187498a5ebf3992d4d1d73dc38f",
+      "size_bytes": 298275,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "Highmark_Miscellaneous_Procedures_Policy.pdf": {
+      "sha256": "0bc9dc11d1050c142e2008b09dc39628044ca07346c261123758227734ab353b",
+      "size_bytes": 2080221,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "IHA_Experimental_Policy.pdf": {
+      "sha256": "848a473d4996a09207622b509ef324392700c0b65ad7825d5bc7c07bc73c3099",
+      "size_bytes": 314534,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "IHA_PCS_Policy.pdf": {
+      "sha256": "2a075e4166a0c25fba24fa181395c5021e71bc1c376d3208d2cfd8d7fb860e4b",
+      "size_bytes": 303501,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "IHA_Varicose_Veins_Policy.pdf": {
+      "sha256": "ce1d2b5b421b44155b190b03b6f6901637c6209233b8539e38adf00ab6b7ce1c",
+      "size_bytes": 398534,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "Univera_Kypho_Policy.pdf": {
+      "sha256": "7feb9a634a31f2119bf93ee60bebc5d6c52653924fb543828867da3685afb436",
+      "size_bytes": 3160647,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "Univera_Liver_TARE_Policy.pdf": {
+      "sha256": "44c0b991ffcb1d28290597933264ddeefda18b72f6f8d0fc918ecdc1ad2dba4f",
+      "size_bytes": 226307,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "Univera_PCS_Policy.pdf": {
+      "sha256": "0e8d8bc1a7e7491d8e31c819288d7b11b784b79a4c11186322d047f40ffd4b52",
+      "size_bytes": 502943,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "Univera_Thermal_Ablation_for_Tumors_Policy.pdf": {
+      "sha256": "cdf94172d3c3123b9f761b3d82ce548ddafb2c2578973c53abdb39064615ee9f",
+      "size_bytes": 221358,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    },
+    "Univera_Varicose_Veins_Policy.pdf": {
+      "sha256": "58a63ee070201ba2957f67638cd4dc676e8ba0a422ddaefe093018e615a9e6d3",
+      "size_bytes": 473108,
+      "last_indexed": "2026-12-06T20:42:43Z"
+    }
+  }
 }

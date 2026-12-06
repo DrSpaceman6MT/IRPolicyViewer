@@ -9,15 +9,15 @@
   - **Bronchoscopic Distinction (`C8005`)**: Applies ONLY to transbronchial/bronchoscopic PEF ablation, NOT percutaneous CT-guided IR ablation.
 - **Common ICD-10-CM Codes**: `C34.11` / `C34.12` / `C34.31` / `C34.32` / `C34.90` (Malignant neoplasm of bronchus and lung — specify exact lobe and laterality), `C78.01` / `C78.02` / `C78.00` (Secondary malignant neoplasm of lung — lung metastases)
 - **Payer**: Independent Health (Western New York — Commercial, Self-Funded/Nova, MediSource Medicaid Managed Care, Essential Plan, and Medicare Advantage)
-- **Official Policy Reference**: **No standalone publicly hosted Independent Health medical policy is indexed for `0600T` / Aliya PEF**; Independent Health restricts detailed clinical coverage criteria behind the **Independent Health Provider Portal** (Medical Policy & Pre-Authorization Lookup) and evaluates Category III `0600T` via internal experimental/investigational policies and **InterQual / MCG criteria**
+- **Official Policy Reference**: **Independent Health Medical Policy `M20150623055`** (*Experimental or Investigational Treatment Utilization Review Decisions*; **Effective Date: January 1, 1984**; **Last Revision Date: November 1, 2025**; related policy: Clinical Trials `M011011296`), alongside proprietary **InterQual / MCG criteria** via `myIH.com` (no standalone policy is indexed for `0600T` / Aliya PEF).
 - **Verification Note**: Always verify member-specific plan type (Commercial vs. Self-Funded/Nova vs. MediSource Medicaid vs. Medicare Advantage) and active pre-authorization requirements in the Independent Health Provider Portal prior to scheduling. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Percutaneous Aliya PEF Lung Ablation (`0600T`)**: **Prior Authorization Required / Experimental-Investigational Denial Risk (Portal-Restricted Policy / InterQual or MCG)**.
-  - **Commercial & Self-Funded (Nova) Plans**: Category III CPT `0600T` requires pre-authorization and is routinely flagged as **Experimental / Investigational** under InterQual/MCG and Independent Health internal policies outside of qualifying clinical trials or compelling medical-necessity exceptions.
+- **Percutaneous Aliya PEF Lung Ablation (`0600T`)**: **Prior Authorization Required / Experimental-Investigational Denial Risk (Policy `M20150623055` / InterQual or MCG)**.
+  - **Commercial & Self-Funded (Nova) Plans**: Category III CPT `0600T` requires pre-authorization and is evaluated under **Independent Health Policy `M20150623055`** (Effective January 1, 1984; Last Revision November 1, 2025 — covering Commercial, Self-Funded, Medicare Advantage, MediSource, MediSource Connect, Essential Plan, and Child Health Plus), requiring **individual case review by an Independent Health medical director** evaluating final FDA clearance/approval (IDE alone insufficient), peer-reviewed RCTs/well-conducted cohort studies, and Hayes Inc./UpToDate/NCCN/HHS/NYS DOH/NY DFS guidance; coverage may be considered where commonly accepted treatments have failed or are harmful/ineffective (or under Clinical Trials Policy `M011011296`).
   - **MediSource (NY Medicaid Managed Care) / Essential Plan**: Governed by NY State Department of Health Medicaid medical-necessity standards and InterQual/MCG; prior authorization required.
   - **Independent Health Medicare Advantage**: Must follow Original Medicare coverage standards; absent a supportive NGS LCD for lung IRE, initial PA faces E/I scrutiny unless framed under clinical trial coverage or individual medical necessity.
   - **Appeal Pathways**: Peer-to-peer review, **NY State External Appeal** (Article 49 for commercial/Essential Plan), **NY Medicaid Fair Hearing** (MediSource), or ERISA external review (self-funded Nova).

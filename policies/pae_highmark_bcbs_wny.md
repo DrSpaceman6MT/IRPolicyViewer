@@ -1,66 +1,66 @@
 # Prior-Authorization Policy Checklist: Prostate Artery Embolization (PAE) — Highmark BCBS of Western New York
 
 - **Procedure**: Prostate Artery Embolization (PAE) / Prostatic Arterial Embolization
-- **Primary CPT Code**: `37243` — *Vascular embolization or occlusion, inclusive of all radiological supervision and interpretation, intraprocedural roadmapping, and imaging guidance necessary to complete the intervention; for tumors, organ ischemia, or infarction*
-- **Related / Alternate CPT Codes**: `37244` (vascular embolization for arterial/venous hemorrhage — relevant only for refractory prostatic hematuria/bleeding, distinct from elective BPH); `53899` / `55899` (unlisted urinary/male genital codes sometimes referenced in payer bulletins — do not use when `37243` applies)
-- **Common ICD-10-CM Codes**: `N40.1` (Benign prostatic hyperplasia with lower urinary tract symptoms), `R33.8` / `R33.9` (Urinary retention), `R31.0` (Gross hematuria, if applicable)
+- **Primary CPT Code**: `37243` — *Vascular embolization or occlusion, inclusive of all radiological supervision and interpretation, intraprocedural roadmapping, and imaging guidance necessary to complete the intervention; for tumors, organ ischemia, or infarction* (Highmark Policy `S-275-014` lists CPT codes `37242`, `37243`, and `37244` under Prostatic Artery Embolization)
+- **Related / Alternate CPT Codes**: `37244` (vascular embolization for arterial/venous hemorrhage — listed in `S-275-014` alongside `37242`/`37243` for acute or refractory prostatic hematuria)
+- **Common ICD-10-CM Codes**: `N40.1` (Benign prostatic hyperplasia with lower urinary tract symptoms), `R33.8` / `R33.9` (Urinary retention), `R31.0` (Gross hematuria, if applicable), `C61` (Malignant neoplasm of prostate, when utilized prior to radiation therapy)
 - **Payer**: Highmark BlueCross BlueShield of Western New York (Highmark Western and Northeastern New York)
-- **Official Policy Reference**: **Highmark Medical Policy `07.01.055` (Bulletin `07.01.055-001`)** — *Prostate Artery Embolization for Benign Prostatic Hyperplasia*
-- **Verification Note**: Always confirm member-specific benefit plan and current Highmark Provider Resource Center / Availity bulletin at the time of service. Never include patient PHI in template files.
+- **Official Policy Reference**: **Highmark Commercial Medical Policy — New York `S-275-014`** (*Prostate Disease: Diagnosis, Staging, and Treatment*; **Effective Date: July 1, 2026**; Issued Date: July 1, 2026; Last Revision Date: June 2026; Annual Review: June 2026; supersedes historical policy `07.01.055`)
+- **Verification Note**: Always confirm member-specific benefit plan (Commercial vs. Medicare Advantage vs. ASO) and current Highmark Provider Resource Center / Availity bulletin at the time of service. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Status**: **Investigational / Experimental (Non-Covered)** for lower urinary tract symptoms (LUTS) secondary to benign prostatic hyperplasia (BPH).
-- **Policy Rationale**: Highmark considers the published clinical evidence insufficient to determine the long-term net health outcome of PAE compared with established surgical standards (e.g., TURP), and classifies PAE for BPH as investigational/non-covered across inpatient and outpatient settings.
-- **Plan-Line Nuances & Appeal Pathways**:
-  - **Commercial Plans (Highmark BCBS WNY)**: Initial prior authorization / claims for `37243` for BPH are typically denied as Experimental/Investigational. Documentation must be built for **medical-necessity exception requests, peer-to-peer review, and New York State External Appeal** (experimental/investigational appeal pathway under NY Insurance Law).
-  - **Highmark Medicare Advantage Plans**: Legally required to cover Original Medicare benefits (see CMS NCD 20.28), but Highmark frequently applies internal policy `07.01.055` during initial utilization review; comprehensive medical-necessity and trial/guideline documentation is critical for approval or reconsideration.
-  - **Refractory Prostatic Hematuria**: Acute or refractory gross hematuria of prostatic origin is a distinct clinical indication (typically billed under CPT `37244` for hemorrhage) and is generally evaluated separately from elective BPH investigational exclusions.
+- **Status**: **Covered (Medically Necessary)** under **Highmark Commercial Medical Policy — New York `S-275-014`** (Effective July 1, 2026) when **ANY** of the following three clinical indications is met:
+  1. **Benign Prostatic Hyperplasia (BPH)**: Individual must have tried/failed or had incomplete resolution of symptoms with medical management (e.g., finasteride or dutasteride) **AND** must have moderate-to-severe lower urinary tract symptoms (LUTS) by International Prostate Symptom Score (IPSS) **AND** **prostate gland size must be greater than 40 grams**.
+  2. **Hematuria**: **5-alpha reductase inhibitor therapy failed** **AND** acute or recurrent bleeding is uncontrolled with conservative measures.
+  3. **Radiation Therapy**: Individual has a **diagnosis of prostate cancer** **AND** plans to utilize **radiation therapy** for treatment.
+- **Not Medically Necessary Threshold**: Under `S-275-014`, prostatic artery embolization (PAE) not meeting the criteria above is considered **not medically necessary** (rather than experimental/investigational).
+- **Plan-Line Nuances**:
+  - **Commercial Plans (Highmark BCBS WNY)**: Covered under `S-275-014` across all commercial lines of insured business and, if elected, ASO. Document the exact qualifying pathway (BPH > 40 g + IPSS + failed medical management, refractory hematuria, or pre-radiotherapy prostate cancer) explicitly in the consult note.
+  - **Highmark Medicare Advantage Plans**: Must cover Original Medicare benefits (CMS NCD `20.28` / NGS reasonable-and-necessary standards).
 
 ---
 
 ## (b) Required Symptom Duration and Severity Scales
 
-*Because Highmark classifies PAE as investigational, it does not publish affirmative commercial coverage thresholds. To support medical-necessity exceptions, peer-to-peer review, and NY external appeals, document the following SIR/AUA/trial-aligned criteria:*
+*Document the exact qualifying `S-275-014` criteria for BPH, refractory hematuria, or pre-radiation therapy:*
 
-- [ ] **Symptom Duration**: Persistent moderate-to-severe LUTS secondary to BPH for **≥ 6 months** (or documented acute/chronic catheter-dependent urinary retention, or recurrent/refractory gross prostatic hematuria).
-- [ ] **International Prostate Symptom Score (IPSS)**: Moderate-to-severe symptoms — target **IPSS ≥ 15** (minimum **≥ 13**; note **8–19** = moderate, **20–35** = severe).
-- [ ] **IPSS Quality of Life (QoL) Score**: Significant symptom bother — **QoL ≥ 3** (scale 0–6; 3 = mixed, 4 = mostly dissatisfied, 5 = unhappy, 6 = terrible).
-- [ ] **Sexual Function Baseline (Recommended when relevant)**: **IIEF-5** (SHIM) or **IIEF-15** score if preservation of erectile/ejaculatory function is a documented clinical driver against TURP.
-- [ ] **Urinary Retention Status (If Applicable)**: Number of failed trial-without-catheter (TWOC) attempts, indwelling Foley catheter duration, or clean intermittent catheterization (CIC) frequency.
+- [ ] **Qualifying Indication Pathway (Select Applicable `S-275-014` Track)**:
+  - **BPH Track**: Moderate-to-severe LUTS secondary to BPH documented by **IPSS ≥ 8** (moderate 8–19, severe 20–35; target **IPSS ≥ 13–15** with **QoL ≥ 3**), **prostate size > 40 grams**, and failed/incomplete medical therapy.
+  - **Hematuria Track**: Acute or recurrent gross hematuria of prostatic origin uncontrolled with conservative measures after failed 5-alpha reductase inhibitor therapy.
+  - **Radiation Therapy Track**: Confirmed prostate cancer diagnosis (`C61`) with documented plan for radiation therapy.
+- [ ] **Symptom Duration**: Document LUTS/BPH duration (typically **≥ 6 months** for elective BPH, or duration/frequency of recurrent prostatic hematuria episodes).
+- [ ] **International Prostate Symptom Score (IPSS) & Quality of Life (QoL)**: Record numeric **IPSS total score** (moderate-to-severe) and **IPSS QoL score (0–6)** — mandatory under `S-275-014` for the BPH indication.
+- [ ] **Sexual Function Baseline (Recommended)**: **IIEF-5** (SHIM) or **IIEF-15** score if preservation of erectile/ejaculatory function is a clinical consideration.
+- [ ] **Urinary Retention Status (If Applicable)**: Document failed trial-without-catheter (TWOC) attempts, indwelling Foley catheter duration, or clean intermittent catheterization (CIC) frequency.
 
 ---
 
 ## (c) Required Failed Conservative Therapies and Duration
 
-Document failure, inadequate symptom relief, intolerance, or medical contraindication to standard medical AND surgical therapies:
+Document failure, incomplete symptom resolution, intolerance, or medical contraindication to standard medical therapy per `S-275-014`:
 
+- [ ] **5-Alpha Reductase Inhibitor (5-ARI)** (e.g., **finasteride** or **dutasteride** — explicitly named in `S-275-014` for both BPH and Hematuria pathways):
+  - Document agent, dose, duration (minimum **≥ 3–6 months** when feasible), and incomplete symptom resolution, failure to control bleeding, or intolerance/contraindication.
 - [ ] **Alpha-1 Adrenergic Blocker** (e.g., tamsulosin, alfuzosin, silodosin, terazosin, doxazosin):
-  - Minimum adequate trial duration: **≥ 4–12 weeks** (ideally **≥ 3–6 months**), OR documented intolerance/contraindication (e.g., orthostatic hypotension, syncope, dizziness, retrograde ejaculation, intraoperative floppy iris syndrome risk).
-- [ ] **5-Alpha Reductase Inhibitor (5-ARI)** (e.g., finasteride, dutasteride) — particularly for enlarged glands (≥ 30–40 mL):
-  - Minimum adequate trial duration: **≥ 3–6 months**, OR documented intolerance/contraindication (e.g., sexual dysfunction, gynecomastia, depression).
-- [ ] **Adjunctive Medical Therapy (If Applicable)**: Trial of PDE-5 inhibitor (tadalafil) or anticholinergic / beta-3 agonist (for storage/overactive bladder symptoms), if clinically indicated.
-- [ ] **Surgical Risk / Contraindication / Unsuitability Documentation (Critical for Appeals)**:
-  - Explicitly document why standard surgical alternatives (**TURP, HoLEP, simple prostatectomy, or transurethral MISTs**) are contraindicated, high-risk, or inappropriate:
-    - High anesthetic/perioperative risk (e.g., ASA Class III/IV, cardiopulmonary comorbidities)
-    - Uninterruptible anticoagulation or dual antiplatelet therapy (bleeding risk)
-    - Large or giant prostate gland (**> 80 mL** or **> 100 mL**) where standard TURP carries elevated morbidity/TUR syndrome risk
-    - Prior pelvic/urethral surgery or strictures making transurethral instrumentation hazardous
-    - Patient informed refusal of general anesthesia or transurethral surgery due to retrograde ejaculation/incontinence risks
+  - Document trial duration (**≥ 4–12 weeks**) and inadequate relief or intolerance/contraindication (e.g., orthostatic hypotension, syncope, dizziness, retrograde ejaculation, intraoperative floppy iris syndrome risk).
+- [ ] **Conservative Hematuria Measures (If Hematuria Track)**: Document failed conservative measures (e.g., bladder irrigation/catheterization, discontinuation/adjustment of anticoagulants if feasible, cystoscopic fulguration) alongside failed 5-ARI therapy.
+- [ ] **Surgical Risk / Contraindication / Patient Preference Context (Supporting Documentation)**:
+  - Although `S-275-014` does not restrict PAE strictly to non-surgical candidates, document any elevated surgical/anesthetic risk (ASA III/IV, uninterruptible anticoagulation, urethral stricture, desire to avoid erectile/ejaculatory dysfunction or TUR syndrome) to reinforce medical necessity.
 
 ---
 
 ## (d) Required Imaging Modalities and Exact Numeric Measurements
 
-- [ ] **Prostate Volume & Morphology Imaging**: **Pelvic MR** (preferred for zonal anatomy and cancer screening), **Transrectal Ultrasound (TRUS / US)**, or **Pelvic CT**:
-  - **Exact Prostate Volume (mL or g)**: Document measured volume. Optimal PAE candidates typically have gland volume **≥ 40–50 mL** (acceptable **≥ 30 mL**; particularly strong medical-necessity justification for large glands **> 80 mL** or giant glands **> 200 mL**).
-  - **Morphology**: Document presence/size (mm) of **median lobe / intravesical prostatic protrusion (IPP)** and absence of suspicious focal lesions (e.g., PI-RADS 1–2 on multiparametric MR).
-- [ ] **Pre-Procedural Vascular Planning Imaging (Recommended)**: **Pelvic CT Angiography (CTA)** or **MR Angiography (MRA)** documenting prostatic arterial anatomy and confirming absence of prohibitive pelvic atherosclerotic occlusion or extreme tortuosity.
-- [ ] **Bladder Emptying & Functional Measurements**:
-  - **Post-Void Residual (PVR)** via bladder **US**: Document exact volume in **mL** (elevated PVR, e.g., **> 100–150 mL**, or complete urinary retention/catheter dependence).
-  - **Uroflowmetry (Qmax)**: Document peak urinary flow rate in **mL/sec** (target **Qmax < 12–15 mL/sec** with voided volume **≥ 125–150 mL**; omit if catheter-dependent).
+- [ ] **Prostate Volume / Gland Size Measurement (Mandatory for BPH Track: > 40 grams)**: **Pelvic MR**, **Transrectal Ultrasound (TRUS / US)**, or **Pelvic CT**:
+  - **Exact Prostate Gland Size (grams or mL)**: Explicitly confirm **> 40 grams** (Highmark `S-275-014` numeric threshold for BPH PAE).
+  - **Morphology**: Document presence/size (mm) of median lobe / intravesical prostatic protrusion (IPP) and absence of suspicious focal lesions (e.g., PI-RADS 1–2 on multiparametric MR) for BPH patients.
+- [ ] **Pre-Procedural Vascular Planning Imaging (Recommended)**: **Pelvic CT Angiography (CTA)** or **MR Angiography (MRA)** documenting prostatic arterial anatomy and confirming absence of prohibitive pelvic atherosclerotic occlusion.
+- [ ] **Bladder Emptying & Functional Measurements (Supporting Workup)**:
+  - **Post-Void Residual (PVR)** via bladder **US**: Document exact volume in **mL** (or catheter dependence).
+  - **Uroflowmetry (Qmax)**: Document peak urinary flow rate in **mL/sec** and voided volume in **mL** when available.
 
 ---
 

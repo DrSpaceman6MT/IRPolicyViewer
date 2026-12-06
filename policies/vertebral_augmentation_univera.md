@@ -4,26 +4,29 @@
 - **Primary CPT Codes**:
   - **Vertebroplasty**: `22510` (cervicothoracic, 1 vertebral body), `22511` (lumbosacral, 1 vertebral body), `22512` (each additional vertebral body, add-on)
   - **Balloon Kyphoplasty / Mechanical Augmentation**: `22513` (thoracic, 1 vertebral body), `22514` (lumbar, 1 vertebral body), `22515` (each additional vertebral body, add-on)
+  - **Related HCPCS & Non-Covered Codes (`6.01.17`)**: `C1062` (intravertebral body fracture augmentation with implant), `C7504`/`C7505` (percutaneous vertebroplasties), `C7507`/`C7508` (percutaneous vertebral augmentations); **`0200T` / `0201T`** (percutaneous sacroplasty — **explicitly Investigational for ALL indications** under `6.01.17`)
   - *Note*: Imaging guidance and intraprocedural bone biopsy (when performed) are inclusive/bundled into `22510`–`22515`.
 - **Common ICD-10-CM Codes**: `M80.08XA` (Age-related osteoporosis with current pathological fracture, vertebra, initial encounter), `M80.88XA` (Other/steroid-induced osteoporosis with current pathological fracture, vertebra, initial encounter), `M48.54XA` / `M48.56XA` (Collapsed vertebra, NEC — thoracic / lumbar, initial encounter), `M84.58XA` (Pathological fracture in neoplastic disease, vertebra, initial encounter) paired with `C90.00` (Multiple myeloma) or `C79.51` (Secondary malignant neoplasm of bone), `D18.09` (Aggressive vertebral hemangioma)
 - **Payer**: Univera Healthcare / Excellus BlueCross BlueShield (Commercial, Self-Funded, Medicaid Managed Care, Essential Plan, and Medicare Advantage)
-- **Official Policy Reference**: **Excellus BCBS / Univera Healthcare Medical Policy `6.01.17`** — *Percutaneous Vertebroplasty/Mechanical Vertebral Augmentation and Percutaneous Sacroplasty* (Medicare Advantage also follows **CMS / NGS LCD `L33569`** & Article `A56178`)
+- **Official Policy Reference**: **Excellus BCBS / Univera Healthcare Medical Policy `6.01.17`** (*Percutaneous Vertebroplasty/Mechanical Vertebral Augmentation and Percutaneous Sacroplasty*; **Current Effective Date: October 15, 2026**; Committee Approval `06/18/26`; Next Review Date: June 2027; Medicare Advantage also follows **CMS / NGS LCD `L33569`** & Article `A56178`)
 - **Verification Note**: Always confirm member-specific contract (Commercial vs. Medicare Advantage vs. Medicaid) and check the current Excellus/Univera Provider Portal version of Policy `6.01.17` prior to submission. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Status**: **Covered (Medically Necessary with Prior Authorization)** under shared Excellus BCBS / Univera Medical Policy `6.01.17` when strict acute vs. subacute clinical, conservative-care, imaging, and osteoporosis-program criteria are met.
-- **Covered Clinical Indications**:
-  - **Osteoporotic / Steroid-Induced VCFs (Thoracic or Lumbar Spine)**:
-    - **Acute Presentation (0–6 weeks)**: Covered when acute axial pain persists at a severe level **preventing independent transfers and/or ambulation** and correlates directly with the fractured level.
-    - **Subacute Presentation (> 6 weeks)**: Covered when persistent pain shows less than clinically meaningful improvement despite **4 weeks** of BOTH prescription pharmacotherapy AND a provider-directed exercise program.
-  - **Neoplastic / Pathologic VCFs**: Explicitly covered for painful, debilitating vertebral compression fractures secondary to **osteolytic metastatic disease** or **multiple myeloma** concordant with diagnostic imaging.
-  - **Painful Aggressive Vertebral Hemangioma & Kümmell Disease**: Evaluated under Policy `6.01.17` / medical necessity criteria when causing refractory severe focal pain or unstable osteonecrosis (intravertebral cleft) without neurologic/cord compression.
+- **Status**: **Covered (Medically Necessary with Prior Authorization)** under shared Excellus BCBS / Univera Medical Policy `6.01.17` (Effective October 15, 2026) when strict level-range/count limits (**≤ 2 levels of T5–L5** on the same date of service), acute vs. subacute clinical, conservative-care, imaging, and osteoporosis-program criteria are met.
+- **Covered Clinical Indications (`6.01.17`)**:
+  - **Associated Surgical Procedure**: Prophylactic vertebroplasty (including adjacent vertebrae if needed) to facilitate fusion surgery at **≤ 2 levels of T5–L5** on the same date of service.
+  - **Malignant Conditions**: Imaging concordant with symptoms/exam showing **osteolytic metastases** (including multiple myeloma) or **primary malignant neoplasm of bone/bone marrow** causing significant daily pain with clinically significant functional impairment (exempt from provider-directed non-surgical trial under Urgent/Emergent guidelines).
+  - **Non-Malignant Conditions (Osteoporotic, Osteolytic, Steroid-Induced VCF, Kümmell Disease, Aggressive Hemangioma/Eosinophilic Granuloma)** — performed at **≤ 2 levels of T5–L5** on the same date of service:
+    - **Acute Presentation (0–6 weeks)**: Covered when axial pain in the thoracic/lumbar spine persists at a level **preventing independent transfers and/or ambulation** and correlates with the fracture level.
+    - **Subacute Presentation (> 6 weeks)**: Covered when axial pain shows less than clinically meaningful improvement despite **BOTH** (unless contraindicated): (a) **4 weeks** of prescription-strength analgesics, steroids, and/or NSAIDs **AND** (b) **4 weeks** of a provider-directed exercise program.
 - **Mandatory Policy `6.01.17` Osteoporosis Requirement**:
-  - For osteoporotic VCFs, Policy `6.01.17` explicitly requires **enrollment in an osteoporosis treatment and prevention program** (or documented BMD evaluation and bone-health management plan).
-- **Not Medically Necessary**: Fully healed fractures, fractures responding appropriately to conservative therapy, asymptomatic VCFs, prophylactic augmentation, and indications lacking sufficient peer-reviewed evidence.
+  - For osteoporotic compression fractures, Policy `6.01.17` explicitly requires **enrollment in an osteoporosis treatment and prevention program** after the fracture.
+- **Explicitly Not Medically Necessary / Investigational under `6.01.17`**:
+  - **Not Medically Necessary**: Lumbar/thoracic radiculopathy or facet disease, trigger points, insufficiency fractures/lesions of sacrum or coccyx, and contraindications (vertebra plana, burst fracture/cord compression, radiculopathy from HNP, unstable fracture, untreated stenosis/facet pain, active infection/UTI/osteomyelitis, severe cardiopulmonary disease, uncorrected coagulopathy, cement allergy).
+  - **Investigational (`6.01.17` Sections IV & V)**: **Percutaneous sacroplasty (`0200T`, `0201T`) for ALL indications**; **vertebrae of the cervical spine and thoracic levels T1–T4**; **chronic back pain > 6 months** (even with old compression fractures); non-painful/non-aggressive hemangioma; prophylactic treatment for osteoporosis; spinoplasty (OptiMesh); radiofrequency kyphoplasty (StabiliT); vertebral body stenting; and non-FDA-approved cements (e.g., Norian XR/SRS). Also NOT separately reimbursed when combined with open spine procedures.
 
 ---
 
@@ -67,7 +70,7 @@ Document failure, inadequate relief, or contraindication to structured conservat
   - **Alternative Imaging (If MR Contraindicated)**: **Spine CT** confirming acute fracture morphology and intact posterior cortex **PLUS** **Nuclear Medicine Bone Scan / SPECT-CT** showing focal intense radiotracer uptake at the target level (with plain radiographs if documenting interval collapse).
   - *Recency*: Within **30 days** for Medicare Advantage (LCD `L33569`); within 30–60 days strongly recommended for Commercial Policy `6.01.17`.
 - [ ] **Exact Numeric Radiographic Measurements**:
-  - **Target Level(s)**: Name exact thoracic or lumbar level(s) and confirm **≤ 3 levels** per session.
+  - **Target Level(s)**: Name exact thoracic or lumbar level(s) and confirm **≤ 2 levels of T5–L5** on the same date of service per Policy `6.01.17` (**cervical and T1–T4 levels are investigational** under Commercial `6.01.17`; Medicare Advantage LCD `L33569` allows up to 3 levels T1–L5).
   - **Vertebral Body Height Loss (%)**: Measure anterior, mid-body, and posterior height loss (e.g., **> 25% height reduction** or **progressive interval collapse**; confirm adequate residual height avoiding complete vertebra plana / severe anatomical destruction).
   - **Focal Kyphosis**: Document segmental kyphotic angle (degrees).
   - **Posterior Wall & Spinal Canal Integrity**: Confirm absence of severe anatomical disruption, significant canal retropulsion, or spinal cord compression requiring open surgical decompression.
@@ -90,7 +93,8 @@ Document failure, inadequate relief, or contraindication to structured conservat
 - [ ] **Uncorrectable bleeding disorder / coagulopathy**
 - [ ] **Severe unmanaged anatomical disruption or spinal cord compression requiring open surgical decompression**
 - [ ] **Pregnancy** or known severe **PMMA bone cement allergy**
-- [ ] **> 3 vertebral levels** treated in a single session
+- [ ] **Chronic Back Pain > 6 Months, Cervical/T1–T4 Levels, or Sacroplasty (`0200T`/`0201T`)** (all explicitly investigational under `6.01.17`)
+- [ ] **> 2 vertebral levels** treated on the same date of service under Commercial `6.01.17` (or **> 3 levels** under Medicare Advantage LCD `L33569`)
 
 ---
 

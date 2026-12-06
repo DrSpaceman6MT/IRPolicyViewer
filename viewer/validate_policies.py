@@ -129,6 +129,44 @@ def main():
         if f.name == "tips_cigna.md" and "0256" not in text:
             errors.append(f"{f.name}: Missing Cigna Policy 0256 reference")
 
+        if f.name == "pae_highmark_bcbs_wny.md":
+            if "S-275-014" not in text:
+                errors.append(f"{f.name}: Missing Highmark Policy S-275-014 reference")
+            if m_cov and re.search(r"^\s*-\s+\*\*Status\*\*:\s*\*\*(Investigational|Experimental|Non-Covered)", m_cov.group(1), re.I | re.M):
+                errors.append(f"{f.name}: PAE is covered under S-275-014 and must not be classified as Investigational/Non-Covered")
+
+        if f.name == "pevd_highmark_bcbs_wny.md":
+            if "S-172-002" not in text:
+                errors.append(f"{f.name}: Missing Highmark Policy S-172-002 reference")
+            if m_cov and not re.search(r"experimental\s*/?\s*investigational|non-covered", m_cov.group(1).splitlines()[0], re.I):
+                errors.append(f"{f.name}: PCS embolization must be classified as Experimental/Investigational (Non-Covered) under S-172-002")
+
+        if f.name == "renal_cryoablation_highmark_bcbs_wny.md":
+            if "S-137-006" not in text:
+                errors.append(f"{f.name}: Missing Highmark Policy S-137-006 reference")
+            if "S-158" in text:
+                errors.append(f"{f.name}: Outdated/incorrect Highmark policy number S-158 still present (should be S-137-006)")
+
+        if f.name == "pevd_independent_health.md" and "M20180518036" not in text:
+            errors.append(f"{f.name}: Missing Independent Health Policy M20180518036 reference")
+
+        if f.name == "venous_insufficiency_independent_health.md":
+            if "M050801572" not in text:
+                errors.append(f"{f.name}: Missing Independent Health Policy M050801572 reference")
+            if not re.search(r"(MOCA|ClariVein|36473).{0,180}(experimental|investigational)", text, re.I | re.S):
+                errors.append(f"{f.name}: MOCA (36473) must be flagged as experimental/investigational under M050801572")
+
+        if f.name == "pevd_fidelis_wellcare.md" and "A-0567" not in text:
+            errors.append(f"{f.name}: Missing MCG A-0567 reference")
+
+        if f.name == "venous_insufficiency_fidelis_wellcare.md":
+            if not (re.search(r"lidocaine allergy", text, re.I) and re.search(r"small saphenous vein", text, re.I)):
+                errors.append(f"{f.name}: Must document CP.MP.146 VenaSeal restriction (SSV only, or GSV with lidocaine allergy)")
+
+        if f.name == "venous_insufficiency_univera.md":
+            if not re.search(r"(MOCA|36473).{0,180}investigational", text, re.I | re.S):
+                errors.append(f"{f.name}: MOCA (36473) must be flagged as investigational under Policy 7.01.47")
+
         # Non-fatal provenance warnings
         if not re.search(r"(effective|last reviewed|revision date)", text, re.I):
             warnings.append(f"{f.name}: No explicit effective/revision date string recorded")

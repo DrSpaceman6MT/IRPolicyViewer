@@ -6,17 +6,18 @@
 - **Facility / Supply HCPCS Codes**: `C1889` (*Implantable/insertable device, not otherwise specified*) or `A4649` (*Surgical supply; miscellaneous*) for hospital outpatient/ASC product tracking when required
 - **Common ICD-10-CM Codes**: `C61` (Malignant neoplasm of prostate), `D07.5` (Carcinoma in situ of prostate, when applicable)
 - **Payer**: Highmark BlueCross BlueShield of Western New York (Commercial, Self-Funded, NY Medicaid / Child Health Plus, and Highmark Medicare Advantage)
-- **Official Policy Reference**: **Highmark Medical Policy `S-275`** (Prostate Disease Treatment / Perirectal Spacer components, e.g., `S-275-002` / `S-275-005`) governing Highmark BlueCross BlueShield of Western New York Commercial, NY Medicaid / Child Health Plus, and Medicare Advantage plans.
-- **Verification Note**: Always confirm the current Highmark WNY commercial/Medicare Advantage policy text and CPT `55874` prior authorization status via **NaviNet / Highmark Provider Portal** prior to scheduling. Note that some Highmark policy language specifically references PEG hydrogel spacers (e.g., SpaceOAR®); verify Barrigel® hyaluronic acid acceptance if needed. Never include patient PHI in template files.
+- **Official Policy Reference**: **Highmark Commercial Medical Policy — New York `S-275-014`** (*Prostate Disease: Diagnosis, Staging, and Treatment*; **Effective Date: July 1, 2026**; Issued Date: July 1, 2026; Last Revision Date: June 2026; Annual Review: June 2026) governing Highmark BlueCross BlueShield of Western New York Commercial and ASO plans (Highmark Medicare Advantage follows CMS/NGS LCDs and NCDs).
+- **Verification Note**: Always confirm the current Highmark WNY commercial/Medicare Advantage policy text and CPT `55874` prior authorization status via **NaviNet / Highmark Provider Portal** prior to scheduling. **Material / Product Verification Note**: Highmark `S-275-014` explicitly names **Polyethylene-glycol Hydrogel (PEG)** (e.g., SpaceOAR®) under `55874` rather than specifically naming hyaluronic acid (Barrigel®); confirm product-level acceptance under `55874` during PA submission when using Barrigel®. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Perirectal Biodegradable Spacer (`55874`)**: **Medically Necessary (Prior Authorization Required)** under Highmark policy `S-275` for men with localized prostate cancer (`C61`) undergoing external-beam radiotherapy or other eligible radiation therapy to reduce rectal radiation toxicity.
+- **Perirectal Biodegradable Spacer (`55874`)**: **Medically Necessary (Prior Authorization Required)** under **Highmark Commercial Medical Policy `S-275-014`** (Effective July 1, 2026) for individuals diagnosed with **prostate cancer (`C61`) who are going to be treated with radiotherapy**.
+- **Product / Material Nuance (`S-275-014`)**: Policy `S-275-014` lists **Polyethylene-glycol Hydrogel (PEG)** under CPT `55874` without explicitly naming stabilized hyaluronic acid (Barrigel®). Confirm product-level eligibility under `55874` with Highmark UM/NaviNet if submitting specifically for Barrigel®.
 - **Concurrent Fiducial Markers (`55876`)**: Covered when ordered by Radiation Oncology for image-guided radiotherapy targeting.
 - **Explicit Exclusions / Investigational Stance**:
-  - Use of perirectal spacers for indications **other than** localized prostate cancer undergoing eligible radiotherapy, or when clinical criteria are not met, is classified as experimental/investigational and non-covered.
+  - Under `S-275-014`, PEG hydrogel spacer usage not meeting the criteria above (e.g., indications other than prostate cancer undergoing radiotherapy) is classified as **experimental/investigational, and therefore non-covered**.
 
 ---
 

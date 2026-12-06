@@ -5,7 +5,7 @@
 - **Related / Alternate CPT Codes**: `37244` (vascular embolization for arterial/venous hemorrhage — used for acute postpartum hemorrhage, abnormal placentation hemorrhage, or bleeding uterine AVM)
 - **Common ICD-10-CM Codes**: `D25.0` (Submucous leiomyoma), `D25.1` (Intramural leiomyoma), `D25.2` (Subserosal leiomyoma), `D25.9` (Leiomyoma of uterus, unspecified), `N92.0` (Excessive and frequent menstruation), `D50.0` (Iron deficiency anemia secondary to blood loss), `N94.6` (Dysmenorrhea, unspecified), `N94.10` (Dyspareunia), `N80.03` (Adenomyosis — note coverage restrictions below)
 - **Payer**: Cigna Healthcare (Commercial, Employer Self-Insured, Individual Exchange, and Cigna Medicare Advantage)
-- **Official Policy Reference**: **Cigna / eviCore by Evernorth Peripheral Vascular Intervention (PVI) Clinical Guidelines (*Uterine Artery Embolization*)** — CPT `37243` is on Cigna's Master Precertification List and undergoes prior authorization review through **eviCore by Evernorth**
+- **Official Policy Reference**: **Cigna Medical Coverage Policies — *Peripheral Vascular Intervention (PVI) Guidelines `V2.0.2025`*, Section `PVI.400.A`** (*Uterine Artery Embolization*; **Effective Date: October 1, 2025**) administered by **eviCore by Evernorth** — CPT `37243` is on Cigna's Master Precertification List and undergoes prior authorization review through **eviCore by Evernorth**
 - **Verification Note**: Verify member-specific benefit plan and current eviCore by Evernorth PVI clinical guideline version via the Cigna/eviCore provider portal prior to scheduling. Never include patient PHI in template files.
 
 ---

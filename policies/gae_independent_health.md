@@ -9,7 +9,7 @@
   - *Knee OA*: `M17.11` / `M17.12` (Unilateral primary osteoarthritis, right/left knee), `M17.0` (Bilateral primary osteoarthritis of knee), `M25.561` / `M25.562` (Pain in right/left knee)
   - *Post-TKA Hemarthrosis*: `M25.061` / `M25.062` (Hemarthrosis, right/left knee), `T84.83XA` (Hemorrhage due to internal orthopedic prosthetic devices, implants and grafts, initial encounter), `Z96.651` / `Z96.652` (Presence of right/left artificial knee joint)
 - **Payer**: Independent Health (Western NY Commercial, Self-Funded/Nova, MediSource Medicaid Managed Care, Essential Plan, and Independent Health Medicare Advantage)
-- **Official Policy Reference**: **No standalone public Independent Health medical policy exists for GAE**; evaluated through the **Independent Health Provider Policies & Guidelines portal (`myIH.com`)** utilizing proprietary **InterQual® / MCG Care Guidelines** and Independent Health's general **Experimental / Investigational Technology** assessment criteria.
+- **Official Policy Reference**: **Independent Health Medical Policy `M20150623055`** (*Experimental or Investigational Treatment Utilization Review Decisions*; **Effective Date: January 1, 1984**; **Last Revision Date: November 1, 2025**; related policy: Clinical Trials `M011011296`), alongside proprietary **InterQual® / MCG Care Guidelines** via `myIH.com` (no affirmative standalone IHA medical policy exists for GAE).
 - **Verification Note**: Always verify current member-specific benefit plan and pre-service authorization rules through `myIH.com` prior to scheduling. Never include patient PHI in template files.
 
 ---
@@ -17,7 +17,7 @@
 ## (a) Coverage Status
 
 - **Symptomatic Knee Osteoarthritis (`37242` / `37243`)**: **Investigational / Unproven (Non-Covered by Default; Case-by-Case Medical Director Review Required)**.
-  - **Policy Rationale**: Without an affirmative standalone policy or positive InterQual/MCG criteria for osteoarthritis GAE, Independent Health routinely classifies GAE for knee osteoarthritis as investigational/unproven due to limited long-term comparative RCT durability data versus established therapies.
+  - **Policy Rationale (`M20150623055`)**: Under Policy `M20150623055` (applicable to Commercial, Self-Funded, Medicare Advantage, MediSource, MediSource Connect, Essential Plan, and Child Health Plus), all requests for interventions deemed experimental/investigational undergo **individual case review by an Independent Health medical director** evaluating final FDA approval (IDE alone insufficient), peer-reviewed RCTs/well-conducted cohort studies proving equivalent or superior net health outcomes and safety, and endorsements from Hayes Inc., UpToDate, national professional societies, HHS, NYS DOH, and NY DFS. Coverage may be considered when commonly accepted procedures have failed or are harmful/ineffective.
 - **Recurrent Hemarthrosis Following Total Knee Arthroplasty (`37244`)**: **Covered with Medical Necessity (Hemorrhage Indication via Prior Authorization)**.
   - **Policy Rationale**: Spontaneous recurrent post-TKA hemarthrosis refractory to conservative measures is evaluated under standard vascular hemorrhage/embolization criteria (`37244`) rather than elective osteoarthritis investigational exclusions.
 - **Plan-Line Nuances & Appeal Pathways**:

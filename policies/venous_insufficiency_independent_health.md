@@ -11,63 +11,66 @@
   - `37765` / `37766` — *Stab phlebectomy of varicose veins, 1 extremity; 10–20 incisions / > 20 incisions*
 - **Common ICD-10-CM Codes**: `I87.2` (Venous insufficiency, chronic, peripheral), `I83.009`–`I83.029` (Varicose veins with ulcer), `I83.10`–`I83.12` (Varicose veins with inflammation), `I83.209`–`I83.229` (Varicose veins with both ulcer and inflammation), `I83.811`–`I83.899` (Varicose veins with pain, swelling, or other complications)
 - **Payer**: Independent Health (WNY Commercial, Self-Funded, Medicaid Managed Care / MediSource, and Medicare Advantage)
-- **Official Policy Reference**: **Independent Health Medical Policy — *Varicose Vein Treatments*** (administered via Independent Health Utilization Management / Provider Portal)
-- **Verification Note**: Always confirm current Independent Health medical policy text and prior-authorization channel via the Independent Health Provider Portal prior to scheduling. Never include patient PHI in template files.
+- **Official Policy Reference**: **Independent Health Medical Policy `M050801572`** (*Varicose Veins*; **Effective Date: August 1, 2005**; **Last Reviewed Date: September 1, 2024**; applies to Commercial, Self-Funded, MediSource, MediSource Connect, Child Health Plus, Essential Plan, and Medicare Advantage [Medicare Advantage defers to CMS / NGS Jurisdiction K LCD `L33575` & Article `A52870`])
+- **Verification Note**: Always confirm current Independent Health medical policy text and prior-authorization channel via the Independent Health Provider Portal (`myIH.com`) prior to scheduling. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Endovenous Ablation, Sclerotherapy, and Phlebectomy (`36473`–`36483`, `36465`–`36471`, `37765`–`37766`)**: **Covered with Medical Necessity Criteria under Independent Health Medical Policy**.
-  - Independent Health covers superficial venous interventions when functional CVI symptoms interfere with ADLs (or skin changes/ulceration are present), conservative compression therapy has failed, and duplex ultrasound confirms **> 500 ms** truncal reflux.
-  - **Cosmetic Exclusion**: Treatment of isolated telangiectasias (`36468`), spider veins, or asymptomatic reticular veins is **not covered**.
+- **Endovenous Ablation (RFA, EVLA, VenaSeal), Ligation/Stripping, Phlebectomy, and Sclerotherapy (`36475`–`36479`, `36482`–`36483`, `36465`–`36471`, `37765`–`37766`)**: **Covered with Medical Necessity Criteria under Independent Health Medical Policy `M050801572`** (note line-of-business and modality restrictions below).
+  - **Commercial & Self-Funded (`M050801572` Section I & II)**: Covers RFA, EVLA, ligation/stripping, and VenaSeal for great/small saphenous vein reflux when **ONE** complication trigger is met (intractable venous stasis ulcer ≥ 1 month*, single significant hemorrhage or multiple minor hemorrhages, recurrent superficial thrombophlebitis) **OR ALL** clinical/imaging criteria are met: **CEAP Class ≥ C3** (strictly C3 or higher; C2 alone does NOT qualify), **VCSS ≥ 5**, severe/intractable leg pain & swelling interfering with ADLs for **≥ 3 months**, reflux **> 0.5 seconds** in an accredited US/vascular lab*, vein diameter **≥ 3 mm** with submitted ultrasound print images*, and **≥ 3 months (12 weeks)** conservative therapy. Ambulatory phlebectomy, SEPS, and sclerotherapy (including **Varithena 1% microfoam**) follow the same complication triggers or require failure of prior venous procedures + CEAP ≥ C3 + VCSS ≥ 5 + ≥ 3 mm + ≥ 3 months conservative therapy.
+  - **Experimental / Investigational Exclusions (`M050801572` Section III & IV)**: **Mechanochemical endovenous ablation (MOCA / ClariVein `36473`–`36474`)** and **Coil Embolization (`37241`)** for any varicose vein procedure are explicitly **Experimental and Investigational (Non-Covered)**; foam sclerotherapy of the saphenous vein at its junction with the deep venous system and isolated cosmetic sclerotherapy are not covered.
+  - **MediSource (NY Medicaid) / MediSource Connect / Child Health Plus / Essential Plan**: Covers sclerotherapy, RFA, EVLA, and stab phlebectomy using Commercial criteria; **MediSource explicitly does NOT cover cyanoacrylate adhesion (VenaSeal `36482`) or MOCA (`36473`)**.
+  - **Medicare Advantage**: Governed by **CMS / NGS LCD `L33575`** & **Article `A52870`** (pre-authorization not required for MA; retro-review applies using LCD criteria).
+  - **Credentialing (`M050801572`)**: Interventional Radiologists are explicitly included among credentialed specialists.
 
 ---
 
 ## (b) Required Symptom Duration and Severity Scales
 
-*Document symptomatic functional impairment, CEAP clinical class, and VCSS aligned with Independent Health medical necessity criteria:*
+*Document symptomatic functional impairment, CEAP clinical class, and VCSS strictly aligned with Independent Health Policy `M050801572`:*
 
-- [ ] **Functional ADL Impairment**: Moderate-to-severe chronic lower extremity symptoms (pain, aching, heaviness, fatigue, swelling/edema, burning, or nocturnal cramping) that interfere with activities of daily living (ADLs).
-- [ ] **CEAP Clinical Classification (2020 Update)**: Document **CEAP Class C2s through C6** (**C3–C6** strongly supported; **C0–C1** excluded):
-  - **C2s** (Symptomatic varicose veins), **C3** (Edema), **C4a** (Pigmentation/eczema), **C4b** (Lipodermatosclerosis/atrophie blanche), **C4c** (Corona phlebectatica), **C5** (Healed ulcer), **C6** (Active open ulcer).
-- [ ] **Venous Clinical Severity Score (VCSS)**: Document baseline **0–30 VCSS** score.
-- [ ] **Complications (If Present)**: Active/healed venous stasis ulceration, bleeding varicosities, or recurrent superficial thrombophlebitis.
+- [ ] **Functional ADL Impairment (≥ 3 Months)**: Documentation by the treating physician of severe or intractable pain and swelling of the legs interfering with activities of daily living (i.e., unable to perform normal household or work activities) for **at least 3 months**.
+- [ ] **CEAP Clinical Classification**: Document **CEAP Class C3 or higher** (**C3–C6** strictly required under `M050801572` Commercial non-ulcer/non-bleeding pathway; **C0–C2** do not meet elective Commercial criteria without ulcer/hemorrhage/thrombophlebitis):
+  - **C3** (Edema), **C4a** (Pigmentation/eczema), **C4b** (Lipodermatosclerosis/atrophie blanche), **C4c** (Corona phlebectatica), **C5** (Healed ulcer), **C6** (Active open ulcer).
+- [ ] **Venous Clinical Severity Score (VCSS)**: Document baseline VCSS **≥ 5** (mandatory threshold under `M050801572` for both endovenous ablation and phlebectomy/sclerotherapy).
+- [ ] **Qualifying Complication Triggers (Alternate Pathway)**: Intractable venous stasis ulceration of **at least 1 month** (photographic evidence required*), single episode of significant hemorrhage or multiple episodes of minor hemorrhage, or recurrent superficial thrombophlebitis.
 
 ---
 
 ## (c) Required Failed Conservative Therapies and Duration
 
-*Independent Health requires a documented trial of conservative management prior to invasive intervention:*
+*Independent Health `M050801572` requires clinical documentation from ALL treating practitioners (including specialists and PCPs) confirming a minimum **3-month (12-week)** conservative trial with start date and ongoing evaluation:*
 
-- [ ] **Conservative Trial Duration**: Documented failed trial of conservative medical management lasting **6–12 weeks (3 months)** (document **3 months** whenever possible) with persistent functional symptoms.
-- [ ] **Medical-Grade Compression Stockings**: Graduated compression stockings (**20–30 mmHg**) with documented daily compliance.
-- [ ] **Adjunctive Conservative Measures**: Leg elevation, regular walking/exercise, avoidance of prolonged standing, and OTC analgesics/NSAIDs as needed.
-- [ ] **Exceptions**: Active venous stasis ulcers (C6), bleeding varicosities, or recurrent superficial thrombophlebitis.
+- [ ] **Conservative Trial Duration**: Minimum **3 months (12 weeks)** with documented start date and ongoing evaluation prior to intervention.
+- [ ] **Prescription Medical-Grade Compression Stockings**: Regular use of prescription medical-grade compression stockings for **12 weeks**.
+- [ ] **All Mandatory Adjunctive Conservative Elements (`M050801572`)**: Explicitly document **leg elevation**, **NSAIDs**, **regular ambulation**, **weight loss** (as applicable), and **correction of other causes of edema (e.g., congestive heart failure [CHF])**.
+- [ ] **Exceptions**: Intractable venous stasis ulcer ≥ 1 month, significant/recurrent hemorrhage, or recurrent superficial thrombophlebitis.
 
 ---
 
 ## (d) Required Imaging Modalities and Exact Numeric Measurements
 
-*Independent Health requires formal lower extremity venous duplex ultrasound mapping:*
+*Independent Health `M050801572` requires formal accredited vascular ultrasound mapping plus image printouts and wound photography:*
 
-- [ ] **Venous Duplex Ultrasound (Upright / Standing)**:
-  - **Reflux Duration Threshold**: Documented abnormal venous reflux **> 500 milliseconds (ms)** (> 0.5 seconds) in the target superficial trunks (GSV, SSV, or accessory saphenous veins).
-  - **Vein Diameter Cutoffs**: Exact vein diameter in **mm** measured in the upright position within the planned treatment segment (typically **≥ 3–4 mm** for truncal/tributary interventions; document ≥ 4.5 mm when present).
-  - **Deep Venous System**: Confirm patency and compressibility with **no acute DVT**.
+- [ ] **Venous Duplex Ultrasound (Accredited US or Vascular Lab Required*)**:
+  - **Reflux Duration Threshold**: Clinically significant reflux **> 0.5 seconds (> 500 ms)** after calf compression or when placed in the standing or steep reverse Trendelenburg position at the saphenofemoral junction, saphenopopliteal junction, and/or perforator veins.
+  - **Vein Diameter Cutoffs**: Treated veins measure **≥ 3 mm in diameter** with **submitted ultrasonographic print images***.
+  - **Deep Venous System & Anatomy**: Confirm patency with **no deep venous thrombosis (DVT)**, absence of **vein tortuosity** impairing catheter advancement, and (for laser ablation) absence of **aneurysmal vein segments > 2.5 cm**.
+- [ ] **Photographic Evidence***: Submit clinical photographs of venous stasis wounds/ulcers (and varicosities when requested per `*` indicators in `M050801572`).
 
 ---
 
 ## (e) Required Specialist Consults and Exclusions
 
 ### Pre-Procedure Evaluation & Documentation
-- [ ] **Telemedicine / Clinical Evaluation**: Document symptom severity, ADL impairment, failed conservative trial, CEAP class, and VCSS; for telemedicine consults, record video-observed/patient-reported findings or reviewed referring-specialist exam findings.
-- [ ] **Arterial Screening**: Confirm palpable pedal pulses or adequate ABI (≥ 0.8) prior to prescribing 20–30 mmHg compression.
+- [ ] **Telemedicine / Clinical Evaluation & Multi-Provider Records**: Document symptom severity (≥ 3 months ADL impairment), CEAP ≥ C3, VCSS ≥ 5, and conservative therapy records from treating specialists/PCPs; for telemedicine consults, record video-observed/patient-reported findings or reviewed referring-specialist exam findings.
+- [ ] **Arterial Screening (`M050801572`)**: Confirm **ABI > 0.8** (significant arterial peripheral vascular disease defined as **ABI ≤ 0.8** is an explicit contraindication).
 
 ### Exclusions (Must Explicitly Document as Absent)
-- [ ] **Cosmetic / Small Veins**: Isolated telangiectasias (`36468`), spider veins, or reticular veins without functional disease.
-- [ ] **Acute DVT** or deep venous obstruction.
-- [ ] **Active Infection / Cellulitis** over the target vein, **severe PAD**, or **active pregnancy**.
+- [ ] **Cosmetic / Excluded Modalities**: Cosmetic-only indications; **MOCA / ClariVein (`36473`–`36474`)** and **coil embolization (`37241`)**; and **VenaSeal (`36482`)** on MediSource Medicaid plans.
+- [ ] **Vascular / Systemic Contraindications (`M050801572`)**: **Deep venous thrombosis (DVT)**, vascular malformation, **significant arterial PAD (ABI ≤ 0.8)**, inability to ambulate, hypercoagulable state, significant systemic illness, **pregnancy or contemplating future pregnancies**, vein tortuosity impairing catheter advancement, or pacemaker/ICD without proper monitoring (for RFA).
 
 ---
 

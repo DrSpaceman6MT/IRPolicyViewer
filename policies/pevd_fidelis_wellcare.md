@@ -5,18 +5,18 @@
 - **Related / Coexisting CPT Codes**: `37238` — *Transcatheter placement of an intravascular stent(s), open or percutaneous, including radiological supervision and interpretation and including angioplasty within the same vessel, when performed; initial vein* (and `+37239` for each additional vein) for coexisting May-Thurner / NIVL; `37252` / `+37253` (Intravascular Ultrasound [IVUS]). *Coding Note*: Per AMA CPT rules, `37241` excludes lower extremity superficial varicose vein procedures (`36465`–`36483`).
 - **Common ICD-10-CM Codes**: `N94.89` (Other specified conditions associated with female genital organs and menstrual cycle — PCS mapping), `I86.2` (Pelvic varices), `R10.2` (Pelvic and perineal pain), `I87.1` (Compression of vein — May-Thurner / NIVL), `I87.2` (Venous insufficiency, chronic, peripheral)
 - **Payer**: Fidelis Care (NY Managed Medicaid, Essential Plan, Child Health Plus, Ambetter/QHP Exchange) and Wellcare (Medicare Advantage / D-SNP) — Centene Corporation subsidiaries
-- **Official Policy Reference**: **No standalone public Centene `CP.MP` clinical policy PDF is indexed for Pelvic Congestion Syndrome / CPT `37241`**; Fidelis Care and Wellcare evaluate `37241` and `37238` via the **Fidelis Care / Centene Provider Policies Library**, **InterQual / MCG medical-necessity criteria**, NY State Medicaid eMedNY coverage standards (Fidelis Medicaid), and **CMS NCD `20.28`** (Wellcare Medicare Advantage)
+- **Official Policy Reference**: **MCG Care Guideline `A-0567`** (*Ovarian and Internal Iliac Vein Embolization*, utilized by Fidelis Care Utilization Management — verified August 26, 2025) for Fidelis Care (NY Managed Medicaid / Essential Plan / Ambetter QHP), NY State Medicaid eMedNY coverage standards, and **CMS NCD `20.28`** (Wellcare Medicare Advantage); coexisting iliac vein stenting (`37238`) is evaluated separately under deep venous intervention criteria.
 - **Verification Note**: Confirm line-of-business prior authorization rules (Medicaid Managed Care vs. Essential Plan vs. Ambetter QHP vs. Wellcare Medicare Advantage) via the Fidelis Care / Wellcare Provider Portal prior to scheduling. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Ovarian / Internal Iliac Vein Embolization (`37241`)**: **Prior Authorization / Covered with Medical Necessity Criteria (Plan-Dependent via InterQual / MCG & Line-of-Business Rules)**.
-  - **Fidelis Care (NY Managed Medicaid / Essential Plan / Ambetter QHP)**: Evaluated under Centene/Fidelis medical-necessity criteria (InterQual/MCG) and NY Medicaid medical-necessity rules. Approval requires strict documentation of chronic non-cyclic pelvic pain (**≥ 6 months**), objective imaging confirming pelvic/ovarian varices and reflux, gynecologic exclusion of alternative causes, and failed conservative pharmacotherapy. Incomplete documentation frequently triggers a "Not Medically Necessary" or "Experimental/Investigational" denial, appealable via peer-to-peer review, NY Medicaid Fair Hearing, or NY State External Appeal (commercial/QHP).
-  - **Wellcare by Fidelis Care (Medicare Advantage / D-SNP)**: Must cover Original Medicare benefits under **CMS NCD `20.28`** (*Therapeutic Embolization* — reasonable and necessary standard); prior authorization is typically required by the MA plan.
+- **Ovarian / Internal Iliac Vein Embolization (`37241`)**: **Unproven / Non-Covered on Fidelis Care Commercial, Essential Plan & NY Medicaid Plans (MCG `A-0567`: "Current Role Remains Uncertain — No Clinical Indications")**.
+  - **Fidelis Care (NY Managed Medicaid / Essential Plan / Ambetter QHP)**: Fidelis Care Utilization Management applies **MCG Care Guideline `A-0567`** (*Ovarian and Internal Iliac Vein Embolization*), which assigns an *Inconclusive or Non-Supportive Evidence* rating (**RG B**) and states verbatim: *"Current Role Remains Uncertain. Based on review of existing evidence, there are currently no clinical indications for this technology"* (listing alternatives as medical therapy such as **medroxyprogesterone** or **gonadotropin-releasing hormone [GnRH] agonists**). Initial PA requests for isolated PCS (`37241`) routinely deny as unproven/not medically necessary; build consultation notes proactively for **peer-to-peer review, NY Medicaid Fair Hearing, or NY State External Appeal** (explicitly documenting failure/contraindication of medroxyprogesterone and GnRH agonists).
+  - **Wellcare by Fidelis Care (Medicare Advantage / D-SNP)**: Must cover Original Medicare benefits under **CMS NCD `20.28`** (*Therapeutic Embolization* — reasonable and necessary standard), which supersedes MCG guidelines when MCG is more restrictive; prior authorization is typically required by the MA plan.
 - **Coexisting Iliac Vein Stenting (`37238`) for May-Thurner / NIVL**: **Covered with Medical Necessity Criteria (Prior Authorization Mandatory)**.
-  - Evaluated under Centene/InterQual/MCG deep venous intervention criteria as medically necessary when CTV/MRV/venography/IVUS confirms **> 50% iliac vein stenosis** causing symptomatic venous outflow obstruction (CEAP C3–C6 CVI, severe pelvic/limb venous hypertension, or acute/recurrent iliofemoral DVT).
+  - Evaluated separately from `A-0567` under Centene/InterQual/MCG deep venous intervention criteria as medically necessary when CTV/MRV/venography/IVUS confirms **> 50% iliac vein stenosis** causing symptomatic venous outflow obstruction (CEAP C3–C6 CVI, severe pelvic/limb venous hypertension, or acute/recurrent iliofemoral DVT).
 
 ---
 
@@ -39,7 +39,7 @@
 
 ## (c) Required Failed Conservative Therapies and Duration
 
-*Fidelis Care / Wellcare utilization review strictly verifies failed conservative therapy before approving `37241`:*
+*Because Fidelis Care applies MCG `A-0567` (which lists medroxyprogesterone and GnRH agonists as primary medical alternatives), document explicit failure, intolerance, or contraindication to those exact regimens:*
 
 - [ ] **NSAIDs / Analgesics**: Scheduled trial of oral NSAIDs (e.g., ibuprofen, naproxen, celecoxib) and/or non-opioid pelvic pain analgesics for **≥ 3–6 months** with inadequate relief or documented GI/renal contraindication.
 - [ ] **Hormonal Suppression Therapy**: Documented trial of ovarian suppression for **≥ 3–6 months** — **progestins** (medroxyprogesterone acetate, etonogestrel implant, levonorgestrel IUD), **combined oral contraceptives**, or **GnRH agonists** — OR explicit documentation of contraindication (VTE risk, migraine with aura), intolerable adverse effects, or fertility preservation goals.

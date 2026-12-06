@@ -6,7 +6,7 @@
 - **Common ICD-10-CM Codes**: `N40.1` (Benign prostatic hyperplasia with lower urinary tract symptoms), `R33.8` / `R33.9` (Urinary retention), `R31.0` (Gross hematuria, when applicable)
 - **Payer**: Cigna Healthcare (Commercial, ASO/Self-Funded, Individual/Family Plans, and Cigna Medicare Advantage)
 - **Official Policy Reference**:
-  - **eviCore Healthcare Peripheral Vascular Intervention (PVI) Clinical Guidelines** (Cigna's delegated utilization management guidelines governing prior authorization for CPT `37243`)
+  - **Cigna Medical Coverage Policies — *Peripheral Vascular Intervention (PVI) Guidelines `V2.0.2025`*, Section `PVI.400.A`** (*Prostatic Artery Embolization (PAE) for Benign Prostatic Hyperplasia (BPH)*; **Effective Date: October 1, 2025**), administered by **eviCore by Evernorth** for CPT `37243`
   - **Historical Cigna Policy Note**: **Cigna Medical Coverage Policy `0159` (*Benign Prostatic Hyperplasia (BPH) Surgical Treatments*)** previously contained a PAE policy statement, which Cigna **removed on November 1, 2024**, routing PAE medical-necessity review under **eviCore PVI Clinical Guidelines** *(Note: Cigna Policy `0522` pertains to Athletic Pubalgia Surgery and does not apply to BPH/PAE)*
 - **Verification Note**: Confirm member-specific benefit plan and current eviCore PVI Clinical Guidelines on `evicore.com` / Cigna for Health Care Professionals portal prior to submission. Never include patient PHI in template files.
 
@@ -14,28 +14,27 @@
 
 ## (a) Coverage Status
 
-- **Status**: **Conditionally Covered (Medically Necessary with Prior Authorization via eviCore Healthcare PVI Guidelines)**.
-- **Qualifying Clinical Pathway (eviCore PVI / Cigna)**:
+- **Status**: **Conditionally Covered (Medically Necessary with Prior Authorization via eviCore Healthcare `PVI.400.A V2.0.2025`, Effective October 1, 2025)**.
+- **Qualifying Clinical Pathway (`PVI.400.A V2.0.2025` / Cigna)**:
   - **Base Requirements (Must Meet Both)**:
-    1. Confirmed diagnosis of **Benign Prostatic Hyperplasia (BPH) with lower urinary tract symptoms (LUTS)**; **AND**
-    2. **Failure of, or intolerance to, conservative medical therapy** (e.g., alpha-1 adrenergic blockers and/or 5-alpha reductase inhibitors).
-  - **Qualifying Clinical Indications (Must Meet at Least ONE)**:
-    1. **Moderate-to-severe LUTS** with a **very large prostate volume (> 80 cm³ / mL)**; **OR**
-    2. **Acute or chronic urinary retention** with **preserved bladder function** (with the goal of achieving catheter independence); **OR**
-    3. **Hematuria of prostatic origin**; **OR**
-    4. **Not a standard surgical candidate** due to advanced age, multiple significant comorbidities, coagulopathy, or inability to safely discontinue anticoagulation/antiplatelet therapy; **OR**
-    5. **Repeat PAE**: Documented recurrence of symptoms **≥ 6 months** after an initial positive clinical response to a prior PAE.
+    1. Confirmed diagnosis of **BPH and lower urinary tract symptoms (LUTS)**; **AND**
+    2. **Failed or could not tolerate medical therapy** such as **alpha-1 blockers** or **5-alpha-reductase inhibitors**.
+  - **Qualifying Clinical Indications (Must Have Documentation of ANY of the Following Four Pathways)**:
+    1. **Hematuria of prostatic origin**; **OR**
+    2. **Acute or chronic urinary retention with preserved bladder function** to achieve **catheter independence**; **OR**
+    3. **Moderate-to-severe LUTS** and a **very large prostate (> 80 cm³)**; **OR**
+    4. **Identified as not a surgical candidate** for any of the following reasons: **advanced age**, **multiple comorbidities**, or **coagulopathy / inability to stop anticoagulation or antiplatelet therapy**.
 - **Plan-Line Nuances**:
-  - **Cigna Commercial / Self-Funded ASO**: Prior authorization for CPT `37243` is typically administered through **eviCore Healthcare**. Patients with prostate volume **≤ 80 mL** who do **not** have retention, hematuria, or surgical contraindications do not meet standard eviCore PVI affirmative criteria and require peer-to-peer review or exception/NY External Appeal documentation.
-  - **Cigna Medicare Advantage**: Must cover Original Medicare benefits (**CMS NCD 20.28** *Therapeutic Embolization*); eviCore PVI criteria are frequently applied during initial utilization review when no restrictive Medicare LCD exists.
+  - **Cigna Commercial / Self-Funded ASO**: Prior authorization for CPT `37243` is typically administered through **eviCore Healthcare**. Patients with prostate volume **≤ 80 cm³** who do **not** have retention, hematuria, or surgical contraindications do not meet standard `PVI.400.A` affirmative criteria and require peer-to-peer review or exception/NY External Appeal documentation.
+  - **Cigna Medicare Advantage**: Must cover Original Medicare benefits (**CMS NCD `20.28`** *Therapeutic Embolization*); eviCore PVI criteria are frequently applied during initial utilization review when no restrictive Medicare LCD exists.
 
 ---
 
 ## (b) Required Symptom Duration and Severity Scales
 
-*Document objective symptom burden, duration, and qualifying clinical syndrome to satisfy eviCore PVI / Cigna prior authorization:*
+*Document objective symptom burden, duration, and qualifying clinical syndrome to satisfy eviCore `PVI.400.A` / Cigna prior authorization:*
 
-- [ ] **Symptom Duration**: Persistent moderate-to-severe LUTS secondary to BPH for **≥ 6 months** (OR acute/chronic urinary retention, OR prostatic hematuria, OR symptom recurrence **≥ 6 months** after initial response to prior PAE).
+- [ ] **Symptom Duration**: Persistent moderate-to-severe LUTS secondary to BPH for **≥ 6 months** (OR acute/chronic urinary retention, OR hematuria of prostatic origin).
 - [ ] **International Prostate Symptom Score (IPSS)**: Moderate-to-severe symptoms — target **IPSS ≥ 15** (minimum **≥ 13**; note **8–19** = moderate, **20–35** = severe).
 - [ ] **IPSS Quality of Life (QoL) Score**: Documented significant quality-of-life impact — **QoL ≥ 3** (scale 0–6).
 - [ ] **Urinary Retention & Bladder Function (If Retention Indication)**: Document duration of indwelling Foley catheter or intermittent self-catheterization (CIC), number of failed trials without catheter (TWOC), and **evidence of preserved bladder/detrusor function** (e.g., urodynamics or clinical documentation confirming absence of neurogenic/atonic bladder).

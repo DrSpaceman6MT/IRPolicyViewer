@@ -7,7 +7,9 @@
   - *Note*: All imaging guidance and intraprocedural bone biopsy (when performed) are bundled into `22510`–`22515` and must not be billed separately.
 - **Common ICD-10-CM Codes**: `M80.08XA` (Age-related osteoporosis with current pathological fracture, vertebra, initial encounter), `M80.88XA` (Other osteoporosis with current pathological fracture, vertebra, initial encounter), `M48.54XA` / `M48.56XA` (Collapsed vertebra, NEC — thoracic / lumbar, initial encounter), `M84.58XA` (Pathological fracture in neoplastic disease, vertebra, initial encounter) paired with `C90.00` (Multiple myeloma) or `C79.51` (Secondary malignant neoplasm of bone), `D18.09` (Vertebral hemangioma)
 - **Payer**: Highmark BlueCross BlueShield of Western New York (Highmark Western and Northeastern New York)
-- **Official Policy Reference**: **Highmark Medical Policy `S-147` (`S-147-010`)** — *Percutaneous Vertebral Augmentation for Vertebral Compression Fracture* (and Commercial Policy **`A-0226`** — *Vertebroplasty and Kyphoplasty*)
+- **Official Policy Reference**:
+  - **MCG Health Ambulatory Care 29th Edition `A-0226 (AC)`** (*Vertebroplasty and Kyphoplasty*, accessed via Highmark CareWebQI March 24, 2026) and **Highmark Commercial Medical Policy `S-147`** (*Percutaneous Vertebral Augmentation for Vertebral Compression Fracture*)
+  - **Highmark Medicare Advantage Medical Policy — New York `N-24-005`** (*Miscellaneous Services*; **Effective Date: June 30, 2025**; Issued Date: June 30, 2025; Last Revision Date: May 2025) alongside **CMS / NGS Jurisdiction K LCD `L33569` & Article `A56178`** (which supersede MCG criteria for Medicare Advantage beneficiaries)
 - **Verification Note**: Always confirm member-specific benefit plan (Commercial vs. Highmark Medicare Advantage vs. ACA Exchange) and current Highmark Provider Resource Center / Availity bulletin at the time of service. Never include patient PHI in template files.
 
 ---
@@ -15,13 +17,13 @@
 ## (a) Coverage Status
 
 - **Status**: **Covered (Medically Necessary with Prior Authorization)** when strict clinical, temporal, pain-severity, conservative-care, and imaging criteria are satisfied.
-- **Covered Clinical Indications**:
-  - **Osteoporotic / Steroid-Induced Vertebral Compression Fractures (VCFs)**: Covered for acute (**< 6 weeks**) or subacute (**6–12 weeks**) painful osteoporotic VCFs spanning **T1–L5** when pain-severity, imaging, and optimal non-surgical management (NSM) criteria are met.
-  - **Neoplastic / Pathologic VCFs**: Covered for painful osteolytic vertebral fractures secondary to **multiple myeloma** or **metastatic spinal malignancy** causing focal, functionally limiting pain concordant with imaging findings.
+- **Covered Clinical Indications (`MCG A-0226` 29th Ed. & Highmark `S-147`)**:
+  - **Osteoporotic & Malignancy-Related Vertebral Compression Fractures (VCFs)**: Under `MCG A-0226`, vertebral augmentation via percutaneous vertebroplasty or kyphoplasty is indicated when **ALL** of the following are met: (1) clinical diagnosis of **osteoporotic** or **malignancy-related** VCF; (2) **thoracic or lumbar** vertebral fracture confirmed by **advanced imaging** (MRI with bone marrow edema, bone scan, or SPECT-CT); (3) **failure of nonsurgical management** (oral analgesics, rest, bracing, physical therapy); (4) **pain causing loss of mobility or inability to perform baseline level of daily activities**; (5) **no osteomyelitis** at surgical site; and (6) **no unstable vertebral fracture**.
   - **Painful Aggressive Vertebral Hemangioma & Kümmell Disease**: Evaluated as medically necessary when causing intractable focal pain or structural instability (e.g., intravertebral cleft / post-traumatic osteonecrosis in Kümmell disease or aggressive hemangioma refractory to conservative/radiation therapy) without prohibitive neurologic compromise.
-- **Plan-Line Nuances**:
-  - **Highmark Commercial (WNY)**: Governed by Highmark Medical Policy `A-0226` / `S-147`; prior authorization is required for outpatient and elective inpatient vertebral augmentation.
-  - **Highmark Medicare Advantage**: Must meet or exceed CMS / NGS Jurisdiction K LCD `L33569` (*Percutaneous Vertebral Augmentation for Osteoporotic VCF*) and Billing Article `A56178`.
+- **Plan-Line Nuances & Sacroplasty Exclusion**:
+  - **Highmark Commercial (WNY)**: Governed by Highmark Medical Policy `S-147` and **MCG `A-0226` (29th Ed.)**; prior authorization is required for outpatient and elective inpatient vertebral augmentation.
+  - **Highmark Medicare Advantage**: Per `MCG A-0226`'s Medicare Compliance notice, **CMS NCDs and LCDs supersede MCG guidelines** — Highmark MA must follow **CMS / NGS LCD `L33569`** and **Article `A56178`**.
+  - **Percutaneous Sacroplasty (`0200T`, `0201T`) — Explicitly Non-Covered (`N-24-005`)**: Highmark Medicare Advantage Medical Policy — New York **`N-24-005`** (*Miscellaneous Services*, Effective June 30, 2025) explicitly lists CPT **`0200T` and `0201T`** (percutaneous sacroplasty) as **non-covered** (not medically necessary / experimental-investigational / benefit exclusion under CMS National Guidelines).
   - **Non-Covered / Investigational Uses**: Prophylactic augmentation of non-fractured osteoporotic vertebrae, asymptomatic or healed chronic VCFs without bone marrow edema, and routine treatment of non-specific axial back pain.
 
 ---

@@ -4,40 +4,43 @@
 - **Primary CPT Code**: `50593` — *Ablation, renal tumor(s), unilateral, percutaneous, cryotherapy*
   - **Laterality & Bundling Nuances**: `50593` covers ablation of one or more tumors in a single kidney per session. For same-session bilateral renal cryoablation, verify current Highmark/CMS bilateral reporting rules (typically `50593-50` on one line or `RT`/`LT` per payer guidance). Per the AMA CPT parenthetical under `50593`, **imaging guidance and ablation monitoring are NOT bundled into `50593`** and are separately reportable: `77013` (*CT guidance for, and monitoring of, parenchymal tissue ablation* — most common), `77022` (*MR guidance/monitoring*), or `76940` (*US guidance/monitoring*; append `-26` for professional component in facility settings; do not bill simple needle-placement codes `77012`/`76942` for the ablation itself; verify quarterly NCCI PTP edits).
 - **Related / Alternate CPT Codes**: `50200` (*Renal biopsy; percutaneous, by trocar or needle* — reportable with `RT`/`LT` and `-59`/`-XU` when performed prior to or concurrently with `50593` subject to NCCI edits); `50592` (*percutaneous radiofrequency ablation — RFA, distinct from cryotherapy*); `50542` (*laparoscopic renal mass ablation*); `50250` (*open cryosurgical renal mass ablation*)
-- **Common ICD-10-CM Codes**: `C64.1` / `C64.2` (Malignant neoplasm of right/left kidney, except renal pelvis), `D41.01` / `D41.02` (Neoplasm of uncertain behavior of right/left kidney — indeterminate solid enhancing mass pre-biopsy), `D30.01` / `D30.02` (Benign neoplasm of right/left kidney — scrutinize carefully; see exclusions); supporting medical-necessity codes: `Z90.5` (Acquired absence of kidney / solitary kidney), `N18.3`–`N18.5` (CKD Stages 3–5), `Q85.83` (Von Hippel-Lindau syndrome)
+- **Common ICD-10-CM Codes**: `C64.1` / `C64.2` (Malignant neoplasm of right/left kidney, except renal pelvis — covered under `S-137-006`), `C65.1` / `C65.2` (Malignant neoplasm of right/left renal pelvis), `C79.01` / `C79.02` (Secondary malignant neoplasm of right/left kidney), `D49.511` / `D49.512` (Neoplasm of unspecified behavior of right/left kidney), `D41.01` / `D41.02` (Neoplasm of uncertain behavior of right/left kidney); supporting medical-necessity codes: `Z90.5` (Acquired absence of kidney / solitary kidney), `N18.3`–`N18.5` (CKD Stages 3–5), `Q85.83` (Von Hippel-Lindau syndrome)
 - **Payer**: Highmark BlueCross BlueShield of Western New York (Highmark Western and Northeastern New York)
-- **Official Policy Reference**: **Highmark Medical Policy `S-158`** — *Cryosurgical Ablation and Radiofrequency Ablation of Renal Tumors* (aligned with BCBS Association `07.01` renal tumor ablation framework)
-- **Verification Note**: Always confirm member-specific benefit plan, prior-authorization requirement, and the latest active version of Policy `S-158` on the Highmark Provider Resource Center / Availity portal prior to scheduling. Never include patient PHI in template files.
+- **Official Policy Reference**: **Highmark Commercial Medical Policy — New York `S-137-006`** (*Ablation of Miscellaneous Solid Tumors*; **Effective Date: October 13, 2025**; Issued Date: October 13, 2025; Last Revision Date: August 2025; Annual Review: August 2025; Related Policy `S-141` addresses primary/metastatic liver tumors)
+- **Verification Note**: Always confirm member-specific benefit plan, prior-authorization requirement, and the latest active version of Policy `S-137-006` on the Highmark Provider Resource Center / Availity portal prior to scheduling. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Status**: **Covered (Medically Necessary with Strict Criteria)** for localized renal cell carcinoma (RCC) **≤ 4.0 cm** meeting defined surgical-risk or nephron-preservation criteria.
+- **Status**: **Covered (Medically Necessary with Strict Criteria)** under **Highmark Commercial Medical Policy — New York `S-137-006`** (Effective October 13, 2025) for localized renal cell carcinoma (RCC) **≤ 4 cm** meeting defined surgical-risk or kidney-preservation criteria (`50250`, `50542`, `50593`).
 - **Size & Clinical Subgroup Distinctions**:
-  - **Localized cT1a ≤ 3.0 cm (Optimal Guideline Tier) & 3.1–4.0 cm (Policy Threshold ≤ 4.0 cm)**: **Medically Necessary** under Highmark Policy `S-158` when the lesion measures **≤ 4.0 cm** in maximum diameter **AND** the patient satisfies **at least one** of the following:
-    1. **Imperative Preservation of Kidney Function**: The patient has a **solitary (single) kidney**, **OR** pre-existing **renal insufficiency defined by GFR ≤ 60 mL/min/m²** (or eGFR < 60 mL/min/1.73m²), where standard partial or radical nephrectomy would likely substantially worsen overall kidney function (including bilateral synchronous/metachronous tumors or hereditary RCC syndromes such as Von Hippel-Lindau disease).
-    2. **Poor / High-Risk Surgical Candidate**: The patient is **not an acceptable candidate for standard open or laparoscopic surgical resection** (partial or radical nephrectomy) due to severe comorbid medical conditions, elevated anesthetic risk, frailty, or overall health status.
-    - *Clinical Alignment Note*: Although Highmark's policy ceiling is **≤ 4.0 cm**, AUA (2021) and NCCN guidelines identify **≤ 3.0 cm** as the optimal thermal ablation window with the lowest local recurrence rate; for **3.1–4.0 cm** cT1a masses, emphasize why cryoablation is preferred over RFA/MWA (superior multi-probe ice-ball coverage and visualization).
-  - **cT1b Renal Masses (> 4.0 cm)**: **Not Medically Necessary / Investigational** under standard Policy `S-158` criteria. Requires individualized medical-necessity exception, multidisciplinary tumor board consensus, and peer-to-peer review (applicable only for medically inoperable patients, solitary kidney salvage, or palliative local control).
-  - **Standard Healthy Surgical Candidates (Normal Contralateral Kidney)**: **Not Medically Necessary / Investigational** under Policy `S-158` when the patient is an acceptable candidate for partial nephrectomy without renal preservation imperatives.
-  - **Benign Renal Masses (Angiomyolipoma / Oncocytoma)**: **Not Medically Necessary / Non-Covered** for routine asymptomatic benign fat-containing angiomyolipoma (AML — managed via active surveillance or selective arterial embolization if ≥ 4.0 cm or bleeding). Biopsy-proven benign oncocytoma is generally managed by active surveillance; if an indeterminate enhancing solid mass undergoes concurrent biopsy + cryoablation and pathology later reveals oncocytoma, document pre-ablation radiologic suspicion for RCC (`D41.01`/`D41.02`).
-  - **Highmark Medicare Advantage Plans**: Must cover Original Medicare benefits (CMS / NGS reasonable-and-necessary standards aligned with NCCN/AUA), though Highmark often applies `S-158` criteria during initial prior authorization review.
+  - **Localized cT1a ≤ 3.0 cm (Optimal Guideline Tier) & 3.1–4.0 cm (Policy Threshold ≤ 4 cm)**: **Medically Necessary** under Highmark Policy `S-137-006` when the localized renal cell carcinoma measures **≤ 4 cm** in size **AND** **ONE or more** of the following applies:
+    1. **Poor / High-Risk Surgical Candidate**: The individual is **not considered a surgical candidate** (partial or radical nephrectomy) due to severe comorbid medical conditions, elevated anesthetic risk, frailty, or overall health status.
+    2. **Preservation of Kidney Function**: Preservation of kidney function is necessary due to **ONE or more** of:
+       - The individual has **1 (one) kidney** (solitary kidney); **OR**
+       - **Renal insufficiency defined by GFR < 60 mL/min/m²**;
+       - **AND** standard surgical approach (i.e., resection of renal tissue) is likely to **substantially worsen existing kidney function**.
+    - *Clinical Alignment Note*: Although Highmark's policy ceiling is **≤ 4 cm** (noting NCCN v.2.2020 text cited in `S-137-006` highlights optimal outcomes < 3 cm and higher local recurrence/complication rates > 3 cm), for **3.1–4.0 cm** cT1a masses emphasize why cryoablation is preferred over RFA/MWA (superior multi-probe ice-ball coverage and visualization).
+  - **RCC Not Meeting `S-137-006` Criteria (e.g., > 4 cm or Healthy Surgical Candidate)**: **Not Medically Necessary** under Policy `S-137-006`. Requires individualized medical-necessity exception, multidisciplinary tumor board consensus, and peer-to-peer review.
+  - **Site of Service (`S-137-006`)**: Typically an **outpatient** procedure; eligible for inpatient coverage only in special circumstances (e.g., comorbid condition requiring monitoring in a more controlled inpatient environment).
+  - **Benign Renal Masses (Angiomyolipoma / Oncocytoma)**: Not listed among covered `S-137-006` diagnosis codes (`C64.1`, `C64.2`, `C65.1`, `C65.2`, `C79.01`, `C79.02`, `D49.511`, `D49.512`).
+  - **Highmark Medicare Advantage Plans**: Must cover Original Medicare benefits (CMS / NGS reasonable-and-necessary standards aligned with NCCN/AUA), though Highmark often references commercial criteria during initial utilization review.
 
 ---
 
 ## (b) Clinical Stage and Patient Selection Criteria
 
 - [ ] **Clinical Stage**: Localized **cT1aN0M0** solid enhancing renal mass suspected or biopsy-proven to be **renal cell carcinoma (RCC)** (no regional lymphadenopathy, no distant metastases, no renal vein/IVC thrombus).
-- [ ] **Exact Tumor Size Threshold**: Maximum diameter **≤ 4.0 cm** per Highmark Policy `S-158` (explicitly highlight if **≤ 3.0 cm**, meeting strict AUA/NCCN optimal thermal ablation criteria).
+- [ ] **Exact Tumor Size Threshold**: Maximum diameter **≤ 4.0 cm** per Highmark Policy `S-137-006` (explicitly highlight if **≤ 3.0 cm**, meeting strict AUA/NCCN optimal thermal ablation criteria).
 - [ ] **Primary Policy Qualifier (Must Document At Least ONE Explicitly)**:
   - [ ] **Poor / High-Risk Surgical Candidate**: Document **ASA Physical Status Class** (typically ASA III–IV), **ECOG Performance Status**, **Charlson Comorbidity Index (CCI)**, and specific prohibitive comorbidities (e.g., severe COPD/oxygen dependence, HFrEF/CAD/recent cardiac stenting on DAPT, cirrhosis, morbid obesity, hostile abdomen/prior major abdominal or retroperitoneal surgeries, advanced age/frailty).
   - [ ] **Imperative Nephron-Sparing Indication**:
     - [ ] **Solitary kidney** (congenital, prior contralateral nephrectomy `Z90.5`, or non-functioning contralateral kidney)
-    - [ ] **Pre-existing renal insufficiency / CKD**: Document baseline **eGFR ≤ 60 mL/min/1.73m²** (CKD Stage 3a–5) and explain why standard surgical resection risks progression to ESRD/dialysis
+    - [ ] **Pre-existing renal insufficiency / CKD**: Document baseline **GFR < 60 mL/min/m²** (`S-137-006` threshold) and explain why standard surgical resection is likely to substantially worsen existing kidney function
     - [ ] **Bilateral or multifocal renal masses** (synchronous or metachronous)
     - [ ] **Hereditary RCC syndrome** (e.g., Von Hippel-Lindau [VHL], hereditary papillary RCC [HPRC], Birt-Hogg-Dubé [BHD], tuberous sclerosis) predisposing to recurrent tumors requiring maximal lifelong nephron preservation
-- [ ] **Shared Decision-Making / Patient Preference (Adjunctive Context)**: If informed patient refusal of surgery contributes to selecting cryoablation, document thorough urology counseling alongside objective surgical risk or renal-preservation qualifiers (Highmark commercial plans rarely approve on patient preference alone without `S-158` risk/CKD criteria).
+- [ ] **Shared Decision-Making / Patient Preference (Adjunctive Context)**: If informed patient refusal of surgery contributes to selecting cryoablation, document thorough urology counseling alongside objective surgical risk or renal-preservation qualifiers (Highmark commercial plans rarely approve on patient preference alone without `S-137-006` risk/CKD criteria).
 
 ---
 
@@ -56,12 +59,12 @@
 
 - [ ] **Dedicated Multiphasic Renal Mass Protocol Imaging**: Contrast-enhanced **Abdomen/Pelvis CT** (non-contrast, corticomedullary/nephrographic, and excretory phases) OR **Abdomen/Pelvis MR** (with and without gadolinium contrast — preferred in CKD Stage 3b–5 or iodinated contrast allergy):
   - **Enhancement Confirmation**: Document solid renal mass with measurable post-contrast enhancement (**≥ 15–20 HU** attenuation increase on CT, or **> 15% signal intensity enhancement** on subtracted MR) excluding simple/minimally complex Bosniak I–IIF cysts and macroscopic fat-containing angiomyolipoma.
-  - **Exact 3-Axis & Maximum Tumor Diameter (cm)**: Record all three dimensions and exact maximum diameter (e.g., `2.4 cm` — explicitly confirming **≤ 3.0 cm** or **≤ 4.0 cm** under `S-158`). Include interval growth rate (cm/year) if prior imaging exists.
+  - **Exact 3-Axis & Maximum Tumor Diameter (cm)**: Record all three dimensions and exact maximum diameter (e.g., `2.4 cm` — explicitly confirming **≤ 3.0 cm** or **≤ 4.0 cm** under `S-137-006`). Include interval growth rate (cm/year) if prior imaging exists.
   - **Anatomical Location & RENAL Nephrometry Score**: Document laterality (`Right`/`Left`), polar location (upper/interpolar/lower), exophytic vs. endophytic percentage, **RENAL Nephrometry Score** (total 4–12; low 4–6, moderate 7–9, high 10–12), and exact distance (**mm**) to the renal collecting system/sinus, ureter, colon/small bowel, pancreas, liver, spleen, or adrenal gland.
   - **Adjunctive Protective Planning**: Note whether **hydrodissection**, pneumodissection, or retrograde ureteral stent **pyeloperfusion** is planned if adjacent bowel/ureter/collecting system is within **< 5–10 mm**.
 - [ ] **Metastatic Staging Imaging**: Recent **Chest CT** or **Chest X-ray** (plus abdominal/pelvic CT/MR review) confirming **N0M0** localized disease (no pulmonary nodules, retroperitoneal lymphadenopathy, or renal vein/IVC thrombus).
 - [ ] **Baseline Laboratory Panel**:
-  - **Renal Function**: Recent serum **creatinine (mg/dL)** and **eGFR (mL/min/1.73m²)** (critical to substantiate `S-158` GFR ≤ 60 criterion when applicable).
+  - **Renal Function**: Recent serum **creatinine (mg/dL)** and **GFR / eGFR (mL/min/m²)** (critical to substantiate `S-137-006` GFR < 60 mL/min/m² criterion when applicable).
   - **Coagulation & Hematology**: Recent **CBC** (hemoglobin, platelets ≥ 50,000/µL), **INR** (≤ 1.5), and **aPTT**, plus anticoagulation/antiplatelet hold plan per SIR guidelines.
   - **Infectious Screening**: Urinalysis / urine culture (confirming no active UTI).
 
@@ -80,7 +83,7 @@
 - [ ] **Uncorrectable Coagulopathy / Severe Thrombocytopenia**: Uncorrected INR > 1.5–1.8, platelets < 50,000/µL, or inability to safely hold high-risk anticoagulants/antiplatelets.
 - [ ] **Active Infection**: Untreated urinary tract infection (UTI), pyelonephritis, or systemic sepsis (must be treated and cleared prior to ablation).
 - [ ] **Unmitigable Anatomical Contraindication**: Direct tumor abutment/invasion of bowel, ureter, or central hilar vessels/collecting system that cannot be safely displaced or protected via hydrodissection, pneumodissection, or pyeloperfusion.
-- [ ] **Benign Macroscopic Fat-Containing Angiomyolipoma (AML)**: Classic fat-containing AML on CT/MR (not an indication for cryoablation under `S-158`; manage via active surveillance or transcatheter arterial embolization if ≥ 4.0 cm or symptomatic/bleeding).
+- [ ] **Benign Macroscopic Fat-Containing Angiomyolipoma (AML)**: Classic fat-containing AML on CT/MR (not an indication for cryoablation under `S-137-006`; manage via active surveillance or transcatheter arterial embolization if ≥ 4.0 cm or symptomatic/bleeding).
 
 ---
 

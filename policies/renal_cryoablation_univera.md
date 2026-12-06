@@ -6,14 +6,15 @@
 - **Related / Alternate CPT Codes**: `50200` (*Renal biopsy; percutaneous, by trocar or needle* — reportable with `RT`/`LT` and `-59`/`-XU` when done prior to or concurrently with `50593` per NCCI edits); `50592` (*percutaneous RFA*); `50542` (*laparoscopic renal mass ablation*); `50250` (*open cryosurgical renal mass ablation*)
 - **Common ICD-10-CM Codes**: `C64.1` / `C64.2` (Malignant neoplasm of right/left kidney, except renal pelvis), `D41.01` / `D41.02` (Neoplasm of uncertain behavior of right/left kidney), `D30.01` / `D30.02` (Benign neoplasm of right/left kidney — non-covered under `7.01.111` unless indeterminate pre-biopsy); supporting codes: `Z90.5` (Solitary kidney), `N18.3`–`N18.5` (CKD Stages 3–5), `Q85.83` (Von Hippel-Lindau syndrome)
 - **Payer**: Univera Healthcare / Excellus BlueCross BlueShield (Western & Upstate New York — Commercial, Essential Plan/Medicaid, and Medicare Advantage)
-- **Official Policy Reference**: **Excellus BCBS / Univera Corporate Medical Policy `7.01.111`** — *Thermal Ablation for Solid Tumor Treatment* (preauthorization typically required via Univera/Excellus Utilization Management or eviCore depending on plan tier)
+- **Official Policy Reference**: **Excellus BCBS / Univera Corporate Medical Policy `7.01.111`** (*Thermal Ablation for Solid Tumor Treatment*; **Current Effective Date: August 21, 2025**; Next Review Date: August 2026; preauthorization typically required via Univera/Excellus Utilization Management or eviCore depending on plan tier)
 - **Verification Note**: Always confirm member-specific benefit plan, preauthorization status, and the current effective revision of Policy `7.01.111` via the **Univera Healthcare / Excellus BCBS Provider Portal** prior to scheduling. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Status**: **Covered (Medically Appropriate with Strict Criteria)** under Corporate Medical Policy `7.01.111` for localized renal cell carcinoma (RCC) **≤ 4.0 cm** meeting explicit surgical-ineligibility or renal-preservation criteria.
+- **Status**: **Covered (Medically Appropriate with Strict Criteria)** under Corporate Medical Policy `7.01.111` (Effective August 21, 2025) for localized renal cell carcinoma (RCC) **≤ 4.0 cm** meeting explicit surgical-ineligibility or renal-preservation criteria.
+- **Modality & Guideline Note (`7.01.111`)**: Both cryosurgical ablation and RFA cover localized RCC **≤ 4.0 cm** (whereas **microwave ablation [MWA]** for RCC under `7.01.111` Section III.C is limited to **≤ 3 cm** with biopsy recommended prior to or at time of ablation). Policy Guidelines require H&P documentation of tumor type, rationale for unresectability (if applicable), tumor size, and ablation modality.
 - **Size & Clinical Subgroup Distinctions**:
   - **Localized cT1a ≤ 3.0 cm (Optimal AUA/NCCN Tier) & 3.1–4.0 cm (Policy `7.01.111` Threshold ≤ 4.0 cm)**: **Medically Appropriate / Covered** when **BOTH** of the following criteria are met:
     1. **Lesion Size**: Localized renal cell carcinoma measuring **4.0 cm or less (≤ 4.0 cm)** in greatest diameter. *(Highlight **≤ 3.0 cm** whenever met per AUA/NCCN optimal window.)*

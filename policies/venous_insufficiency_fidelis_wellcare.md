@@ -11,66 +11,69 @@
   - `37765` / `37766` — *Stab phlebectomy of varicose veins, 1 extremity; 10–20 incisions / > 20 incisions*
 - **Common ICD-10-CM Codes**: `I87.2` (Venous insufficiency, chronic, peripheral), `I83.009`–`I83.029` (Varicose veins with ulcer), `I83.10`–`I83.12` (Varicose veins with inflammation), `I83.209`–`I83.229` (Varicose veins with both ulcer and inflammation), `I83.811`–`I83.899` (Varicose veins with pain, swelling, or other complications)
 - **Payer**: Fidelis Care / Wellcare By Fidelis Care (New York Medicaid Managed Care, Essential Plan, Child Health Plus, Qualified Health Plans, and Medicare Advantage / Dual-Eligible Special Needs Plans [D-SNP]; Centene Clinical Policies)
-- **Official Policy Reference**: **Centene Clinical Policy `CP.MP.146`** (*Sclerotherapy and Chemical Endovenous Ablation for Varicose Veins and Other Symptomatic Venous Disorders*) and Fidelis Care / Centene InterQual® medical necessity guidelines for **NY Medicaid Managed Care / Essential Plan / Ambetter QHP**; **Wellcare Medicare Advantage** aligns with **CMS / NGS (Wellpoint Federal) LCD `L33575`** & Billing Article `A52870`
+- **Official Policy Reference**: **Centene Clinical Policy `CP.MP.146`** (*Sclerotherapy and Chemical Endovenous Ablation for Varicose Veins and Other Symptomatic Venous Disorders*, **Date of Last Revision: September 2023 [`09/23`]**) and Fidelis Care / Centene InterQual® medical necessity guidelines for **NY Medicaid Managed Care / Essential Plan / Ambetter QHP**; **Wellcare Medicare Advantage** aligns with **CMS / NGS (Wellpoint Federal) LCD `L33575`** & Billing Article `A52870`
 - **Verification Note**: Always confirm current Centene `CP.MP.146`, NY Medicaid eMedNY rules, or Wellcare Medicare Advantage LCD `L33575` alignment via the Fidelis Care Provider Portal prior to scheduling. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Endovenous Ablation, Sclerotherapy, and Phlebectomy (`36473`–`36483`, `36465`–`36471`, `37765`–`37766`)**: **Covered with Medical Necessity Criteria (Line-of-Business Split Below)**:
-  - **Fidelis Care (NY Medicaid Managed Care, Essential Plan, Child Health Plus, Ambetter QHP)**: Governed by **Centene Clinical Policy `CP.MP.146`** (*Sclerotherapy and Chemical Endovenous Ablation for Varicose Veins and Other Symptomatic Venous Disorders*) and applicable InterQual® / NY Medicaid criteria when **CEAP C2s–C6** (and/or elevated r-VCSS, e.g., **≥ 6**) symptoms interfere with daily activities, conservative compression therapy has failed, and duplex ultrasound confirms **≥ 500 ms** reflux with **≥ 3 mm** truncal vein diameter (**≥ 3.5 mm** for perforating veins).
+- **Endovenous Ablation, Sclerotherapy, and Phlebectomy (`36473`–`36483`, `36465`–`36471`, `37765`–`37766`)**: **Covered with Medical Necessity Criteria (Line-of-Business & Cyanoacrylate Restrictions Below)**:
+  - **Fidelis Care (NY Medicaid Managed Care, Essential Plan, Child Health Plus, Ambetter QHP)**: Governed by **Centene Clinical Policy `CP.MP.146`** (Last Revision `09/23`) for sclerotherapy (liquid or foam, including Varithena®) and chemical endovenous ablation, alongside InterQual® / NY Medicaid criteria for thermal ablation, when **CEAP Class C2s or greater** (and/or **r-VCSS ≥ 6**) is documented, **≥ 6 weeks** of conservative therapy has failed (unless ulceration, hemorrhage, or superficial thrombophlebitis), and duplex ultrasound confirms **≥ 500 ms** reflux with **≥ 3 mm** truncal vein diameter (**≥ 3.5 mm** for perforating veins beneath open/healed ulcers).
+  - **Strict VenaSeal™ / Cyanoacrylate Adhesive Restriction (`CP.MP.146` Section I.D)**: Cyanoacrylate adhesive (`36482`/`+36483`) is medically necessary **ONLY** for:
+    1. **The small saphenous vein (SSV) only**; **OR**
+    2. **The great saphenous vein (GSV) ONLY in a member/enrollee who has a documented lidocaine allergy**.
   - **Wellcare By Fidelis Care (Medicare Advantage / D-SNP)**: Must cover Original Medicare benefits aligned with **NGS / Wellpoint Federal LCD `L33575`** and **Article `A52870`** (≥ 6-week conservative trial unless C5–C6/hemorrhage/thrombophlebitis, ≥ 500 ms reflux).
-  - **Cosmetic Exclusion**: Treatment of simple telangiectasias (`36468`) or small spider veins is **not covered**.
+  - **Cosmetic / Asymptomatic Exclusion (`CP.MP.146` Section II)**: Asymptomatic varicose veins, superficial reticular veins, and/or telangiectasias (`36468`) are **not covered** (insufficient evidence).
 
 ---
 
 ## (b) Required Symptom Duration and Severity Scales
 
-*Document symptomatic functional impairment, CEAP clinical class, and VCSS aligned with Fidelis Care / Wellcare criteria:*
+*Document symptomatic functional impairment, CEAP clinical class, and r-VCSS aligned with `CP.MP.146` and Wellcare criteria:*
 
-- [ ] **Functional Symptom Impairment**: Documented CVI symptoms (persistent pain, aching, heaviness, fatigue, throbbing, or swelling) that interfere with daily activities or work.
-- [ ] **CEAP Clinical Classification (2020 Update)**: Document **CEAP Class C2s through C6** (**C3–C6** strongly supported; **C0–C1** excluded).
-- [ ] **Revised Venous Clinical Severity Score (r-VCSS)**: Document baseline **0–30 r-VCSS** score (note: Centene/Wellcare policies frequently reference a threshold score such as **r-VCSS ≥ 6**).
-- [ ] **Complications (If Present)**: Open venous stasis ulcers (C6), acute superficial thrombophlebitis, or recent hemorrhage from a ruptured varicosity.
+- [ ] **Functional Symptom Impairment**: Severe and persistent pain and/or swelling that interferes with the quality of daily life.
+- [ ] **CEAP Clinical Classification (2020 Update)**: Document **CEAP Class C2s or greater** (`CP.MP.146` Section I.A; **C0–C1** excluded).
+- [ ] **Revised Venous Clinical Severity Score (r-VCSS)**: Document baseline **r-VCSS ≥ 6** (`CP.MP.146` Section I.B.4 explicit threshold).
+- [ ] **Complications (If Present)**: Venous ulceration, hemorrhage or recurrent bleeding episodes from a ruptured varicosity or telangiectasia, or superficial thrombophlebitis.
 
 ---
 
 ## (c) Required Failed Conservative Therapies and Duration
 
-*Fidelis Care / Wellcare requires a documented trial of conservative management prior to intervention:*
+*Centene `CP.MP.146` (Section I.B.3.b.iv) requires a documented **6-week** conservative trial (unless contraindicated or complication present); document **3 months** whenever possible to also satisfy InterQual thermal ablation rules:*
 
-- [ ] **Conservative Trial Duration**: Documented consistent conservative therapy trial lasting **6 to 12 weeks (3 months)** (document **3 months** whenever possible to satisfy all product lines).
-- [ ] **Medical-Grade Compression Stockings**: Regular use of **medical-grade graduated compression stockings (20–30 mmHg)** with documented compliance.
-- [ ] **Adjunctive Conservative Measures**: Regular ambulation, limb elevation, avoidance of prolonged sitting or standing, and OTC analgesics/NSAIDs as needed.
-- [ ] **Exceptions**: Open venous stasis ulcers (C6), acute superficial thrombophlebitis, or recent hemorrhage from a ruptured varix.
+- [ ] **Conservative Trial Duration**: Documented conservative treatment for **at least 6 weeks** under `CP.MP.146` (**6–12 weeks / 3 months** if thermal ablation is also planned), unless contraindicated (e.g., suspected or proven peripheral arterial disease, severe peripheral neuropathy).
+- [ ] **Conservative Modalities (`CP.MP.146` Section I.B.3.b.iv)**: Compression therapy (20–30 mmHg graduated stockings), ambulation, limb elevation, and avoiding prolonged sitting and standing.
+- [ ] **Exceptions**: Ulceration, hemorrhage/recurrent bleeding from ruptured varicosity/telangiectasia, or superficial thrombophlebitis.
 
 ---
 
 ## (d) Required Imaging Modalities and Exact Numeric Measurements
 
-*Fidelis Care / Wellcare requires formal venous duplex ultrasound mapping:*
+*`CP.MP.146` requires venous duplex ultrasound mapping (and notes photographic documentation and/or ultrasound images may be requested):*
 
 - [ ] **Venous Duplex Ultrasound (Standing Position)**:
-  - **Reflux Duration Threshold**: Documented reflux **≥ 500 milliseconds (ms)** in the GSV, SSV, accessory saphenous veins, or perforating veins.
-  - **Vein Diameter Cutoffs**:
-    - **Great Saphenous Vein (GSV) or Accessory Veins**: **≥ 3 mm** in diameter (measured in the standing position).
-    - **Small Saphenous Vein (SSV)**: **≥ 3 mm** in diameter.
-    - **Perforating Veins**: **≥ 3.5 mm** in diameter with **≥ 500 ms** of reflux (especially beneath active or healed venous ulcers).
-  - **Deep Venous System**: Confirm patency and compressibility with **no acute DVT**.
+  - **Great Saphenous Vein (GSV) or Accessory Veins**: Axial reflux **≥ 500 ms** and vein diameter **≥ 3 mm**.
+  - **Small Saphenous Vein (SSV)**: Reflux **≥ 500 ms** and vein diameter **≥ 3 mm**.
+  - **Perforating Veins**:
+    - Beneath an **open venous ulcer**: Reflux **≥ 500 ms** and diameter **≥ 3.5 mm**.
+    - Beneath a **healed venous ulcer**: Reflux **≥ 500 ms**, diameter **≥ 3.5 mm**, **AND truncal reflux has already been treated**.
+  - **Deep Venous System**: Confirm patency with **no obliteration of the deep venous system** and **no acute DVT**.
+- [ ] **Photographic / US Image Retention**: Retain clinical photographs and ultrasound images in chart (`CP.MP.146` Note: may be requested to support written documentation).
 
 ---
 
 ## (e) Required Specialist Consults and Exclusions
 
 ### Pre-Procedure Evaluation & Documentation
-- [ ] **Telemedicine / Clinical Evaluation**: Document symptom severity, failed conservative trial, CEAP class, and r-VCSS; for telemedicine consults, record video-observed/patient-reported findings or reviewed referring-specialist exam findings.
-- [ ] **Arterial Screening**: Confirm palpable pedal pulses or adequate ABI (≥ 0.8) prior to prescribing 20–30 mmHg compression.
+- [ ] **Telemedicine / Clinical Evaluation**: Document symptom severity, failed 6-week (or 3-month) conservative trial, CEAP ≥ C2s, r-VCSS ≥ 6, and—if **VenaSeal (`36482`)** is requested for GSV—explicitly document **lidocaine allergy** (`CP.MP.146` Section I.D). For telemedicine consults, record video-observed/patient-reported findings or reviewed referring-specialist exam findings.
+- [ ] **Arterial Screening (`CP.MP.146` Section I.C.6–7)**: Confirm adequate arterial perfusion (**ABI > 0.4**; absence of severe distal arterial occlusive disease **ABI ≤ 0.4**, critical limb ischemia, arterial ulcers, or gangrene).
 
-### Exclusions (Must Explicitly Document as Absent)
-- [ ] **Cosmetic / Small Veins**: Isolated telangiectasias (`36468`) or small spider veins.
-- [ ] **Acute DVT** or deep venous obstruction.
-- [ ] **Active Infection / Cellulitis** over the target vein, **severe PAD**, or **active pregnancy**.
+### Exclusions (`CP.MP.146` Section I.C — Must Explicitly Document as Absent)
+- [ ] **Recent Sclerotherapy / Allergy**: No previous sclerotherapy agent in the same vein **< 6 weeks prior**; no allergy to sclerosing agent.
+- [ ] **Deep Venous / Acute Thrombosis**: No obliteration of deep venous system, **no acute DVT**, and **no acute superficial thrombophlebitis**.
+- [ ] **Systemic / Anatomical Contraindications**: Not **pregnant or within 3 months after delivery**; no acute febrile illness or local/general infection; no prolonged immobility; no **severe GSV tortuosity** impeding catheter placement; no **Klippel-Trenaunay Syndrome** or congenital venous abnormalities; GSV/SSV not potentially required for arterial/coronary bypass.
 
 ---
 

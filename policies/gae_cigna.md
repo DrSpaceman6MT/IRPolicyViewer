@@ -4,22 +4,22 @@
 - **Primary CPT Code (Symptomatic Knee Osteoarthritis)**: `37242` — *Vascular embolization or occlusion, inclusive of all radiological supervision and interpretation, intraprocedural roadmapping, and imaging guidance necessary to complete the intervention; arterial, other than hemorrhage or tumor* (SIR/AMA CPT standard; selective arterial catheterizations `36245`–`36248` billed separately per vascular family)
 - **Related / Alternate CPT Codes**:
   - `37244` — *Vascular embolization or occlusion... for arterial or venous hemorrhage or lymphatic extravasation* (standard CPT code for **acute/recurrent post-TKA hemarthrosis / hemorrhage**)
-  - `37243` — *Vascular embolization or occlusion... for tumors, organ ischemia, or infarction* (**Important Cigna/eviCore Coding Note**: eviCore's *Peripheral Vascular Intervention* guidelines explicitly reference `37243` alongside `37244` when reviewing GAE/musculoskeletal embolization requests — verify exact eviCore portal CPT mapping prior to prior-authorization submission)
+  - `37243` — *Vascular embolization or occlusion... for tumors, organ ischemia, or infarction* (note: `PVI.400.A` addresses vascular embolization coding across `37241`–`37244`; verify eviCore portal CPT mapping prior to submission)
 - **Common ICD-10-CM Codes**:
   - *Knee OA*: `M17.11` / `M17.12` (Unilateral primary osteoarthritis, right/left knee), `M17.0` (Bilateral primary osteoarthritis of knee), `M25.561` / `M25.562` (Pain in right/left knee)
   - *Post-TKA Hemarthrosis*: `M25.061` / `M25.062` (Hemarthrosis, right/left knee), `T84.83XA` (Hemorrhage due to internal orthopedic prosthetic devices, implants and grafts, initial encounter), `Z96.651` / `Z96.652` (Presence of right/left artificial knee joint)
 - **Payer**: Cigna Healthcare (Commercial, ASO/Self-Funded, Individual Exchange, and Cigna Medicare Advantage)
-- **Official Policy Reference**: **Cigna Medical Coverage Policies — *Peripheral Vascular Intervention (PVI) Guidelines*** administered via **eviCore healthcare** (e.g., V1.0.2026 / V2.0.2026); no standalone numbered GAE policy is indexed on `static.cigna.com`.
+- **Official Policy Reference**: **Cigna Medical Coverage Policies — *Peripheral Vascular Intervention (PVI) Guidelines `V2.0.2025`*, Section `PVI.400.A`** (*Vascular Embolization Indications*; **Effective Date: October 1, 2025**) administered via **eviCore by Evernorth** (no standalone numbered GAE policy is indexed).
 - **Verification Note**: Always confirm member-specific benefit plan and current Cigna/eviCore Peripheral Vascular Intervention criteria through the eviCore provider portal prior to scheduling. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Symptomatic Knee Osteoarthritis (`37242` / `37243`)**: **Experimental, Investigational, or Unproven / Not Medically Necessary (Non-Covered)** for routine primary knee osteoarthritis under Cigna/eviCore guidelines.
-  - **Policy Rationale**: Cigna and eviCore consider primary GAE for routine knee osteoarthritis lacking sufficient long-term comparative evidence and mainstream orthopedic guideline consensus versus standard care (physical therapy, injections, and TKA).
-- **Recurrent Hemarthrosis Following Total Knee Arthroplasty (`37244` / `37243` per eviCore PVI criteria)**: **Covered / Medically Necessary**.
-  - **Policy Rationale**: eviCore's *Peripheral Vascular Intervention* clinical guidelines explicitly recognize **genicular artery embolization as medically necessary** for individuals with a **history of total knee arthroplasty (TKA) complicated by recurrent hemarthrosis** that is refractory to conservative management (RICE, immobilization, aspiration, anticoagulation review).
+- **Symptomatic Knee Osteoarthritis (`37242` / `37243`)**: **Experimental, Investigational, or Unproven / Not Medically Necessary (Non-Covered)** under **Cigna / eviCore `PVI.400.A V2.0.2025`** (Effective October 1, 2025).
+  - **Policy Rationale (`PVI.400.A`)**: `PVI.400.A` explicitly lists **Genicular Artery Embolization (GAE)** under **Non-indications** as **not medically necessary** (*"Geniculate artery embolization for treatment of osteoarthritis of the knee is not supported at this time"*), citing lack of societal guideline endorsement and insufficient long-term comparative evidence versus standard care.
+- **Recurrent Hemarthrosis Following Total Knee Arthroplasty (`37244`)**: **Case-by-Case Medical Necessity Review (Arterial Hemorrhage Coding `37244`)**.
+  - **Policy Rationale (`PVI.400.A` Coding Note)**: `PVI.400.A V2.0.2025` does **not** contain an explicit GAE exception for post-TKA hemarthrosis; rather, recurrent post-TKA hemarthrosis refractory to conservative care (RICE, immobilization, aspiration, anticoagulation adjustment) must be submitted as an arterial hemorrhage intervention under **CPT `37244`** for **case-by-case medical necessity / peer-to-peer review** (and under **CMS NCD `20.28`** for Cigna Medicare Advantage).
 - **Plan-Line Nuances & Appeal Pathways**:
   - **Commercial Fully Insured (NY)**: Knee OA denials may be challenged via Cigna/eviCore **peer-to-peer review**, internal medical-necessity appeal, and **New York State External Appeal** (experimental/investigational pathway).
   - **Cigna ASO / Self-Funded Employer Plans**: Governed by the employer Summary Plan Description (SPD) and federal ERISA external review; verify whether the plan uses eviCore PVI prior authorization.

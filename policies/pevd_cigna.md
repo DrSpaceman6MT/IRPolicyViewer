@@ -5,18 +5,18 @@
 - **Related / Coexisting CPT Codes**: `37238` — *Transcatheter placement of an intravascular stent(s), open or percutaneous, including radiological supervision and interpretation and including angioplasty within the same vessel, when performed; initial vein* (and `+37239` for each additional vein) for coexisting May-Thurner / NIVL; `37252` / `+37253` (Intravascular Ultrasound [IVUS]). *Coding Note*: `37241` must NOT be reported for superficial lower extremity varicose vein ablation/sclerotherapy (`36465`–`36479`).
 - **Common ICD-10-CM Codes**: `N94.89` (Other specified conditions associated with female genital organs and menstrual cycle — PCS mapping), `I86.2` (Pelvic varices), `R10.2` (Pelvic and perineal pain), `I87.1` (Compression of vein — May-Thurner / NIVL), `I87.2` (Venous insufficiency, chronic, peripheral)
 - **Payer**: Cigna Healthcare (Commercial, Self-Funded ASO, and Medicare Advantage; utilization management via **eviCore by Evernorth**)
-- **Official Policy Reference**: **Cigna / eviCore by Evernorth *Peripheral Vascular Intervention (PVI)* Clinical Guidelines** (updated annually; prior authorization submitted via eviCore portal)
+- **Official Policy Reference**: **Cigna / eviCore by Evernorth *Peripheral Vascular Intervention (PVI) Guidelines `V2.0.2025`* (**Effective Date: October 1, 2025**)** — Sections **`PVI.400.A`** (*Ovarian Vein Embolization*) and **`PVI.204.C`** (*Treatment of Venous Compression Syndromes*); prior authorization submitted via eviCore portal
 - **Verification Note**: Confirm current annual eviCore/Cigna PVI guideline version and employer-specific plan exclusions via the eviCore Provider Portal prior to scheduling. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Ovarian / Internal Iliac Vein Embolization (`37241`)**: **Covered with Medical Necessity Criteria (Prior Authorization Mandatory via eviCore)**.
-  - Under Cigna / eviCore **Peripheral Vascular Intervention (PVI)** clinical guidelines, transcatheter ovarian and/or pelvic vein embolization is **medically necessary** for PCS / pelvic venous incompetence when **all** clinical symptom, exclusion, and **exact quantitative imaging criteria** are explicitly documented (detailed in Sections b–d below).
-  - **Key Cigna / eviCore Approval Triggers**: Chronic pelvic pain **> 6 months** without inflammatory disease + **≥ 1 qualifying associated clinical symptom** + **strict numeric US or CT/MR criteria** + documented failure of conservative/pharmacologic therapy.
-- **Coexisting Iliac Vein Stenting (`37238`) for May-Thurner / NIVL**: **Covered with Medical Necessity Criteria (Prior Authorization via eviCore)**.
-  - Cigna / eviCore PVI guidelines recognize iliac vein compression syndrome (**May-Thurner / NIVL**) as an established medically necessary indication for venous stenting (`37238`) when objective imaging (CTV, MRV, venography, or IVUS) confirms **> 50% iliac vein stenosis** with corresponding clinical venous outflow obstruction (chronic venous insufficiency CEAP C3–C6, severe chronic pelvic/limb venous symptoms, or acute/recurrent iliofemoral DVT).
+- **Ovarian / Internal Iliac Vein Embolization (`37241`)**: **Covered with Medical Necessity Criteria (Prior Authorization Mandatory via eviCore)** under **`PVI.400.A V2.0.2025`** (Effective October 1, 2025).
+  - Under Cigna / eviCore **Peripheral Vascular Intervention (`PVI.400.A`)** clinical guidelines, Ovarian Vein Embolization is **medically necessary** for pelvic congestion syndrome when **all** of the following apply: (1) **chronic pelvic pain > 6 months** accompanied by at least one listed associated symptom, (2) **no evidence of inflammatory disease**, and (3) PCS supported by **strict numeric pelvic US or pelvic CT/MR imaging criteria** (detailed in Sections b and d below).
+  - **Conservative Therapy Note (`PVI.400.A`)**: While `PVI.400.A`'s ovarian vein bullets do not explicitly mandate failed hormonal suppression, documenting prior failed analgesics/hormonal therapy remains best practice for medical-necessity robustness.
+- **Coexisting Iliac Vein Stenting (`37238`) for May-Thurner / NIVL (`PVI.204.C`)**: **Covered with Medical Necessity Criteria (Prior Authorization via eviCore)**.
+  - Under `PVI.204.C`, iliac vein angioplasty/stenting (`37238`) is medically necessary for acute/chronic DVT or symptomatic NIVL (e.g., chronic lower extremity edema, varicose veins, or venous stasis ulcers), whereas **prophylactic stenting of asymptomatic NIVL is NOT medically necessary**. Additionally, **`PVI.204.C` deems primary angioplasty/stenting of the left renal vein for Nutcracker Syndrome prior to surgical decompression NOT medically necessary** (covered only for recurrent compression/symptoms after prior surgical treatment).
 - **Plan-Line Nuances**:
   - **Commercial / ASO Plans**: Prior authorization through eviCore is strictly enforced; missing exact millimeter thresholds on imaging reports is the #1 cause of initial administrative denial.
   - **Cigna Medicare Advantage**: Governed by CMS NCD `20.28` / Medicare coverage rules administered via eviCore PVI criteria.
@@ -43,7 +43,7 @@
 
 ## (c) Required Failed Conservative Therapies and Duration
 
-*Document adequate trial, failure, intolerance, or medical contraindication to standard conservative management:*
+*Note: `PVI.400.A V2.0.2025` does not strictly mandate failed hormonal therapy in its ovarian vein bullets, though documenting adequate trial, failure, intolerance, or contraindication to conservative therapy remains best practice:*
 
 - [ ] **NSAIDs / Analgesics**: Scheduled trial of oral NSAIDs and/or non-opioid analgesics for **≥ 3–6 months** with inadequate symptom control or documented contraindication/intolerance.
 - [ ] **Hormonal Suppression Therapy**: Documented trial of ovarian suppression therapy for **≥ 3–6 months** — **progestins** (medroxyprogesterone acetate, etonogestrel implant, levonorgestrel IUD), **combined oral contraceptives**, or **GnRH agonists** — OR explicit documentation of contraindication (VTE risk, migraine with aura), intolerable side effects, or fertility goals.

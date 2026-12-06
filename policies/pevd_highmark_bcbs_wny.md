@@ -5,30 +5,27 @@
 - **Related / Coexisting CPT Codes**: `37238` — *Transcatheter placement of an intravascular stent(s), open or percutaneous, including radiological supervision and interpretation and including angioplasty within the same vessel, when performed; initial vein* (and `+37239` for each additional vein) when symptomatic May-Thurner / NIVL outflow obstruction coexists; `37252` / `+37253` (Intravascular Ultrasound [IVUS] for iliac venous stenosis quantification). *Coding Note*: Per AMA CPT guidelines, `37241` must NOT be reported for superficial lower extremity varicose vein ablation/sclerotherapy (`36465`–`36483`).
 - **Common ICD-10-CM Codes**: `N94.89` (Other specified conditions associated with female genital organs and menstrual cycle — standard PCS mapping), `I86.2` (Pelvic varices), `R10.2` (Pelvic and perineal pain), `I87.1` (Compression of vein — May-Thurner / NIVL, when coexisting), `I87.2` (Venous insufficiency, chronic, peripheral — when lower extremity venous disease coexists)
 - **Payer**: Highmark BlueCross BlueShield of Western New York (Highmark Western and Northeastern New York)
-- **Official Policy Reference**: **Highmark Medical Policy Bulletin `S-172` (e.g., `S-172-018`)** — *Ovarian and Internal Iliac Vein Embolization (Endovascular Occlusion) as a Treatment for Pelvic Congestion Syndrome*; coexisting iliac vein stenting (`37238`) is evaluated under Highmark endovascular venous stenting medical-necessity criteria
-- **Verification Note**: Always confirm member-specific benefit plan, site-of-service authorization (outpatient vs. inpatient), and the active Highmark WNY policy version via the Highmark Provider Resource Center / Availity prior to scheduling. Never include patient PHI in template files.
+- **Official Policy Reference**: **Highmark Commercial Medical Policy — New York `S-172-002`** (*Ovarian and Internal Iliac Vein Embolization as Treatment for Pelvic Congestion Syndrome*; **Effective Date: November 7, 2021**; Issued Date: November 7, 2021; Last Revision Date: September 2021; Annual Review: September 2021); coexisting iliac vein stenting (`37238`) is evaluated separately under Highmark endovascular venous stenting medical-necessity criteria
+- **Verification Note**: Always confirm member-specific benefit plan (Commercial vs. ASO vs. Highmark Medicare Advantage), site-of-service authorization, and the active Highmark WNY policy version via the Highmark Provider Resource Center / Availity prior to scheduling. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Ovarian / Internal Iliac Vein Embolization (`37241`)**: **Covered with Medical Necessity Criteria (Conditional)**.
-  - Under Highmark Medical Policy `S-172`, transcatheter ovarian and/or internal iliac vein embolization is considered **medically necessary** for PCS / pelvic venous incompetence when **both** core prerequisites are strictly satisfied:
-    1. **Definitive diagnostic confirmation** of pelvic venous insufficiency / ovarian or pelvic varices via **venography, pelvic CT, or pelvic MRI**; **AND**
-    2. **Documented failure of an appropriate trial of conservative pharmacotherapy** (e.g., analgesics and/or hormonal suppression therapy).
-  - **Non-Covered / Investigational Trigger**: If imaging confirmation or failed pharmacotherapy documentation is incomplete — or under legacy/specific ASO employer plan exclusions — Highmark classifies `37241` as **Experimental / Investigational (Non-Covered)**, requiring peer-to-peer review or a New York State External Appeal.
-  - **Site of Service**: Typically authorized as an **outpatient** procedure; inpatient admission requires explicit documentation of high-risk comorbidities or procedural complications.
+- **Ovarian / Internal Iliac Vein Embolization (`37241`)**: **Experimental / Investigational (Non-Covered)** on Highmark BCBS WNY Commercial plans.
+  - Under **Highmark Commercial Medical Policy — New York `S-172-002`**, Highmark explicitly states: *"Ovarian and internal iliac vein embolization as treatment for pelvic congestion syndrome is considered experimental/investigational, and therefore, non-covered."* (Highmark cites insufficient peer-reviewed data establishing long-term clinical outcomes and notes experimental/investigational services are non-covered regardless of place of service.)
+  - **Commercial Appeal Pathway (Critical for WNY Practice)**: Initial prior authorization requests or claims for `37241` for isolated PCS on Highmark Commercial plans will routinely deny as Experimental/Investigational. Consultation documentation MUST be purpose-built from the initial visit to support **peer-to-peer review, medical-necessity exception requests, and a New York State External Appeal** under NY Insurance Law.
 - **Coexisting Iliac Vein Stenting (`37238`) for May-Thurner / NIVL**: **Covered with Medical Necessity Criteria (Distinct Indication)**.
-  - When cross-sectional imaging (CTV/MRV) and catheter venography/IVUS confirm clinically significant left common iliac vein compression (**> 50% diameter or cross-sectional area stenosis**) with symptomatic venous outflow obstruction (chronic pelvic venous pain, unilateral lower extremity edema/CVI CEAP C3–C6, or iliofemoral DVT), primary iliac vein stenting (`37238`) is evaluated separately as medically necessary. Treating proximal iliac outflow obstruction first (or staged prior to ovarian embolization) should be explicitly justified in the consultation note.
+  - When cross-sectional imaging (CTV/MRV) and catheter venography/IVUS confirm clinically significant left common iliac vein compression (**> 50% diameter or cross-sectional area stenosis**) with symptomatic venous outflow obstruction (chronic pelvic venous pain, unilateral lower extremity edema/CVI CEAP C3–C6, or iliofemoral DVT), primary iliac vein stenting (`37238`) is evaluated separately from `S-172-002` as medically necessary. Treating proximal iliac outflow obstruction first (or staged prior to ovarian embolization) should be explicitly justified in the consultation note.
 - **Plan-Line Nuances**:
-  - **Commercial Plans (Highmark BCBS WNY)**: Prior authorization strongly recommended; verify employer-specific ASO riders.
-  - **Highmark Medicare Advantage**: Must cover Original Medicare benefits (CMS NCD `20.28` reasonable-and-necessary standard), though Highmark often applies `S-172` criteria during initial utilization review.
+  - **Commercial Plans (Highmark BCBS WNY)**: Applies to all commercial lines of insured business and, if elected, ASO. Prepare pre-appeal packet alongside PA submission.
+  - **Highmark Medicare Advantage**: Must cover Original Medicare benefits (CMS NCD `20.28` reasonable-and-necessary standard), though initial utilization review frequently cross-references `S-172-002`; comprehensive clinical, imaging, and RCT evidence documentation is essential for approval or reconsideration.
 
 ---
 
 ## (b) Required Symptom Duration and Severity Scales
 
-*Document objective symptom chronicity, characteristic venous-origin features, and validated severity/classification scores to satisfy Highmark `S-172` and multidisciplinary PeVD standards:*
+*Because Highmark `S-172-002` classifies PCS embolization as experimental/investigational, it does not publish affirmative commercial coverage thresholds. Document objective symptom chronicity, characteristic venous-origin features, and validated severity/classification scores to build a compelling pre-appeal and NY External Appeal record:*
 
 - [ ] **Symptom Duration**: Persistent, non-cyclic **chronic pelvic pain for ≥ 6 months** impairing daily activities, work, or quality of life.
 - [ ] **Positional / Orthostatic Exacerbation**: Deep, dull pelvic aching or heaviness that **worsens with prolonged standing, walking, sitting upright, or by the end of the day**, and improves with recumbency/leg elevation.
@@ -45,7 +42,7 @@
 
 ## (c) Required Failed Conservative Therapies and Duration
 
-*Highmark `S-172` specifically mandates documented failure of conservative pharmacotherapy. List exact agents, dosages, start/stop dates, durations, and reason for failure/intolerance:*
+*To overcome Experimental/Investigational denials on peer-to-peer review and NY State External Appeal, document failure, intolerance, or contraindication to every standard conservative pharmacologic and physical therapy option (list exact agents, dosages, start/stop dates, durations, and reason for failure/intolerance):*
 
 - [ ] **Analgesics / NSAIDs**: Scheduled trial of oral NSAIDs (e.g., ibuprofen, naproxen, celecoxib) and/or neuropathic/pelvic pain analgesics for **≥ 3–6 months** with inadequate pain control, GI/renal intolerance, or contraindication.
 - [ ] **Hormonal Suppression Therapy**: Documented trial of ovarian suppression therapy for **≥ 3–6 months** — such as **progestins** (e.g., medroxyprogesterone acetate [MPA] 30–50 mg/day, etonogestrel implant, levonorgestrel IUD), **combined oral contraceptives**, or **GnRH agonists** (e.g., goserelin/leuprolide) — OR explicit documentation of medical contraindication (e.g., thromboembolic risk, migraine with aura, hormone-sensitive malignancy history), intolerable adverse effects (weight gain, mood changes, menopausal symptoms/bone loss), or active desire for future fertility.
@@ -57,7 +54,7 @@
 
 ## (d) Required Imaging Modalities and Exact Numeric Measurements
 
-*Highmark `S-172` explicitly requires definitive confirmation via **pelvic CT, pelvic MRI, or catheter venography** (pelvic US is an essential initial screening/hemodynamic test but should be paired with cross-sectional CTV/MRV or diagnostic venography):*
+*Provide complete diagnostic imaging proof (pelvic US, CTV/MRV, and planned venography) to substantiate anatomic/hemodynamic pathology for Medicare Advantage medical necessity and Commercial External Appeals:*
 
 - [ ] **Transvaginal & Transabdominal Pelvic Doppler Ultrasound (US)**:
   - **Ovarian Vein Diameter**: Document exact diameter in **mm** (abnormal dilation **≥ 6 mm**; note high-specificity threshold **≥ 6–8 mm**).

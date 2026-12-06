@@ -11,51 +11,54 @@
   - `37765` / `37766` — *Stab phlebectomy of varicose veins, 1 extremity; 10–20 incisions / > 20 incisions*
 - **Common ICD-10-CM Codes**: `I87.2` (Venous insufficiency, chronic, peripheral), `I83.009`–`I83.029` (Varicose veins with ulcer), `I83.10`–`I83.12` (Varicose veins with inflammation), `I83.209`–`I83.229` (Varicose veins with both ulcer and inflammation), `I83.811`–`I83.899` (Varicose veins with pain, swelling, or other complications)
 - **Payer**: Cigna (Commercial, Open Access Plus, and Cigna-HealthSpring; peripheral vascular prior authorizations administered via **eviCore by Evernorth**)
-- **Official Policy Reference**: **Cigna Coverage Policy `0234`** (retired standalone policy; transitioned to **eviCore by Evernorth Peripheral Vascular Guidelines — *Treatment of Saphenovenous Reflux***)
+- **Official Policy Reference**: **Cigna Medical Coverage Policies — Peripheral Vascular Intervention (eviCore by Evernorth `V2.0.2025`, Effective Date: October 1, 2025)** — Sections **`PVI.201.C`** (*Treatment of Saphenovenous Reflux*), **`PVI.202.C`** (*Treatment of Varicose Saphenous Vein Tributaries*), and **`PVI.203.C`** (*Treatment of Pathologic Perforators*); replaces retired standalone Cigna Policy `0234`
 - **Verification Note**: Always confirm current eviCore by Evernorth / Cigna peripheral vascular guidelines via the eviCore / CignaforHCP provider portal prior to scheduling. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Endovenous Ablation, Sclerotherapy, and Phlebectomy (`36473`–`36483`, `36465`–`36471`, `37765`–`37766`)**: **Covered with Medical Necessity Criteria under Cigna / eviCore Peripheral Vascular Guidelines (formerly Cigna `0234`)**.
-  - Cigna/eviCore covers endovenous ablation, non-compounded foam sclerotherapy, and phlebectomy for symptomatic saphenovenous reflux when **> 500 ms** reflux, **≥ 3 mm** vein diameter, functional ADL impairment (or C3–C6 complications), and a failed conservative compression trial are documented.
-  - **Cosmetic Exclusion**: Veins **< 3 mm** in diameter (telangiectasias `36468`, spider veins, small reticular veins) and asymptomatic varicosities are **not covered**.
+- **Endovenous Ablation, Sclerotherapy, and Phlebectomy (`36473`–`36483`, `36465`–`36471`, `37765`–`37766`)**: **Covered with Medical Necessity Criteria under Cigna / eviCore `PVI V2.0.2025` (Effective October 1, 2025)**.
+  - **Saphenovenous Reflux (`PVI.201.C`)**: Covers thermal ablation (RFA `36475`/`+36476`, EVLA `36478`/`+36479`), non-thermal ablation (VenaSeal `36482`/`+36483`, MOCA `36473`/`+36474`), truncal sclerotherapy (`36465`/`36466`/`36470`/`36471`), and high ligation & stripping for **GSV, SSV, AAGSV, or PAGSV** when symptomatic reflux (**≥ 500 ms** on duplex US within 6 months) and failed **6-week** conservative therapy (or ulcer/bleeding/superficial phlebitis) are documented. High ligation **without** stripping should NOT be performed.
+  - **Limits & Staging (`PVI.201.C` & `PVI.202.C`)**: Up to **2 truncal veins per extremity** per request (except active venous ulcers). Entire above- and below-knee GSV can be treated in one setting; staged below-knee GSV ablation or staged tributary phlebectomy/sclerotherapy requires **≥ 12 weeks** observation (staged tributary procedures **< 12 weeks** post-ablation are **not medically necessary**; concurrent tributary treatment at time of saphenous ablation is covered).
+  - **Cosmetic / Asymptomatic Exclusion**: Asymptomatic reflux and isolated telangiectasias/spider veins `< 3 mm` are **not medically necessary** (except spontaneous bleeding or corona phlebectatica with venous stasis ulceration).
 
 ---
 
 ## (b) Required Symptom Duration and Severity Scales
 
-*Document symptomatic functional impairment, CEAP clinical class, and VCSS aligned with Cigna / eviCore guidelines:*
+*Document symptomatic functional impairment, CEAP clinical class, and VCSS aligned with Cigna / eviCore `PVI V2.0.2025`:*
 
-- [ ] **Functional ADL Impairment**: Persistent symptoms (pain, aching, burning, cramping, heaviness, swelling, or skin breakdown) that significantly interfere with activities of daily living (ADLs) or work.
+- [ ] **Qualifying Symptoms / Findings (`PVI.201.C`)**:
+  - Venous ulcer of the lower leg, bleeding, or superficial phlebitis; **OR**
+  - Significant lifestyle-limiting pain, heaviness, achiness, fatigue, or throbbing after prolonged standing (improved by elevation), refractory venous edema interfering with ADLs (other causes excluded), or stasis dermatitis.
 - [ ] **CEAP Clinical Classification (2020 Update)**: Document **CEAP Class C2s through C6** (**C3–C6** strongly supported; **C0–C1** excluded):
-  - **C2s** (Symptomatic varicose veins ≥ 3 mm), **C3** (Edema), **C4a** (Pigmentation/eczema), **C4b** (Lipodermatosclerosis/atrophie blanche), **C4c** (Corona phlebectatica), **C5** (Healed ulcer), **C6** (Active open ulcer).
+  - **C2s** (Symptomatic varicose veins), **C3** (Edema), **C4a** (Pigmentation/eczema), **C4b** (Lipodermatosclerosis/atrophie blanche), **C4c** (Corona phlebectatica), **C5** (Healed ulcer), **C6** (Active open ulcer).
 - [ ] **Venous Clinical Severity Score (VCSS)**: Document baseline **0–30 VCSS** score.
-- [ ] **Complications (If Present)**: Active venous stasis ulceration, bleeding varicosities, or recurrent superficial thrombophlebitis.
 
 ---
 
 ## (c) Required Failed Conservative Therapies and Duration
 
-*Cigna / eviCore requires a documented trial of conservative management prior to invasive intervention:*
+*Cigna / eviCore `PVI V2.0.2025` requires a documented **6-week** trial of conservative management (unless venous ulcer, bleeding, or superficial phlebitis is present):*
 
-- [ ] **Conservative Trial Duration**: Documented structured trial of conservative therapy lasting **6 weeks to 3 months (12 weeks)** (document **3 months** whenever possible to meet all plan variants) with persistent functional symptoms.
-- [ ] **Medical-Grade Compression Stockings**: Graduated compression stockings **≥ 20 mmHg** (typically **20–30 mmHg**) with documented daily compliance.
-- [ ] **Adjunctive Conservative Measures**: Leg elevation, regular exercise, avoidance of prolonged standing/sitting, and OTC analgesics/NSAIDs as needed.
-- [ ] **Exceptions**: Active venous stasis ulcers (C6), hemorrhage from a ruptured varix, or recurrent superficial thrombophlebitis.
+- [ ] **Conservative Trial Duration (`PVI.201.C` / `PVI.202.C`)**: Documented **6-week** trial of provider-directed conservative therapy (recent within last 6 months for tributaries) failing due to no resolution, minimal improvement with continued lifestyle-limiting symptoms, or symptom worsening requiring cessation.
+- [ ] **Graded Compression Stockings & Adjunctive Measures**: Graded compression stockings plus any of: exercise, periodic elevation, and weight loss (if applicable).
+- [ ] **Exceptions**: Venous ulcer of the lower leg, bleeding associated with varicosities, or superficial phlebitis.
 
 ---
 
 ## (d) Required Imaging Modalities and Exact Numeric Measurements
 
-*Cigna / eviCore requires a formal lower extremity venous duplex ultrasound:*
+*Cigna / eviCore `PVI V2.0.2025` requires a formal venous duplex ultrasound completed **within 6 months** prior to the planned procedure:*
 
-- [ ] **Venous Duplex Ultrasound (Upright / Standing)**:
-  - **Reflux Duration Threshold**: Documented pathologic venous reflux **> 500 milliseconds (ms)** (> 0.5 seconds) in the target truncal saphenous veins (GSV, SSV, or accessory saphenous veins).
-  - **Vein Diameter Cutoffs**:
-    - **Truncal & Tributary Veins**: Target saphenous veins, tributaries, or unnamed varicose veins must measure **≥ 3 mm in diameter** with documented pathologic reflux.
-  - **Deep Venous System**: Confirm patency and compressibility with **no acute DVT**.
+- [ ] **Venous Duplex Ultrasound (Within 6 Months of Procedure)**:
+  - **Reflux Duration & Segment Count Threshold (`PVI.201.C`)**: Pathologic reflux **≥ 500 milliseconds (ms)** in:
+    - **At least two (2) segments** within the **GSV** or **SSV**; **OR**
+    - **At least one (1) segment** within the **AAGSV** or **PAGSV**.
+    - *(Note: `PVI.201.C` does not impose a truncal vein diameter cutoff, though recording exact mm caliber is best practice.)*
+  - **Tributary / Varicose Vein Cutoffs (`PVI.202.C`)**: Ultrasound or ruler/tape measurement demonstrating varicosities **≥ 6 mm** in size **OR ≥ 3 mm in size with ≥ 500 ms** of reflux.
+  - **Deep Venous System**: Confirm patency and **absence of ipsilateral acute DVT**.
 
 ---
 

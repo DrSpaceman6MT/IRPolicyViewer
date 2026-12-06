@@ -11,16 +11,22 @@
   - `37765` / `37766` — *Stab phlebectomy of varicose veins, 1 extremity; 10–20 incisions / > 20 incisions*
 - **Common ICD-10-CM Codes**: `I87.2` (Venous insufficiency, chronic, peripheral), `I83.009`–`I83.029` (Varicose veins with ulcer), `I83.10`–`I83.12` (Varicose veins with inflammation), `I83.209`–`I83.229` (Varicose veins with both ulcer and inflammation), `I83.811`–`I83.899` (Varicose veins with pain, swelling, or other complications)
 - **Payer**: Univera Healthcare / Excellus BlueCross BlueShield (Commercial, NY Medicaid Managed Care, Essential Plan, Child Health Plus, and Medicare Advantage)
-- **Official Policy Reference**: **Excellus BCBS / Univera Healthcare Corporate Medical Policy `#7.01.47`** — *Varicose Vein Treatments*
-- **Verification Note**: Always confirm current Univera / Excellus Corporate Medical Policy `#7.01.47` revision text via the Univera Healthcare Provider Portal prior to scheduling. Never include patient PHI in template files.
+- **Official Policy Reference**: **Univera Healthcare / Excellus BCBS Corporate Medical Policy `7.01.47`** (*Varicose Vein Treatments*; **Current Effective Date: October 16, 2025**; Next Review Date: October 2026)
+- **Verification Note**: Always confirm current Univera / Excellus Corporate Medical Policy `7.01.47` revision text via the Univera Healthcare Provider Portal prior to scheduling. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Endovenous Ablation, Sclerotherapy, and Phlebectomy (`36473`–`36483`, `36465`–`36471`, `37765`–`37766`)**: **Covered with Medical Necessity Criteria under Univera / Excellus Corporate Medical Policy `#7.01.47`**.
-  - Univera covers EVLA (`36478`), RFA (`36475`), microfoam sclerotherapy (`36465`), and cyanoacrylate adhesive (`36482`) for **CEAP Class C2 or greater** when persistent ADL-limiting symptoms (or ulceration/bleeding/thrombophlebitis), failed **≥ 3-month** conservative management, and **≥ 500 ms** duplex saphenous reflux are documented.
-  - **Sclerotherapy Restriction**: Sclerotherapy as a sole treatment is restricted/unproven when used on large truncal junctions without addressing major axial reflux sources; cosmetic telangiectasias (`36468`) are **not covered**.
+- **Endovenous Ablation (EVLA, RFA, PEM Microfoam, VenaSeal) and Tributary Phlebectomy/Sclerotherapy (`36475`–`36479`, `36482`–`36483`, `36465`–`36471`, `37765`–`37766`)**: **Covered with Medical Necessity Criteria under Univera / Excellus Corporate Medical Policy `7.01.47`** (Effective October 16, 2025).
+  - **Primary Saphenous Modalities (`7.01.47` Section I)**: Univera covers **EVLA (`36478`/`+36479`)**, **RFA (`36475`/`+36476`)**, **endovenous polidocanol 1% microfoam sclerotherapy / Varithena (`36465`/`36466`)**, and **cyanoacrylate adhesive / VenaSeal (`36482`/`+36483`)** for symptomatic varicose veins (great, small, or accessory saphenous veins) when **CEAP Class C2 or greater**, saphenous reflux **≥ 500 ms**, and ulceration / recurrent superficial thrombophlebitis / hemorrhage OR ADL-limiting symptoms failing **≥ 3 months** of compression + activity modification are documented.
+  - **Tributary Treatments (`7.01.47` Section II)**: Phlebectomy, sclerotherapy, and transilluminated powered phlebectomy (TIPP/TriVex) are medically appropriate **only when performed concurrently with or following prior treatment of the saphenous vein(s)**.
+  - **Explicitly Investigational Modalities (`7.01.47` Section IV — Non-Covered)**:
+    - **Mechanochemical ablation (MOCA) / endomechanical ablation (e.g., ClariVein, CPT `36473`, `36474`)** — **Investigational (Non-Covered)**
+    - Balloon catheter-assisted vein sclerotherapy (e.g., KAVS catheter, CPT `0542T`)
+    - Cryoablation / cryostripping for any vein; coil embolization; photothermal sclerosis (IPL)
+    - Endovenous thermal ablation (RFA/EVLA) of tributary veins; isolated tributary sclerotherapy without concurrent or prior saphenous vein treatment; **sclerotherapy of perforator veins**; and non-microfoam sclerotherapy of great, small, or accessory saphenous veins.
+  - **Not Medically Necessary (`7.01.47` Section III)**: Sclerotherapy or transcutaneous laser ablation of small-diameter veins (telangiectasias/spider veins `36468`) and any treatment for asymptomatic varicose veins.
 
 ---
 
@@ -66,9 +72,9 @@
 - [ ] **Telemedicine / Clinical Evaluation**: Document symptom severity, ADL impairment, failed 3-month conservative trial, CEAP class, and VCSS; for telemedicine consults, record video-observed/patient-reported findings or reviewed referring-specialist exam findings.
 - [ ] **Arterial Screening**: Confirm palpable pedal pulses or adequate ABI (≥ 0.8) prior to prescribing 20–30 mmHg compression.
 
-### Exclusions (Must Explicitly Document as Absent)
-- [ ] **Unaddressed Truncal Reflux**: Do not request sole sclerotherapy on large truncal junctions without addressing major axial reflux.
-- [ ] **Cosmetic / Asymptomatic Veins**: Isolated telangiectasias (`36468`) or spider veins.
+### Exclusions (`7.01.47` Sections III & IV — Must Explicitly Document as Absent)
+- [ ] **Investigational Modalities**: Do NOT request **MOCA / ClariVein (`36473`/`36474`)**, `0542T`, cryoablation, coil embolization, thermal ablation of tributaries, **perforator sclerotherapy**, non-microfoam saphenous sclerotherapy, or isolated tributary sclerotherapy without prior/concurrent saphenous treatment.
+- [ ] **Cosmetic / Asymptomatic Veins**: Isolated telangiectasias (`36468`), spider veins, or asymptomatic varicose veins.
 - [ ] **Acute DVT**, **active infection/cellulitis**, **severe PAD**, or **active pregnancy**.
 
 ---

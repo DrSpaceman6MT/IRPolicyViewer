@@ -5,7 +5,7 @@
 - **Related / Alternate CPT Code**: `37244` — *Vascular embolization or occlusion... for arterial or venous hemorrhage or lymphatic extravasation* (applicable when performed specifically for acute/refractory gross hematuria of prostatic origin rather than elective BPH/LUTS)
 - **Common ICD-10-CM Codes**: `N40.1` (Benign prostatic hyperplasia with lower urinary tract symptoms), `R33.8` / `R33.9` (Urinary retention), `R31.0` (Gross hematuria, when applicable)
 - **Payer**: Univera Healthcare (Western New York operating brand of Excellus Health Plan / The Lifetime Healthcare Companies) & Excellus BlueCross BlueShield (Upstate NY)
-- **Official Policy Reference**: **Excellus BCBS / Univera Healthcare Corporate Medical Policy `7.01.104`** — *Minimally Invasive Treatments for Benign Prostatic Hyperplasia (BPH)*
+- **Official Policy Reference**: **Excellus BCBS / Univera Healthcare Corporate Medical Policy `7.01.104`** (*Minimally Invasive Treatments for Benign Prostatic Hyperplasia (BPH)*; **Original Effective Date: June 18, 2020**; **Current Effective Date: September 21, 2023**; Committee Approval `09/21/23`)
 - **Verification Note**: Univera Healthcare and Excellus BCBS share the identical corporate medical policy (`7.01.104`). Always verify member-specific contract language and the latest Policy `7.01.104` PDF on `univerahealthcare.com` / `excellusbcbs.com` prior to service. Never include patient PHI in template files.
 
 ---

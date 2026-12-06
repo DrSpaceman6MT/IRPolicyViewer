@@ -8,14 +8,14 @@
 - **Device / Supply HCPCS Codes**: `C2616` (*Brachytherapy source, non-stranded, yttrium-90, per source*), `Q3001` (*Radioelements for brachytherapy, any type, each*), `S2095` (commercial payer S-code where applicable)
 - **Common ICD-10-CM Codes**: `C22.0` (Hepatocellular carcinoma), `C78.7` (Secondary malignant neoplasm of liver and intrahepatic bile duct), `C22.1` (Intrahepatic bile duct carcinoma), `C7B.02` (Secondary neuroendocrine tumor of liver), paired with primary site codes (`C18.9`, `C20`, `C7A.0xx`, `C50.9`, `C69.3x`, `C43.9`)
 - **Payer**: Univera Healthcare / Excellus BlueCross BlueShield (Commercial, Child Health Plus, Essential Plan, Medicaid Managed Care, and Medicare Advantage across Western/Upstate NY)
-- **Official Policy Reference**: **Excellus BCBS / Univera Healthcare Corporate Medical Policy `7.01.69`** — *Transarterial Radioembolization (TARE) for Hepatic Tumors*
+- **Official Policy Reference**: **Excellus BCBS / Univera Healthcare Corporate Medical Policy `7.01.69`** (*Transarterial Radioembolization (TARE) for Hepatic Tumors*; **Current Effective Date: February 20, 2025**; Next Review Date: February 2026)
 - **Verification Note**: Always confirm member-specific benefit plan and current Excellus/Univera Provider Portal updates for Policy `7.01.69` at the time of service. Never include patient PHI in template files.
 
 ---
 
 ## (a) Coverage Status
 
-- **Overall Status**: **Broadly Covered (Medically Necessary)** with prior authorization under Corporate Medical Policy **`7.01.69`** across primary liver malignancies AND an expanded set of metastatic hepatic tumors (notably including breast carcinoma and both ocular and cutaneous melanoma, making Univera/Excellus one of the most permissive policies in Western NY).
+- **Overall Status**: **Broadly Covered (Medically Necessary)** with prior authorization under Corporate Medical Policy **`7.01.69`** (Effective February 20, 2025) across primary liver malignancies AND an expanded set of metastatic hepatic tumors (notably including breast carcinoma and both ocular and cutaneous melanoma, making Univera/Excellus one of the most permissive policies in Western NY).
 - **Indication-Specific Breakdown (Excellus / Univera Policy `7.01.69`)**:
   - **Hepatocellular Carcinoma (HCC)**: **Covered (Medically Necessary)** for unresectable or medically inoperable primary HCC, OR as a **bridge to liver transplantation** for patients meeting official transplant criteria and actively waiting/listed.
   - **Metastatic Colorectal Cancer (mCRC) Liver Metastases**: **Covered (Medically Necessary)** for unresectable or medically inoperable hepatic metastases when the patient is **not a candidate for, or is refractory to**, systemic chemotherapy.
@@ -24,8 +24,11 @@
   - **Other / Non-CRC Liver Metastases**:
     - **Breast Carcinoma**: **Covered (Medically Necessary)** for unresectable/inoperable hepatic metastases refractory to or unsuitable for systemic therapy.
     - **Melanoma (Ocular OR Cutaneous)**: **Covered (Medically Necessary)** for unresectable/inoperable hepatic metastases refractory to or unsuitable for systemic therapy.
-    - **All Other Non-Enumerated Primary Malignancies**: **Investigational / Not Medically Necessary** (requires peer-to-peer / exception review or NY State External Appeal).
-- **Repeat Y-90 Radioembolization**: **Covered (Medically Necessary)** under Policy `7.01.69` when follow-up imaging (`CT` or `MR`) documents a **previous satisfactory response** to the initial TARE procedure, liver function is **stable or recovered**, and there is a new or progressive primary/metastatic hepatic tumor within guidelines.
+    - **All Other Non-Enumerated Primary Malignancies**: **Investigational** (requires peer-to-peer / exception review or NY State External Appeal).
+- **Second (Repeat) vs. Third Y-90 Radioembolization (`7.01.69` Sections II & III)**:
+  - **Second (Repeat) TARE**: **Covered (Medically Necessary)** when **ALL** criteria are met: (1) treatment is for a new, progressive primary or metastatic hepatic tumor; (2) previous satisfactory response attained as evidenced by **3-month post-procedure CT or PET-CT** graded by **RECIST v1.1**; (3) no other effective systemic or liver-directed treatment options available; (4) compensated LFTs; (5) estimated lung dose and **combined lung dose** from previous radiation are within acceptable dose-volume constraints; and (6) treatment is given to a targeted tumor volume.
+  - **Third TARE (`7.01.69` Section III)**: Explicitly **Not Medically Necessary**.
+- **Site of Service (`7.01.69` Policy Guideline II)**: Allowed only in the **outpatient setting** unless documentation supports medical necessity of inpatient treatment.
 
 ---
 
@@ -33,7 +36,7 @@
 
 - [ ] **Performance Status**: **ECOG 0–1** preferred (**ECOG 0–2** acceptable depending on hepatic reserve and intent; or **KPS ≥ 70%**).
 - [ ] **Hepatic Functional Reserve**: **Compensated liver function** — **Child-Pugh Class A (5–6)** or selected well-compensated **Child-Pugh Class B7** (explicitly required for both initial and repeat TARE under Policy `7.01.69`).
-- [ ] **Life Expectancy**: Expected survival **≥ 3 months**.
+- [ ] **Life Expectancy**: Expected survival **> 3 months** (`7.01.69` Policy Guideline I.C).
 - [ ] **Disease Burden**: **Liver-only or liver-dominant** hepatic tumors not amenable to surgical resection or simpler curative local ablation.
 - [ ] **Treatment Intent**: Explicitly document unresectable/medically inoperable control, **active bridge to liver transplantation** (confirm patient meets official transplant criteria and is actively listed/waiting), ablative radiation segmentectomy, or repeat TARE for new/progressive lesion after prior satisfactory response.
 
@@ -46,7 +49,7 @@
   - **mCRC**: Document prior systemic chemotherapy regimens (FOLFOX, FOLFIRI ± biologics) and confirmed refractoriness, progression, or non-candidacy/intolerance.
   - **NETs**: Document prior somatostatin analogs (octreotide/lanreotide) and/or systemic therapy refractoriness or non-candidacy.
   - **Breast Carcinoma & Ocular/Cutaneous Melanoma**: Document prior systemic therapies (chemotherapy, endocrine/HER2 therapy, immunotherapy/targeted therapy) and confirmed refractoriness or non-candidacy.
-- [ ] **Prior TARE / Locoregional History (Mandatory for Repeat TARE)**: For any second/repeat TARE, attach follow-up `CT` or `MR` imaging demonstrating satisfactory response to the initial session, stable/recovered LFTs, and new or progressive target hepatic tumor.
+- [ ] **Prior TARE / Locoregional History (Mandatory for Second/Repeat TARE under `7.01.69`)**: Attach **CT or PET-CT obtained 3 months after the initial TARE** graded by **RECIST v1.1** demonstrating prior satisfactory response, confirm no other effective systemic/liver-directed options, compensated LFTs, acceptable estimated & combined lung dose, and targeted tumor volume (note: **third TARE is not medically necessary**).
 - [ ] **Multidisciplinary Tumor Board Concurrence**: Document formal Hepatobiliary / GI Tumor Board consensus favoring TARE over surgical resection or systemic-only therapy.
 
 ---
