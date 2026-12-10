@@ -98,7 +98,7 @@
    - **Key Takeaway**: Defines evidence-based AASLD criteria for early/salvage TIPS, secondary variceal prophylaxis, and pre-TIPS cardiac/HE/MELD screening.
 
 2. **Boike JR, et al. — ALTA North American Practice-Based TIPS Recommendations (2022)**
-   - Boike JR, Thornburg BG, Asrani SK, et al. *North American Practice-Based Recommendations for Transjugular Intrahepatic Portosystemic Shunts in Portal Hypertension*. *Clin Gastroenterol Hepatol*. 2022. doi:10.1016/j.cgh.2021.07.018. PMID: 34273517.
+   - Boike JR, Thornburg BG, Asrani SK, et al. *North American Practice-Based Recommendations for Transjugular Intrahepatic Portosystemic Shunts in Portal Hypertension*. *Clin Gastroenterol Hepatol*. 2022. doi:10.1016/j.cgh.2021.07.018. PMID: 34274511.
    - **Key Takeaway**: Establishes North American consensus standards for pre-TIPS TTE, cross-sectional imaging, MELD/HE evaluation, and post-TIPS Doppler surveillance.
 
 3. **Biggins SW, et al. — AASLD Ascites, SBP & HRS Practice Guidance (2021)**

@@ -102,7 +102,7 @@
 
 4. **García-Pagán et al. (NEJM 2010) & Bureau et al. (Gastroenterology 2017)**
    - García-Pagán JC, Caca K, Bureau C, et al. *Early use of TIPS in patients with cirrhosis and variceal bleeding*. *N Engl J Med*. 2010;362(25):2370–2379. doi:10.1056/NEJMoa0910102. PMID: `20573925`.
-   - Bureau C, Thabut D, Oberti F, et al. *Transjugular Intrahepatic Portosystemic Shunts With Covered Stents Increase Transplant-Free Survival of Patients With Cirrhosis and Recurrent Ascites*. *Gastroenterology*. 2017;152(1):157–163. doi:10.1053/j.gastro.2016.09.016. PMID: `27664801`.
+   - Bureau C, Thabut D, Oberti F, et al. *Transjugular Intrahepatic Portosystemic Shunts With Covered Stents Increase Transplant-Free Survival of Patients With Cirrhosis and Recurrent Ascites*. *Gastroenterology*. 2017;152(1):157–163. doi:10.1053/j.gastro.2016.09.016. PMID: `27663604`.
    - **Key Takeaway**: Landmark RCTs establishing transplant-free survival and rebleeding reduction benefits of covered-stent portosystemic shunting in high-risk variceal hemorrhage and recurrent/refractory ascites.
 
 5. **Patel et al. — SIR Periprocedural Bleeding Risk Guidelines (JVIR 2019)**

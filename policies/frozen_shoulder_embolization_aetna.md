@@ -105,7 +105,7 @@
    - **Key Takeaway**: Prospective study (n = 25) showing > 50% nighttime VAS pain reduction in 67% at 1 week and 87% at 1 month, mean VAS drop from 82 mm to 8 mm at 6 months (*P* < .001), ASES improvement from 16.1 to 83.5 (*P* < .001), and durable mean 36.1-month follow-up with zero major adverse events.
 
 3. **Fernández-Martínez et al. Mid-Term Results (CVIR 2021)**
-   - Fernández-Martínez AM, Alonso-Burgos A, López R, et al. *Mid-Term Results of Transcatheter Arterial Embolization for Adhesive Capsulitis Resistant to Conservative Treatment*. *Cardiovasc Intervent Radiol*. 2021;44(3):443–451. PMID: `33130985`; doi:10.1007/s00270-020-02682-4.
+   - Fernández-Martínez AM, Alonso-Burgos A, López R, et al. *Mid-Term Results of Transcatheter Arterial Embolization for Adhesive Capsulitis Resistant to Conservative Treatment*. *Cardiovasc Intervent Radiol*. 2021;44(3):443–451. PMID: `33135118`; doi:10.1007/s00270-020-02682-4.
    - **Key Takeaway**: European cohort confirming sustained mid-term pain reduction, ROM recovery, and high safety profile in conservative-refractory adhesive capsulitis.
 
 4. **Bagla et al. US Investigational Device Study (JVIR 2022)**

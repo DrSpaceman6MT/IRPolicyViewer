@@ -261,6 +261,150 @@
       font-weight: 600;
     }
     .source-link:hover { text-decoration: underline; }
+    .inline-md-link {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .citation-sources-li {
+      list-style: none;
+      margin: 4px 0 12px 12px;
+    }
+    .citation-sources-block {
+      margin: 6px 0 14px 20px;
+    }
+    .citation-sources-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .cit-entry {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .cit-entry + .cit-entry {
+      padding-top: 9px;
+      border-top: 1px dashed var(--border);
+    }
+    .cit-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .cit-links-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .access-badge {
+      display: inline-block;
+      font-size: 0.71rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      letter-spacing: 0.01em;
+    }
+    .access-free { background: #dcfce7; color: #166534; border: 1px solid #bbf7d0; }
+    .access-reg { background: #dbeafe; color: #1e40af; border: 1px solid #bfdbfe; }
+    .access-paywall { background: #fef3c7; color: #92400e; border: 1px solid #fde68a; }
+    .cit-link-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: #0369a1;
+      text-decoration: none;
+    }
+    .cit-link-pill:hover {
+      background: var(--accent-soft);
+      border-color: #7dd3fc;
+      text-decoration: none;
+    }
+    .cit-link-pill.cit-link-primary {
+      background: #0284c7;
+      border-color: #0284c7;
+      color: #ffffff;
+    }
+    .cit-link-pill.cit-link-primary:hover {
+      background: #0369a1;
+      border-color: #0369a1;
+    }
+    .copy-cit-btn {
+      font-size: 0.73rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .copy-cit-btn:hover {
+      background: var(--code-bg);
+      color: var(--text);
+    }
+    .cit-obtain {
+      font-size: 0.79rem;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+    details.abstract-drawer {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 10px;
+    }
+    details.abstract-drawer summary {
+      cursor: pointer;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #0c4a6e;
+      user-select: none;
+    }
+    details.abstract-drawer summary:hover {
+      color: var(--accent);
+    }
+    .abstract-content {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      line-height: 1.55;
+      color: var(--text);
+    }
+    .abstract-content p {
+      margin: 0 0 8px;
+    }
+    .abstract-content p:last-of-type {
+      margin-bottom: 6px;
+    }
+    .abstract-footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding-top: 6px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
     .policy-body li.task-item.sub-task {
       margin-left: 10px;
     }
@@ -479,11 +623,21 @@
       let taskStates = []; // { label, checked, detail }
 
       function escapeHtml(str) {
-        return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
       }
 
       function stripMarkdown(str) {
-        return str.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\*([^*]+)\*/g, "$1").replace(/`([^`]+)`/g, "$1").trim();
+        return str
+          .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, "$1")
+          .replace(/\*\*([^*]+)\*\*/g, "$1")
+          .replace(/\*([^*]+)\*/g, "$1")
+          .replace(/`([^`]+)`/g, "$1")
+          .trim();
       }
 
       function shortLabel(label) {
@@ -494,23 +648,132 @@
         return label.length > 85 ? label.slice(0, 82).trim() + "…" : label;
       }
 
-      function formatInline(text, query) {
-        let html = escapeHtml(text)
+      function highlightHtml(html, query) {
+        if (!query) return html;
+        const safeQ = query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        const re = new RegExp(`(${safeQ})(?![^<]*>)`, "gi");
+        return html.replace(re, '<span class="highlight">$1</span>');
+      }
+
+      function formatInlineBasic(text) {
+        return escapeHtml(text)
           .replace(/`([^`]+)`/g, "<code>$1</code>")
-          .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+          .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
           .replace(/\*([^*]+)\*/g, "<em>$1</em>");
-        if (query) {
-          const safeQ = query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-          const re = new RegExp(`(${safeQ})(?![^<]*>)`, "gi");
-          html = html.replace(re, '<span class="highlight">$1</span>');
+      }
+
+      function formatInline(text, query) {
+        const linkPlaceholders = [];
+        const tokenized = String(text).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (_, label, url) => {
+          const idx = linkPlaceholders.length;
+          linkPlaceholders.push(
+            `<a class="inline-md-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${formatInlineBasic(label)}</a>`
+          );
+          return `\u0000MDLINK${idx}\u0000`;
+        });
+        let html = formatInlineBasic(tokenized);
+        html = html.replace(/\u0000MDLINK(\d+)\u0000/g, (_, idx) => linkPlaceholders[Number(idx)] || "");
+        return highlightHtml(html, query);
+      }
+
+      function matchCitationsForText(blockText, policyCitIds) {
+        const citationsById = data.citationsById || {};
+        const matched = [];
+        for (const cid of policyCitIds || []) {
+          const cit = citationsById[cid];
+          if (!cit) continue;
+          const pats = cit.matchPatterns || [];
+          if (pats.some((pat) => new RegExp(pat, "i").test(blockText))) {
+            matched.push(cid);
+          }
         }
-        return html;
+        return matched;
+      }
+
+      function formatAbstractHtml(abstractText, query) {
+        const paras = String(abstractText || "").split(/\n\n+/).filter((p) => p.trim());
+        return paras
+          .map((p) => {
+            const m = p.match(/^([A-Z][A-Z0-9 /()-]{1,35}):\s+([\s\S]+)$/);
+            if (m) {
+              return `<p><strong>${escapeHtml(m[1])}:</strong> ${highlightHtml(escapeHtml(m[2]), query)}</p>`;
+            }
+            return `<p>${highlightHtml(escapeHtml(p), query)}</p>`;
+          })
+          .join("");
+      }
+
+      function renderCitationCardHtml(citIds, query, headingLabel) {
+        const citationsById = data.citationsById || {};
+        const entries = citIds.map((id) => citationsById[id]).filter(Boolean);
+        if (entries.length === 0) return "";
+
+        const statusMeta = {
+          free_full_text: ["access-free", "Free Full Text"],
+          free_registration: ["access-reg", "Free Account Required"],
+          abstract_free_paywalled: ["access-paywall", "Abstract Free · Full Text Paywalled"],
+        };
+
+        const showTitles = entries.length > 1 || Boolean(headingLabel);
+        const headingHtml = headingLabel
+          ? `<div class="cit-title-row" style="color:#0c4a6e;">${escapeHtml(headingLabel)}</div>`
+          : "";
+
+        const rowsHtml = entries
+          .map((cit) => {
+            const [badgeCls, badgeLabel] = statusMeta[cit.accessStatus] || ["access-paywall", "Reference"];
+            const linksHtml = (cit.links || [])
+              .map((lk) => {
+                const primCls = lk.isPrimary ? " cit-link-primary" : "";
+                return `<a class="cit-link-pill${primCls}" href="${escapeHtml(lk.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(lk.label)} ↗</a>`;
+              })
+              .join("");
+
+            const titleLine = showTitles
+              ? `<div class="cit-title-row"><span>${highlightHtml(escapeHtml(cit.shortTitle), query)}</span></div>`
+              : "";
+
+            const copyBtnHtml = `<button type="button" class="copy-cit-btn" data-cit-id="${escapeHtml(cit.id)}">Copy Citation &amp; Link</button>`;
+
+            const abstractHtml = cit.abstractText
+              ? `<details class="abstract-drawer">
+                  <summary>Show Free Abstract / Summary</summary>
+                  <div class="abstract-content">
+                    ${formatAbstractHtml(cit.abstractText, query)}
+                    <div class="abstract-footer">
+                      <span>Source: ${escapeHtml(cit.abstractSource || "Public Registry")} · Verified ${escapeHtml(cit.verifiedDate || "")}</span>
+                      ${copyBtnHtml}
+                    </div>
+                  </div>
+                </details>`
+              : `<div class="abstract-footer" style="border-top:none;padding-top:0;">
+                  <span>Verified ${escapeHtml(cit.verifiedDate || "")}</span>
+                  ${copyBtnHtml}
+                </div>`;
+
+            return `<div class="cit-entry">
+              ${titleLine}
+              <div class="cit-links-row">
+                <span class="access-badge ${badgeCls}">${escapeHtml(badgeLabel)}</span>
+                ${linksHtml}
+              </div>
+              <div class="cit-obtain"><strong>Where to obtain:</strong> ${highlightHtml(escapeHtml(cit.whereToObtain || ""), query)}</div>
+              ${abstractHtml}
+            </div>`;
+          })
+          .join("");
+
+        return `<div class="citation-sources-card">${headingHtml}${rowsHtml}</div>`;
       }
 
       function renderMarkdown(md, query) {
         const lines = md.split(/\r?\n/);
         let html = "";
         let inList = false;
+        let inCitationSection = false;
+        let pendingCitLines = [];
+        const renderedCitIds = new Set();
+        const policyCitIds = (currentPolicy && currentPolicy.citationIds) || [];
         let taskIdx = 0;
         taskStates = [];
 
@@ -521,13 +784,67 @@
           }
         }
 
+        function flushPendingCitation() {
+          if (!inCitationSection || pendingCitLines.length === 0) {
+            pendingCitLines = [];
+            return;
+          }
+          const matched = matchCitationsForText(pendingCitLines.join("\n"), policyCitIds);
+          matched.forEach((id) => renderedCitIds.add(id));
+          if (matched.length > 0) {
+            const cardHtml = renderCitationCardHtml(matched, query, "");
+            if (inList) {
+              html += `<li class="citation-sources-li">${cardHtml}</li>`;
+            } else {
+              html += `<div class="citation-sources-block">${cardHtml}</div>`;
+            }
+          }
+          pendingCitLines = [];
+        }
+
+        function flushRemainingCitations() {
+          if (!inCitationSection) return;
+          const remaining = policyCitIds.filter((id) => !renderedCitIds.has(id));
+          if (remaining.length > 0) {
+            closeList();
+            remaining.forEach((id) => renderedCitIds.add(id));
+            html += `<div class="citation-sources-block" style="margin-left:0;">${renderCitationCardHtml(remaining, query, "Additional Verified Primary Sources")}</div>`;
+          }
+        }
+
         for (let i = 0; i < lines.length; i++) {
           const trimmed = lines[i].trim();
           if (!trimmed) { closeList(); continue; }
-          if (trimmed === "---") { closeList(); html += "<hr />"; continue; }
-          if (trimmed.startsWith("### ")) { closeList(); html += `<h3>${formatInline(trimmed.slice(4), query)}</h3>`; continue; }
-          if (trimmed.startsWith("## ")) { closeList(); html += `<h2>${formatInline(trimmed.slice(3), query)}</h2>`; continue; }
-          if (trimmed.startsWith("# ")) { closeList(); html += `<h1>${formatInline(trimmed.slice(2), query)}</h1>`; continue; }
+          if (trimmed === "---") {
+            flushPendingCitation();
+            flushRemainingCitations();
+            inCitationSection = false;
+            closeList();
+            html += "<hr />";
+            continue;
+          }
+          if (trimmed.startsWith("### ")) {
+            flushPendingCitation();
+            closeList();
+            html += `<h3>${formatInline(trimmed.slice(4), query)}</h3>`;
+            continue;
+          }
+          if (trimmed.startsWith("## ")) {
+            flushPendingCitation();
+            flushRemainingCitations();
+            closeList();
+            inCitationSection = /^##\s+.*(RCT|Guideline|Citation|Evidence|Literature|Reference)/i.test(trimmed);
+            html += `<h2>${formatInline(trimmed.slice(3), query)}</h2>`;
+            continue;
+          }
+          if (trimmed.startsWith("# ")) {
+            flushPendingCitation();
+            flushRemainingCitations();
+            inCitationSection = false;
+            closeList();
+            html += `<h1>${formatInline(trimmed.slice(2), query)}</h1>`;
+            continue;
+          }
 
           const indent = lines[i].search(/\S/);
           const taskMatch = trimmed.match(/^-\s+\[([ xX])\]\s+(.*)$/);
@@ -550,14 +867,36 @@
           }
 
           if (trimmed.startsWith("> ") || trimmed === ">") {
+            flushPendingCitation();
             closeList();
             const qText = trimmed === ">" ? "" : trimmed.slice(2);
             html += `<blockquote>${formatInline(qText, query)}</blockquote>`;
+            if (inCitationSection && qText) {
+              const extraIds = matchCitationsForText(qText, policyCitIds).filter((id) => !renderedCitIds.has(id));
+              if (extraIds.length > 0) {
+                extraIds.forEach((id) => renderedCitIds.add(id));
+                html += `<div class="citation-sources-block" style="margin-left:0;">${renderCitationCardHtml(extraIds, query, "Referenced Primary Studies & Approvals")}</div>`;
+              }
+            }
+            continue;
+          }
+
+          const numMatch = trimmed.match(/^\d+\.\s+(.*)$/);
+          if (numMatch) {
+            if (inCitationSection) {
+              flushPendingCitation();
+              pendingCitLines = [trimmed];
+            }
+            if (!inList) { html += "<ul>"; inList = true; }
+            html += `<li>${formatInline(numMatch[1], query)}</li>`;
             continue;
           }
 
           const bulletMatch = trimmed.match(/^[-*]\s+(.*)$/);
           if (bulletMatch) {
+            if (inCitationSection && pendingCitLines.length > 0) {
+              pendingCitLines.push(trimmed);
+            }
             if (!inList) { html += "<ul>"; inList = true; }
             const isMedNec = currentPolicy && currentPolicy.isInvestigational &&
               /(medical necessity|medically necessary|policy rationale|appeal|exception|ncd 20\.28|reasonable and necessary|peer-to-peer|clinical trial)/i.test(bulletMatch[1]);
@@ -569,16 +908,14 @@
             continue;
           }
 
-          const numMatch = trimmed.match(/^\d+\.\s+(.*)$/);
-          if (numMatch) {
-            if (!inList) { html += "<ul>"; inList = true; }
-            html += `<li>${formatInline(numMatch[1], query)}</li>`;
-            continue;
+          if (inCitationSection && pendingCitLines.length > 0) {
+            pendingCitLines.push(trimmed);
           }
-
           closeList();
           html += `<p>${formatInline(trimmed, query)}</p>`;
         }
+        flushPendingCitation();
+        flushRemainingCitations();
         closeList();
         return html;
       }
@@ -729,6 +1066,19 @@
               li.querySelector('input[type="checkbox"]').checked = true;
             }
             updateNote();
+          });
+        });
+
+        policyBody.querySelectorAll(".copy-cit-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const cit = (data.citationsById || {})[btn.dataset.citId];
+            if (!cit) return;
+            const copyText = `${cit.fullCitation || cit.shortTitle}\n${cit.primaryUrl || ""}`.trim();
+            navigator.clipboard.writeText(copyText).then(() => {
+              const orig = btn.textContent;
+              btn.textContent = "Copied!";
+              setTimeout(() => { btn.textContent = orig; }, 1400);
+            });
           });
         });
 

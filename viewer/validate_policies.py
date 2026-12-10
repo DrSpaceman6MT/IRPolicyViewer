@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Schema, coding, and anti-regression validator for policies/*.md."""
 
+import json
 import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 POLICIES_DIR = ROOT / "policies"
+CITATIONS_PATH = ROOT / "sources" / "citations.json"
 
 EXPECTED_PROCS = [
     "aliya_pef", "barrigel", "brto", "cholecystostomy_spyglass", "dips",
@@ -69,10 +71,50 @@ def extract_meta_normalized(text: str) -> dict:
     return norm
 
 
+def validate_citations(errors: list[str]) -> list[dict]:
+    if not CITATIONS_PATH.exists():
+        errors.append("Missing sources/citations.json")
+        return []
+    try:
+        data = json.loads(CITATIONS_PATH.read_text(encoding="utf-8"))
+        citations = data.get("citations", [])
+    except Exception as exc:
+        errors.append(f"Invalid JSON in sources/citations.json: {exc}")
+        return []
+    if not citations:
+        errors.append("sources/citations.json contains 0 citations")
+        return []
+
+    valid_statuses = {"free_full_text", "free_registration", "abstract_free_paywalled"}
+    seen_ids = set()
+    for c in citations:
+        cid = c.get("id", "<missing>")
+        if not cid or cid in seen_ids:
+            errors.append(f"sources/citations.json: Duplicate or missing id '{cid}'")
+        seen_ids.add(cid)
+        if not c.get("shortTitle"):
+            errors.append(f"sources/citations.json [{cid}]: Missing shortTitle")
+        if c.get("accessStatus") not in valid_statuses:
+            errors.append(f"sources/citations.json [{cid}]: Invalid accessStatus '{c.get('accessStatus')}'")
+        purl = c.get("primaryUrl", "")
+        if not purl.startswith("https://"):
+            errors.append(f"sources/citations.json [{cid}]: primaryUrl must start with https:// (got '{purl}')")
+        links = c.get("links") or []
+        if not links:
+            errors.append(f"sources/citations.json [{cid}]: Missing links list")
+        for l in links:
+            if not (l.get("url") or "").startswith("https://"):
+                errors.append(f"sources/citations.json [{cid}]: Link URL must start with https:// (got '{l.get('url')}')")
+        if not c.get("whereToObtain"):
+            errors.append(f"sources/citations.json [{cid}]: Missing whereToObtain")
+    return citations
+
+
 def main():
     files = sorted(POLICIES_DIR.glob("*.md"))
     errors = []
     warnings = []
+    citations = validate_citations(errors)
 
     found_pairs = set()
     for f in files:
@@ -170,6 +212,30 @@ def main():
         # Non-fatal provenance warnings
         if not re.search(r"(effective|last reviewed|revision date)", text, re.I):
             warnings.append(f"{f.name}: No explicit effective/revision date string recorded")
+
+        # Verify every numbered citation block in Section (f)/(g) matches at least one verified citation
+        if citations:
+            eligible_cits = [
+                c for c in citations
+                if "*" in c.get("procedures", []) or proc in c.get("procedures", [])
+            ]
+            secs = re.findall(r"^(## .+?)\n([\s\S]*?)(?=\n## |\Z)", text, re.M)
+            for h, b in secs:
+                if not re.search(r"RCT|Guideline|Citation|Evidence|Literature|Reference", h, re.I):
+                    continue
+                items = re.split(r"\n(?=\d+\.\s+)", "\n" + b.strip())
+                for it in items:
+                    it = it.strip()
+                    if not re.match(r"^\d+\.\s+", it):
+                        continue
+                    matched = any(
+                        re.search(pat, it, re.I)
+                        for c in eligible_cits
+                        for pat in c.get("matchPatterns", [])
+                    )
+                    if not matched:
+                        first_ln = it.splitlines()[0][:80]
+                        errors.append(f"{f.name}: Unmatched citation item '{first_ln}'")
 
     # Matrix completeness check
     missing_pairs = [

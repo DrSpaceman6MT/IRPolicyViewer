@@ -8,6 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 POLICIES_DIR = ROOT / "policies"
 MANIFEST_PATH = ROOT / "sources" / "manifest.json"
+CITATIONS_PATH = ROOT / "sources" / "citations.json"
 OUT_FILE = Path(__file__).resolve().parent / "data.js"
 
 PROCEDURE_LABELS = {
@@ -132,6 +133,47 @@ def load_manifest_index():
         return []
 
 
+def load_citations():
+    if not CITATIONS_PATH.exists():
+        return []
+    try:
+        return json.loads(CITATIONS_PATH.read_text(encoding="utf-8")).get("citations", [])
+    except Exception:
+        return []
+
+
+def match_policy_citations(proc: str, markdown: str, citations: list) -> list[str]:
+    """Match all verified citations referenced in the policy's citation section(s)."""
+    secs = re.findall(r"^(## .+?)\n([\s\S]*?)(?=\n## |\Z)", markdown, re.M)
+    cit_text = "\n".join(
+        f"{h}\n{b}"
+        for h, b in secs
+        if re.search(r"RCT|Guideline|Citation|Evidence|Literature|Reference", h, re.I)
+    )
+    if not cit_text:
+        return []
+
+    eligible = [
+        c for c in citations
+        if "*" in c.get("procedures", []) or proc in c.get("procedures", [])
+    ]
+
+    # Collect matches ordered by earliest occurrence in the citation section
+    matched_positions = []
+    for c in eligible:
+        earliest = None
+        for pat in c.get("matchPatterns", []):
+            m = re.search(pat, cit_text, re.I)
+            if m:
+                if earliest is None or m.start() < earliest:
+                    earliest = m.start()
+        if earliest is not None:
+            matched_positions.append((earliest, c["id"]))
+
+    matched_positions.sort(key=lambda x: x[0])
+    return [cid for _, cid in matched_positions]
+
+
 def resolve_source_info(proc: str, payer: str, meta: dict, manifest_sources: list):
     matches = [
         s for s in manifest_sources
@@ -169,6 +211,8 @@ def resolve_source_info(proc: str, payer: str, meta: dict, manifest_sources: lis
 
 def main():
     manifest_sources = load_manifest_index()
+    citations = load_citations()
+    citations_by_id = {c["id"]: c for c in citations}
     records = []
     for path in sorted(POLICIES_DIR.glob("*.md")):
         proc, payer = parse_filename(path.stem)
@@ -178,6 +222,7 @@ def main():
         meta = extract_meta(content)
         is_inv, cov_summary = extract_coverage_info(content)
         source_tier, source_refs = resolve_source_info(proc, payer, meta, manifest_sources)
+        citation_ids = match_policy_citations(proc, content, citations)
         records.append({
             "id": path.stem,
             "procedure": proc,
@@ -190,6 +235,7 @@ def main():
             "coverageSummary": cov_summary,
             "sourceTier": source_tier,
             "sourceRefs": source_refs,
+            "citationIds": citation_ids,
             "markdown": content,
         })
 
@@ -200,6 +246,7 @@ def main():
         "payers": [
             {"id": k, "label": v} for k, v in PAYER_LABELS.items()
         ],
+        "citationsById": citations_by_id,
         "policies": records,
     }
 

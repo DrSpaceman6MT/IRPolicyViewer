@@ -101,11 +101,11 @@
    - **Key Takeaway**: Authoritative AASLD guidance endorsing BRTO (and PARTO/CARTO) for bleeding gastric fundal varices with gastrorenal shunts, particularly when preserving hepatic portal perfusion is prioritized over TIPS.
 
 3. **Gwon et al. — PARTO Primary Report (*Radiology*, 2013)**
-   - Gwon DI, Ko GY, Yoon HK, et al. *Gastric Varices and Hepatic Encephalopathy: Treatment with Vascular Plug and Gelatin Sponge–assisted Retrograde Transvenous Obliteration—A Primary Report*. *Radiology*. 2013;268(1):281–287. PMID: `23547467`; doi:`10.1148/radiol.13122102`.
+   - Gwon DI, Ko GY, Yoon HK, et al. *Gastric Varices and Hepatic Encephalopathy: Treatment with Vascular Plug and Gelatin Sponge–assisted Retrograde Transvenous Obliteration—A Primary Report*. *Radiology*. 2013;268(1):281–287. PMID: `23481167`; doi:`10.1148/radiol.13122102`.
    - **Key Takeaway**: Established **PARTO** as a safe, single-session alternative to overnight balloon-dwell BRTO for both gastric varices and portosystemic hepatic encephalopathy.
 
 4. **BRTO vs. TIPS Systematic Reviews & Meta-Analyses (2020–2021)**
-   - Paleti S, et al. *J Clin Gastroenterol*. 2020; PMID: `31688195`; doi:`10.1097/MCG.0000000000001275`; Wang ZW, et al. *Can J Gastroenterol Hepatol*. 2020; PMID: `32104670`; doi:`10.1155/2020/5143013`; Yu Q, et al. *J Clin Gastroenterol*. 2021; PMID: `32341203`; doi:`10.1097/MCG.0000000000001305`.
+   - Paleti S, et al. *J Clin Gastroenterol*. 2020; PMID: `31688366`; doi:`10.1097/MCG.0000000000001275`; Wang ZW, et al. *Can J Gastroenterol Hepatol*. 2020; PMID: `32104670`; doi:`10.1155/2020/5143013`; Yu Q, et al. *J Clin Gastroenterol*. 2021; PMID: `31876839`; doi:`10.1097/MCG.0000000000001305`.
    - **Key Takeaway**: Pooled evidence showing BRTO achieves **lower variceal rebleeding** and **substantially lower post-procedure hepatic encephalopathy** than TIPS, while preserving liver functional reserve.
 
 5. **Saad WEA — Technical & Anatomical Standards + SIR Periprocedural Guidelines**
